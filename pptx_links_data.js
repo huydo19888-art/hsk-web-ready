@@ -1,0 +1,71 @@
+// Danh sách đầy đủ 59 file PowerPoint từ Google Drive "PPT HSK 3.0" (HSK 1–4)
+// Đầy đủ chữ Hán + Pinyin La tinh + Nghĩa tiếng Việt
+window.HSK_PPTX_BY_FOLDER = {
+  f_hsk1: [
+    { name: "1.0 PPT Ngữ âm tiếng Trung (Pinyin)", size: "71.8 MB", id: "1zwxa0dktX13XQwkjndOgrt2PWVW5zzz2" },
+    { name: "Bài 01 — 你好, AI小语 (Nǐ hǎo, AI Xiǎoyǔ) · Xin chào AI Tiểu Ngữ", size: "24.9 MB", id: "143ByhUhuBpjf7r0H2rEniqFOGCMABqRy" },
+    { name: "Bài 02 — 我叫李文 (Wǒ jiào Lǐ Wén) · Mình tên là Lý Văn", size: "54.4 MB", id: "1cRzojvz3L63neutnX5FrT5PKuOrvYkgn" },
+    { name: "Bài 03 — 我是中国人 (Wǒ shì Zhōngguó rén) · Mình là người Trung Quốc", size: "32.9 MB", id: "1by4WzXmQ_rSmHoDFYxjY_XplYvRdmYsG" },
+    { name: "Bài 04 — 我有两个孩子 (Wǒ yǒu liǎng ge háizi) · Chị có hai con", size: "18.9 MB", id: "1KXOBJ_LAK9Ih_KGxQhZjwa1_zF8F3kAE" },
+    { name: "Bài 05 — 今天我休息 (Jīntiān wǒ xiūxi) · Hôm nay anh được nghỉ", size: "24.7 MB", id: "1QKxgqnf_4crTpg47NwW1NZnkvTGmXTP5" },
+    { name: "Bài 06 — 你的手机号是多少 (Nǐ de shǒujīhào shì duōshao) · Số điện thoại của bạn là bao nhiêu?", size: "23.2 MB", id: "1rduyRchN7C5iB0mpTL2VzhW7KX6-3Hj_" },
+    { name: "Bài 07 — 我晚上六点半下班 (Wǒ wǎnshang liù diǎn bàn xiàbān) · Em tan làm lúc 6 rưỡi tối", size: "30.6 MB", id: "1sI7qgLCzcnn-J7IvsRS5Jfvix9CRPrwf" },
+    { name: "Bài 08 — 我爸爸也在医院工作 (Wǒ bàba yě zài yīyuàn gōngzuò) · Bố em cũng làm ở bệnh viện", size: "20.8 MB", id: "1nEaXcK9FAR6S_yIQFklSdNOPbeEoAzix" },
+    { name: "Bài 09 — 我明天上午在学校学习 (Wǒ míngtiān shàngwǔ zài xuéxiào xuéxí) · Sáng mai mình học ở trường", size: "27.8 MB", id: "1j2xq31N2KTdQRjuoj9aVjq3daPsqQ3PP" },
+    { name: "Bài 10 — 这儿的苹果真便宜 (Zhèr de píngguǒ zhēn piányi) · Táo ở đây thật rẻ", size: "33.7 MB", id: "1gK5ZX4bkQmeOdTtyDZQzHMyURvrg5MXn" },
+    { name: "Bài 11 — 我读大学呢 (Wǒ dú dàxué ne) · Em đang học đại học", size: "18.9 MB", id: "1wHoLqUlRIUu2iTQ0BxHNvLZ17vdleYJN" },
+    { name: "Bài 12 — 昨天下雪了 (Zuótiān xià xuě le) · Hôm qua tuyết rơi rồi", size: "19.2 MB", id: "1vofLVE3Sd6nO8Nkwukq4OR1jucEzXhXu" },
+    { name: "Bài 13 — 请给我一杯茶 (Qǐng gěi wǒ yì bēi chá) · Cho tôi một cốc trà", size: "27.6 MB", id: "1942NerMbyOuBLYxCiLecLWexZqqI9tXG" },
+    { name: "Bài 14 — 我看了一个电影 (Wǒ kàn le yí ge diànyǐng) · Mình đã xem một bộ phim", size: "19.6 MB", id: "1ISEnTtXNU5rZjIw_HXGbYd5rbI4hBoBb" },
+    { name: "Bài 15 — 大兴机场见 (Dàxīng Jīchǎng jiàn) · Hẹn gặp ở sân bay Đại Hưng", size: "31.9 MB", id: "13XTljgXwUIivt4sFXafZySnkbwA0hbqb" }
+  ],
+  f_hsk2: [
+    { name: "Bài 01 — 她请我们吃了北京烤鸭 (Tā qǐng wǒmen chī le Běijīng Kǎoyā) · Chị ấy mời ăn vịt quay Bắc Kinh", size: "14.3 MB", id: "19dwvC0wmAzfqNpzu2n1_kgFJbwlZYtEG" },
+    { name: "Bài 02 — 还是打车去北大吧 (Háishi dǎchē qù Běidà ba) · Vẫn nên gọi taxi đi ĐH Bắc Kinh nhé", size: "11.3 MB", id: "1VsGFaR4fGV5VnxmPCBUyLnMS88V8sOij" },
+    { name: "Bài 03 — 我想去西安旅游 (Wǒ xiǎng qù Xī'ān lǚyóu) · Em muốn đi Tây An du lịch", size: "6.4 MB", id: "175rHKoQQA7rzUh5PB7MS-Xo1rK9iLQeO" },
+    { name: "Bài 04 — 你穿红色的很好看 (Nǐ chuān hóngsè de hěn hǎokàn) · Con mặc đồ màu đỏ rất đẹp", size: "16.7 MB", id: "1Gut5NyFAkVEPyrJN910lqArwxA41kEs_" },
+    { name: "Bài 05 — 第一次去中国朋友家 (Dì-yī cì qù Zhōngguó péngyou jiā) · Lần đầu đến nhà bạn Trung Quốc", size: "21.6 MB", id: "1lHceTjneHV5UIrAi_itJsWxZBKj6g5xb" },
+    { name: "Bài 06 — 小雪，生日快乐！ (Xiǎoxuě, shēngrì kuàilè!) · Chúc mừng sinh nhật Tiểu Tuyết!", size: "12.1 MB", id: "14zbHgSQXnRznz6ypjEbAZpEsbh570owV" },
+    { name: "Bài 07 — 他篮球打得很好 (Tā lánqiú dǎ de hěn hǎo) · Bạn ấy chơi bóng rổ rất hay", size: "12.2 MB", id: "1trpceqPhq2_gGhJKeddE21rrVnAdGrLQ" },
+    { name: "Bài 08 — 虽然你忘了，但是我记得 (Suīrán nǐ wàng le, dànshì wǒ jìde) · Dù em quên nhưng anh vẫn nhớ", size: "4.2 MB", id: "1HnbomoWYlPDXYUjj72vLBi9n4b2v7JZc" },
+    { name: "Bài 09 — 我去买杯奶茶 (Wǒ qù mǎi bēi nǎichá) · Em đi mua một cốc trà sữa", size: "5.4 MB", id: "1nFFFLIvl4sZj1UsbIifavwIF5xskSBRV" },
+    { name: "Bài 10 — 就要考试了 (Jiùyào kǎoshì le) · Sắp thi rồi", size: "5.5 MB", id: "1KjF13HnVggqXhWpgSrFj938rH_7An3Ou" },
+    { name: "Bài 11 — 我最喜欢吃中国菜 (Wǒ zuì xǐhuan chī Zhōngguó cài) · Em thích ăn món Trung Quốc nhất", size: "7.3 MB", id: "13hi-odxgeP5DIL8YFacVf8fM2cSm4kHE" },
+    { name: "Bài 12 — 这里比北京冷多了 (Zhèlǐ bǐ Běijīng lěng duō le) · Ở đây lạnh hơn Bắc Kinh nhiều", size: "7.4 MB", id: "114MAlisOEGFagcqnn1F6M7trqh0uVWP4" },
+    { name: "Bài 13 — 我们爱上中文课 (Wǒmen ài shàng Zhōngwén kè) · Chúng tôi yêu thích môn tiếng Trung", size: "6.4 MB", id: "14l5YkSPsakifl4M6DgDAUE3u-iDORXaD" },
+    { name: "Bài 14 — 一个人过年多没意思啊 (Yí ge rén guònián duō méi yìsi a) · Một mình đón Tết thật vô vị", size: "10.7 MB", id: "18dBeEk4UOOUC0UZPJE8WoM0S-ykq2X_w" },
+    { name: "Bài 15 — 我想再去一次中国 (Wǒ xiǎng zài qù yí cì Zhōngguó) · Em muốn đi Trung Quốc lần nữa", size: "3.4 MB", id: "1q9byilvBPmXoSvJkmqsezmlo76wmK-2r" }
+  ],
+  f_hsk3: [
+    { name: "Bài 01 — HSK 3 (3.0) Bài 1", size: "21.6 MB", id: "1-mkZ1GF5QEhP0XfRIaVWrjCu9ihGZdb9" },
+    { name: "Bài 02 — HSK 3 (3.0) Bài 2", size: "21.6 MB", id: "1mA1TiYq6Hfde-8_ggRDKofxEDaooGZB8" },
+    { name: "Bài 03 — HSK 3 (3.0) Bài 3", size: "21.4 MB", id: "1snD289hY1EyNgH8uJ51HWeuWTEVCZLlK" },
+    { name: "Bài 04 — HSK 3 (3.0) Bài 4", size: "21.6 MB", id: "1V9bJG-9iIA7zrkiGzQBZP0SMQ-e06fBx" },
+    { name: "Bài 05 — HSK 3 (3.0) Bài 5", size: "21.6 MB", id: "1DqDs8hJdlOn1QkctlH3LB2dwi5gKpz3u" },
+    { name: "Bài 06 — HSK 3 (3.0) Bài 6", size: "22.5 MB", id: "1EoBLC4Qx0AfESRoLTbAZSJcbH2i4Forx" },
+    { name: "Bài 07 — HSK 3 (3.0) Bài 7", size: "5.0 MB", id: "1K2zcGeywaZ3a589C-mMBTOUn2i3rNGBE" },
+    { name: "Bài 08 — HSK 3 (3.0) Bài 8", size: "6.6 MB", id: "1TtnK9oZWRdaejUbUiHfJzrcFLngH0WTx" },
+    { name: "Bài 09 — HSK 3 (3.0) Bài 9", size: "4.7 MB", id: "1ol4l02Xpxq2yXTN_hCeclSQ09QFlmgdr" },
+    { name: "Bài 10 — HSK 3 (3.0) Bài 10", size: "6.2 MB", id: "1b54CoED7TKK3Oyb2SCd6g0vyfXu218RL" },
+    { name: "Bài 11 — HSK 3 (3.0) Bài 11", size: "30.1 MB", id: "18MEDG0d3OhEzC5PuEeIhsbZwE8K66NdQ" },
+    { name: "Bài 12 — HSK 3 (3.0) Bài 12", size: "26.6 MB", id: "1dZVHP-V1k7g9lpUpk4t2iQb77KCb8uW2" },
+    { name: "Bài 13 — HSK 3 (3.0) Bài 13", size: "22.4 MB", id: "1Y-IAsVgbflYu9XWj1PRVfg6Sw2_JGF77" },
+    { name: "Bài 14 — HSK 3 (3.0) Bài 14", size: "22.1 MB", id: "19WNf5krm7RwvZRcLTI9lDpERhUPnhy9Q" },
+    { name: "Bài 15 — HSK 3 (3.0) Bài 15", size: "22.5 MB", id: "1_Sz11fy4vnlVcysQnXxgxbTG4KNhTUl2" },
+    { name: "Bài 16 — HSK 3 (3.0) Bài 16", size: "22.6 MB", id: "1Y_vaxs_UAORDnPBtEcYgEaJz_qC7LEpg" },
+    { name: "Bài 17 — HSK 3 (3.0) Bài 17", size: "23.0 MB", id: "1cjlX-unfIUi1hO6i25low5OX7Qcks_yb" },
+    { name: "Bài 18 — HSK 3 (3.0) Bài 18", size: "22.2 MB", id: "19Tv8koExkgdfKkjPWqAcVz0144tsj6G0" }
+  ],
+  f_hsk4: [
+    { name: "Bài 4-1 — 我们来中国了 (Wǒmen lái Zhōngguó le) · Chúng tôi đến Trung Quốc rồi", size: "23.8 MB", id: "1gXftydxauFKHmEoMxeuwd3YCzOwpHIxS" },
+    { name: "Bài 4-2 — 租到了合适的房子 (Zū dào le héshì de fángzi) · Đã thuê được căn nhà phù hợp", size: "24.3 MB", id: "12zeawoKfig30V72XNmZhjEc-nnz9LFBs" },
+    { name: "Bài 4-3 — 手机扫一下 (Shǒujī sǎo yíxià) · Quét điện thoại một chút", size: "26.9 MB", id: "1BVBHdsti8ImDD_ftnmvBvqYaOXRJbDgW" },
+    { name: "Bài 4-4 — 很高兴能帮到你 (Hěn gāoxìng néng bāng dào nǐ) · Rất vui được giúp bạn", size: "66.4 MB", id: "1GWYEnxYFZ_Y_LuPIIjxzapg8OHWUHNLy" },
+    { name: "Bài 4-5 — “不怕辣”和“辣不怕” (“Bú pà là” hé “Là bú pà”) · Không sợ cay & cay không sợ", size: "28.4 MB", id: "16_SKJytb_90m-0SYdEj8Fp6nX4Od1S3F" },
+    { name: "Bài 4-6 — 我陪你去看病 (Wǒ péi nǐ qù kànbìng) · Mình đưa bạn đi khám bệnh", size: "43.2 MB", id: "1r2Kx1MI3cKpFRI93hPauJWPLPJxJwuFX" },
+    { name: "Bài 4-7 — 在工作中学习 (Zài gōngzuò zhōng xuéxí) · Học hỏi trong công việc", size: "36.0 MB", id: "17dd6dJyBzICo_-E0wf_2obnUImPluH_7" },
+    { name: "Bài 4-8 — 该放松时就放松 (Gāi fàngsōng shí jiù fàngsōng) · Lúc nên thư giãn thì cứ thư giãn", size: "81.6 MB", id: "102kpJ06w3kb371RTF8aqrLvu9URaNJwR" },
+    { name: "Bài 4-9 — 遇见你，刚刚好 (Yùjiàn nǐ, gānggāng hǎo) · Gặp được bạn, vừa đúng lúc", size: "40.4 MB", id: "1uRN78piOQJQeJ41kZzTDZ2M-GLfF0mg9" },
+    { name: "Bài 4-10 — 南方不懂北方的冷 (Nánfāng bù dǒng běifāng de lěng) · Miền Nam không hiểu cái lạnh miền Bắc", size: "53.3 MB", id: "1XkMlB9ZK0VmaQ81vuR6KP1-uqXKTPKBo" }
+  ]
+};

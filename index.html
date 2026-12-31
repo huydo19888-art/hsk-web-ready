@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Học HSK 2 cùng AI — Flashcard, Tạo Đề &amp; Gia Sư</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true">汉</div>
+        <div>
+          <div class="brand-title">HSK 2 Studio</div>
+          <div class="brand-sub">AI Học Tiếng Trung</div>
+        </div>
+      </div>
+
+      <nav class="nav-list" aria-label="Điều hướng chính">
+        <button class="nav-item active" data-view="dashboard">
+          <span class="nav-icon">◫</span>
+          <span>Tổng quan</span>
+        </button>
+        <button class="nav-item" data-view="folders">
+          <span class="nav-icon">▤</span>
+          <span>Thư mục học</span>
+        </button>
+        <button class="nav-item" data-view="grammar">
+          <span class="nav-icon">📐</span>
+          <span>Ngữ pháp</span>
+        </button>
+        <button class="nav-item" data-view="flashcards">
+          <span class="nav-icon">▣</span>
+          <span>Flashcard</span>
+          <span class="nav-pill" id="due-badge">0</span>
+        </button>
+        <button class="nav-item" data-view="import">
+          <span class="nav-icon">↑</span>
+          <span>Tạo thẻ từ file</span>
+        </button>
+        <button class="nav-item" data-view="quiz">
+          <span class="nav-icon">✎</span>
+          <span>Tạo đề thi</span>
+        </button>
+        <button class="nav-item" data-view="tutor">
+          <span class="nav-icon">✦</span>
+          <span>AI Gia sư</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="mode-card" id="mode-indicator">
+          <div class="mode-dot" id="mode-dot"></div>
+          <div class="mode-text">
+            <strong id="mode-title">Chế độ mẫu</strong>
+            <span id="mode-desc">Dùng dữ liệu HSK 2 offline</span>
+          </div>
+        </div>
+        <button class="btn btn-outline btn-full" id="open-settings-btn">
+          ⚙ Cài đặt &amp; API Key
+        </button>
+      </div>
+    </aside>
+
+    <!-- Mobile header -->
+    <header class="mobile-header">
+      <div class="brand compact">
+        <div class="brand-badge" aria-hidden="true">汉</div>
+        <div class="brand-title">HSK 2 Studio</div>
+      </div>
+      <button class="btn btn-outline btn-sm" id="mobile-settings-btn">⚙ API Key</button>
+    </header>
+
+    <!-- Main content -->
+    <main class="main">
+      <!-- DASHBOARD -->
+      <section class="view active" id="view-dashboard">
+        <div class="view-header">
+          <div>
+            <h1>Xin chào! Sẵn sàng ôn HSK 2 chưa?</h1>
+            <p class="subtitle">Bản mẫu hoàn chỉnh để bạn thử Flashcard, nhập file tạo thẻ, làm đề thi và chat cùng AI Gia sư (hỗ trợ OpenRouter, Groq, Ollama &amp; Gemini).</p>
+          </div>
+          <div class="header-actions">
+            <button class="btn btn-secondary" data-goto="import">↑ Nhập file mới</button>
+            <button class="btn btn-primary" data-goto="flashcards">▶ Bắt đầu ôn tập</button>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-label">Tổng số từ vựng</div>
+            <div class="stat-value" id="stat-total-cards">0</div>
+            <div class="stat-hint" id="stat-total-decks">0 bộ thẻ</div>
+          </div>
+          <div class="stat-card accent">
+            <div class="stat-label">Cần ôn hôm nay</div>
+            <div class="stat-value" id="stat-due-cards">0</div>
+            <div class="stat-hint">Theo lặp lại ngắt quãng</div>
+          </div>
+          <div class="stat-card jade">
+            <div class="stat-label">Đã thành thạo</div>
+            <div class="stat-value" id="stat-mastered-cards">0</div>
+            <div class="stat-hint" id="stat-mastered-pct">0% bộ từ</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Đề thi đã làm</div>
+            <div class="stat-value" id="stat-quiz-count">0</div>
+            <div class="stat-hint" id="stat-quiz-avg">Điểm TB: —</div>
+          </div>
+        </div>
+
+        <div class="section-head">
+          <h2>Thư mục học tập</h2>
+          <button class="btn btn-ghost btn-sm" id="dash-new-folder-btn">+ Tạo folder mới</button>
+        </div>
+        <div class="folder-grid" id="dashboard-folders"></div>
+
+        <div class="section-head">
+          <h2>Bộ Flashcard nổi bật</h2>
+          <button class="btn btn-ghost btn-sm" data-goto="folders">Xem theo thư mục →</button>
+        </div>
+        <div class="deck-grid" id="dashboard-decks"></div>
+
+        <div class="section-head">
+          <h2>Lịch sử làm đề gần đây</h2>
+        </div>
+        <div class="card-panel" id="dashboard-quiz-history">
+          <p class="empty-hint">Chưa có bài thi nào. Hãy vào mục <strong>Tạo đề thi</strong> để thử một đề 5–10 câu nhé!</p>
+        </div>
+      </section>
+
+      <!-- FOLDERS -->
+      <section class="view" id="view-folders">
+        <div id="folders-home">
+          <div class="view-header">
+            <div>
+              <h1>Thư mục học tập</h1>
+              <p class="subtitle">Tổ chức bài học theo từng cấp độ (HSK 1, HSK 2, HSK 3, HSK 4, Đề thi…). Mỗi thư mục có 4 khu riêng: <strong>Flashcard</strong>, <strong>Viết câu</strong>, <strong>Bài đọc</strong> và <strong>Bài nghe</strong>.</p>
+            </div>
+            <div class="header-actions">
+              <button class="btn btn-primary" id="new-folder-btn">+ Tạo folder mới</button>
+            </div>
+          </div>
+          <div class="folder-grid" id="folders-grid"></div>
+        </div>
+
+        <div id="folder-detail" hidden>
+          <div class="view-header">
+            <div>
+              <button class="btn btn-ghost btn-sm back-link" id="folder-back-btn">← Tất cả thư mục</button>
+              <h1 id="folder-detail-title">📘 HSK 1</h1>
+              <p class="subtitle" id="folder-detail-desc"></p>
+            </div>
+            <div class="header-actions">
+              <button class="btn btn-outline btn-sm" id="folder-rename-btn">✎ Đổi tên</button>
+              <button class="btn btn-ghost btn-sm danger-text" id="folder-delete-btn">Xóa folder</button>
+            </div>
+          </div>
+
+          <div class="skill-tabs" role="tablist" aria-label="Kỹ năng trong thư mục">
+            <button class="skill-tab active" data-skill="flashcard">▣ Flashcard <span class="tab-count" id="tab-count-fc">0</span></button>
+            <button class="skill-tab" data-skill="writing">✍ Viết câu <span class="tab-count" id="tab-count-writing">0</span></button>
+            <button class="skill-tab" data-skill="reading">📖 Bài đọc <span class="tab-count" id="tab-count-reading">0</span></button>
+            <button class="skill-tab" data-skill="listening">🎧 Bài nghe <span class="tab-count" id="tab-count-listening">0</span></button>
+            <button class="skill-tab" data-skill="pptx">📊 PowerPoint <span class="tab-count" id="tab-count-pptx">0</span></button>
+          </div>
+
+          <!-- Skill: Flashcard -->
+          <div class="skill-panel active" id="skill-panel-flashcard">
+            <div class="section-head tight">
+              <h2>Các bộ Flashcard trong thư mục</h2>
+              <div class="header-actions">
+                <button class="btn btn-secondary btn-sm" id="folder-add-card-btn">+ Tạo thẻ kiểu Anki</button>
+                <button class="btn btn-primary btn-sm" id="folder-import-btn">+ Thêm bộ thẻ từ file</button>
+              </div>
+            </div>
+            <div class="deck-grid" id="folder-decks-grid"></div>
+          </div>
+
+          <!-- Skill: Writing -->
+          <div class="skill-panel" id="skill-panel-writing">
+            <div class="section-head tight">
+              <h2>Luyện viết câu</h2>
+              <button class="btn btn-primary btn-sm" id="toggle-add-writing-btn">+ Thêm bài viết câu</button>
+            </div>
+            <form class="card-panel inline-add-form" id="add-writing-form" hidden>
+              <div class="field-group">
+                <label for="w-prompt">Đề bài tiếng Việt</label>
+                <input type="text" id="w-prompt" class="input" placeholder="Ví dụ: Hôm nay tôi đi siêu thị mua táo." required />
+              </div>
+              <div class="field-row">
+                <div class="field-group flex-1">
+                  <label for="w-hint">Từ gợi ý (tùy chọn)</label>
+                  <input type="text" id="w-hint" class="input" placeholder="Ví dụ: 今天, 超市, 买苹果" />
+                </div>
+                <div class="field-group flex-1">
+                  <label for="w-answer-cn">Câu đáp án tiếng Trung</label>
+                  <input type="text" id="w-answer-cn" class="input" placeholder="今天我去超市买苹果。" required />
+                </div>
+              </div>
+              <div class="field-row">
+                <div class="field-group flex-1">
+                  <label for="w-answer-py">Pinyin (tùy chọn)</label>
+                  <input type="text" id="w-answer-py" class="input" placeholder="Jīntiān wǒ qù chāoshì mǎi píngguǒ." />
+                </div>
+                <div class="field-group flex-1">
+                  <label for="w-note">Ghi chú (tùy chọn)</label>
+                  <input type="text" id="w-note" class="input" placeholder="Trật tự: Thời gian + Chủ ngữ + 去 + nơi + việc" />
+                </div>
+              </div>
+              <div class="header-actions" style="margin-top:12px;">
+                <button class="btn btn-primary btn-sm" type="submit">Lưu bài viết câu</button>
+                <button class="btn btn-ghost btn-sm" type="button" id="cancel-add-writing-btn">Hủy</button>
+              </div>
+            </form>
+            <div class="writing-filter-bar" id="writing-filter-bar" hidden>
+              <select id="w-filter-dir" class="select compact-select" aria-label="Lọc chiều dịch">
+                <option value="all">Tất cả dạng bài</option>
+                <option value="cn_to_vi">Trung → Việt</option>
+                <option value="vi_to_cn">Việt → Trung</option>
+              </select>
+              <select id="w-filter-sec" class="select compact-select" aria-label="Lọc phần">
+                <option value="all">Tất cả phần (1–8)</option>
+                <option value="1">Phần 1 (1–25)</option>
+                <option value="2">Phần 2 (26–50)</option>
+                <option value="3">Phần 3 (51–75)</option>
+                <option value="4">Phần 4 (76–100)</option>
+                <option value="5">Phần 5 (101–125)</option>
+                <option value="6">Phần 6 (126–150)</option>
+                <option value="7">Phần 7 (151–175)</option>
+                <option value="8">Phần 8 (176–200)</option>
+              </select>
+              <span class="deck-meta" id="w-filter-summary" style="margin-left:auto;"></span>
+            </div>
+            <div class="skill-list" id="folder-writing-list"></div>
+            <div class="writing-pagination" id="w-pagination" hidden>
+              <button class="btn btn-outline btn-sm" id="w-prev-page-btn" type="button">← Trang trước</button>
+              <span class="deck-meta" id="w-page-label">Trang 1 / 1</span>
+              <span class="w-page-jump">
+                <input type="number" id="w-page-input" class="input w-page-input" min="1" placeholder="Số trang" aria-label="Nhập số trang cần tới" />
+                <button class="btn btn-secondary btn-sm" id="w-jump-page-btn" type="button">Đi</button>
+              </span>
+              <button class="btn btn-outline btn-sm" id="w-next-page-btn" type="button">Trang sau →</button>
+            </div>
+          </div>
+
+          <!-- Skill: Reading -->
+          <div class="skill-panel" id="skill-panel-reading">
+            <div class="section-head tight">
+              <h2>Bài đọc hiểu</h2>
+              <button class="btn btn-primary btn-sm" id="toggle-add-reading-btn">+ Thêm bài đọc</button>
+            </div>
+            <form class="card-panel inline-add-form" id="add-reading-form" hidden>
+              <div class="field-group">
+                <label for="r-title">Tiêu đề bài đọc</label>
+                <input type="text" id="r-title" class="input" placeholder="Ví dụ: Buổi sáng của Lý Văn" required />
+              </div>
+              <div class="field-group">
+                <label for="r-text-cn">Đoạn văn tiếng Trung</label>
+                <textarea id="r-text-cn" rows="4" placeholder="我叫李文，是大学生。每天早上七点起床……" required></textarea>
+              </div>
+              <div class="field-group">
+                <label for="r-text-py">Pinyin (tùy chọn)</label>
+                <textarea id="r-text-py" rows="2" placeholder="Wǒ jiào Lǐ Wén..."></textarea>
+              </div>
+              <div class="field-group">
+                <label for="r-text-vi">Bản dịch tiếng Việt (tùy chọn)</label>
+                <textarea id="r-text-vi" rows="2" placeholder="Tôi tên là Lý Văn..."></textarea>
+              </div>
+              <div class="header-actions" style="margin-top:12px;">
+                <button class="btn btn-primary btn-sm" type="submit">Lưu bài đọc</button>
+                <button class="btn btn-ghost btn-sm" type="button" id="cancel-add-reading-btn">Hủy</button>
+              </div>
+            </form>
+            <div class="skill-list" id="folder-reading-list"></div>
+          </div>
+
+          <!-- Skill: Listening -->
+          <div class="skill-panel" id="skill-panel-listening">
+            <div class="section-head tight">
+              <h2>Luyện nghe tiếng Trung</h2>
+              <button class="btn btn-primary btn-sm" id="toggle-add-listening-btn">+ Thêm bài nghe</button>
+            </div>
+            <form class="card-panel inline-add-listening-form inline-add-form" id="add-listening-form" hidden>
+              <div class="field-group">
+                <label for="l-title">Tiêu đề bài nghe</label>
+                <input type="text" id="l-title" class="input" placeholder="Ví dụ: Hỏi giá hoa quả" required />
+              </div>
+              <div class="field-group">
+                <label for="l-text-cn">Nội dung tiếng Trung (web sẽ tự đọc bằng giọng zh-CN)</label>
+                <textarea id="l-text-cn" rows="3" placeholder="请问，苹果多少钱一斤？苹果三块五一斤。" required></textarea>
+              </div>
+              <div class="field-row">
+                <div class="field-group flex-1">
+                  <label for="l-text-py">Pinyin (tùy chọn)</label>
+                  <input type="text" id="l-text-py" class="input" placeholder="Qǐngwèn, píngguǒ duōshao qián yì jīn?" />
+                </div>
+                <div class="field-group flex-1">
+                  <label for="l-text-vi">Nghĩa tiếng Việt (tùy chọn)</label>
+                  <input type="text" id="l-text-vi" class="input" placeholder="Xin hỏi, táo bao nhiêu tiền một cân?" />
+                </div>
+              </div>
+              <div class="header-actions" style="margin-top:12px;">
+                <button class="btn btn-primary btn-sm" type="submit">Lưu bài nghe</button>
+                <button class="btn btn-ghost btn-sm" type="button" id="cancel-add-listening-btn">Hủy</button>
+              </div>
+            </form>
+            <div class="skill-list" id="folder-listening-list"></div>
+          </div>
+          <!-- Skill: PowerPoint (Google Drive) -->
+          <div class="skill-panel" id="skill-panel-pptx">
+            <div class="section-head tight">
+              <div>
+                <h2>Bài giảng PowerPoint (Google Drive)</h2>
+                <div class="deck-meta">Mở xem trực tuyến hoặc tải từng file <code>.pptx</code> từ thư mục <strong>PPT HSK 3.0</strong>.</div>
+              </div>
+              <a class="btn btn-outline btn-sm" href="https://drive.google.com/drive/u/1/folders/1pIITv1bnQ0HnostTTC80GlicckPKQF3U" target="_blank" rel="noopener">↗ Mở cả thư mục Drive</a>
+            </div>
+            <div class="pptx-list" id="folder-pptx-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- GRAMMAR -->
+      <section class="view" id="view-grammar">
+        <div class="view-header">
+          <div>
+            <h1>Ngữ pháp HSK 1–4</h1>
+            <p class="subtitle">Tổng hợp <strong>32 cấu trúc ngữ pháp trọng tâm</strong> (HSK 1–4). Mỗi cấu trúc đều có công thức, giải thích ngắn gọn và <strong>đủ 5 câu ví dụ</strong> kèm Pinyin, dịch nghĩa &amp; nút nghe phát âm.</p>
+          </div>
+        </div>
+
+        <div class="grammar-toolbar">
+          <div class="quick-prompts" id="grammar-level-chips" style="margin-bottom:0;">
+            <button class="chip active" data-glevel="all">Tất cả (32)</button>
+            <button class="chip" data-glevel="HSK 1">HSK 1 (8)</button>
+            <button class="chip" data-glevel="HSK 2">HSK 2 (8)</button>
+            <button class="chip" data-glevel="HSK 3">HSK 3 (8)</button>
+            <button class="chip" data-glevel="HSK 4">HSK 4 (8)</button>
+          </div>
+          <input type="text" id="grammar-search-input" class="input grammar-search" placeholder="Tìm cấu trúc (vd: 比, 把, 虽然, 只要...)" />
+        </div>
+
+        <div class="grammar-grid" id="grammar-list"></div>
+      </section>
+
+      <!-- FLASHCARDS -->
+      <section class="view" id="view-flashcards">
+        <div class="view-header">
+          <div>
+            <h1>Học Flashcard</h1>
+            <p class="subtitle">Bấm vào thẻ (hoặc phím <kbd>Space</kbd>) để lật, nghe phát âm tiếng Trung và tự đánh giá độ nhớ.</p>
+          </div>
+          <div class="header-actions inline-controls">
+            <select id="fc-deck-select" class="select" aria-label="Chọn bộ thẻ"></select>
+            <label class="toggle-chip">
+              <input type="checkbox" id="fc-show-pinyin" checked />
+              <span>Hiện Pinyin mặt trước</span>
+            </label>
+            <label class="toggle-chip">
+              <input type="checkbox" id="fc-only-due" />
+              <span>Chỉ từ cần ôn</span>
+            </label>
+            <button class="btn btn-primary btn-sm" id="fc-add-card-btn" type="button">+ Tạo thẻ kiểu Anki</button>
+          </div>
+        </div>
+
+        <div class="fc-progress-row">
+          <div class="progress-bar"><div class="progress-fill" id="fc-progress-fill"></div></div>
+          <span class="fc-counter" id="fc-counter">0 / 0</span>
+        </div>
+
+        <div class="fc-stage" id="fc-stage">
+          <div class="flashcard" id="flashcard" tabindex="0" role="button" aria-label="Lật thẻ flashcard">
+            <div class="flashcard-inner">
+              <!-- Front -->
+              <div class="flashcard-face flashcard-front">
+                <div class="fc-top-bar">
+                  <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+                    <span class="badge" id="fc-pos">Động từ</span>
+                    <span class="badge soft" id="fc-deck-label">Bộ thẻ</span>
+                  </div>
+                  <button class="btn btn-ghost btn-sm danger-text" id="fc-delete-card-btn" type="button" title="Xóa thẻ này">🗑 Xóa thẻ</button>
+                </div>
+                <div class="fc-center">
+                  <div class="fc-img-wrap" id="fc-img-wrap" hidden>
+                    <img id="fc-image" class="fc-img" alt="Hình minh họa từ vựng" />
+                  </div>
+                  <div class="fc-hanzi" id="fc-hanzi">准备</div>
+                  <div class="fc-pinyin" id="fc-pinyin">zhǔnbèi</div>
+                </div>
+                <div class="fc-bottom-bar">
+                  <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+                    <button class="btn btn-outline btn-sm" id="fc-speak-btn" type="button">🔊 Đọc từ</button>
+                    <button class="btn btn-ghost btn-sm" id="fc-speak-slow-btn" type="button">🐢 Chậm</button>
+                    <button class="btn btn-secondary btn-sm" id="fc-mp3-btn" type="button" hidden>♫ Audio bài khóa</button>
+                  </div>
+                  <span class="fc-hint">Chạm để xem nghĩa</span>
+                </div>
+              </div>
+
+              <!-- Back -->
+              <div class="flashcard-face flashcard-back">
+                <div class="fc-top-bar">
+                  <span class="badge jade" id="fc-hanzi-back">准备 · zhǔnbèi</span>
+                  <div style="display:flex;gap:6px;align-items:center;">
+                    <button class="btn btn-ghost btn-sm" id="fc-speak-back-btn" type="button">🔊 Nghe ví dụ</button>
+                    <button class="btn btn-ghost btn-sm danger-text" id="fc-delete-card-back-btn" type="button" title="Xóa thẻ này">🗑 Xóa</button>
+                  </div>
+                </div>
+                <div class="fc-back-content">
+                  <div class="fc-meaning" id="fc-meaning">chuẩn bị</div>
+                  <div class="fc-example-box">
+                    <div class="fc-example-cn" id="fc-example-cn">我准备去中国旅游。</div>
+                    <div class="fc-example-py" id="fc-example-py">Wǒ zhǔnbèi qù Zhōngguó lǚyóu.</div>
+                    <div class="fc-example-vi" id="fc-example-vi">Tôi chuẩn bị đi du lịch Trung Quốc.</div>
+                  </div>
+                  <div class="fc-note" id="fc-note">
+                    <strong>Ghi chú:</strong> Thường đứng trước động từ khác để chỉ dự định.
+                  </div>
+                </div>
+                <div class="fc-bottom-bar">
+                  <span class="fc-hint">Chọn mức độ nhớ ở bên dưới</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="fc-empty" id="fc-empty" hidden>
+            <div class="fc-empty-emoji">🎉</div>
+            <h3>Bạn đã ôn xong hết thẻ trong mục này!</h3>
+            <p>Tắt bộ lọc "Chỉ từ cần ôn" để xem lại toàn bộ hoặc tạo đề thi để kiểm tra nhé.</p>
+            <div class="header-actions center">
+              <button class="btn btn-secondary" id="fc-review-all-btn">Ôn lại toàn bộ</button>
+              <button class="btn btn-primary" data-goto="quiz">Làm đề kiểm tra</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="rating-bar" id="fc-rating-bar">
+          <button class="rate-btn again" data-rate="1">
+            <strong>Quên</strong>
+            <span>1 · Lặp lại ngay</span>
+          </button>
+          <button class="rate-btn hard" data-rate="2">
+            <strong>Khó</strong>
+            <span>2 · Sau 1 ngày</span>
+          </button>
+          <button class="rate-btn good" data-rate="3">
+            <strong>Nhớ</strong>
+            <span>3 · Sau 3+ ngày</span>
+          </button>
+          <button class="rate-btn easy" data-rate="4">
+            <strong>Rất dễ</strong>
+            <span>4 · Sau 7+ ngày</span>
+          </button>
+        </div>
+
+        <div class="fc-nav-row">
+          <button class="btn btn-ghost btn-sm" id="fc-prev-btn">← Thẻ trước</button>
+          <button class="btn btn-ghost btn-sm" id="fc-shuffle-btn">⇄ Trộn ngẫu nhiên</button>
+          <button class="btn btn-ghost btn-sm" id="fc-next-btn">Thẻ sau →</button>
+        </div>
+      </section>
+
+      <!-- IMPORT FILE -> FLASHCARD -->
+      <section class="view" id="view-import">
+        <div class="view-header">
+          <div>
+            <h1>Tạo Flashcard từ File</h1>
+            <p class="subtitle">Tải lên file <code>.txt</code>, <code>.csv</code>, <code>.json</code> để tách tự động ngay lập tức. Khi nối <strong>Gemini API Key</strong>, bạn có thể tải cả <strong>PDF hoặc ảnh chụp sách</strong>.</p>
+          </div>
+          <button class="btn btn-secondary" id="load-demo-file-btn">✨ Nạp thử file mẫu HSK 2</button>
+        </div>
+
+        <div class="import-layout">
+          <div class="card-panel">
+            <div class="dropzone" id="dropzone">
+              <input type="file" id="file-input" accept=".txt,.csv,.json,.pdf,.png,.jpg,.jpeg,.webp" hidden />
+              <div class="drop-icon">📄</div>
+              <h3>Kéo thả file vào đây hoặc bấm để chọn</h3>
+              <p>Hỗ trợ: <strong>.txt, .csv, .json</strong> (offline) · <strong>.pdf</strong> (tự trích xuất chữ cho Groq, OpenRouter, Ollama &amp; Gemini) · <strong>.png, .jpg</strong> (cần model có vision)</p>
+              <button class="btn btn-primary btn-sm" id="pick-file-btn" type="button">Chọn file từ máy</button>
+            </div>
+
+            <div class="field-group">
+              <label for="paste-input">Hoặc dán trực tiếp danh sách từ vựng / đoạn văn tiếng Trung</label>
+              <textarea id="paste-input" rows="5" placeholder="Ví dụ:&#10;手机 | shǒujī | điện thoại | 我的手机没有电了。 | Điện thoại tôi hết pin rồi.&#10;眼镜 | yǎnjìng | kính mắt | 他戴着一副黑眼镜。 | Anh ấy đeo một cặp kính đen."></textarea>
+            </div>
+
+            <div class="field-row">
+              <div class="field-group flex-1">
+                <label for="import-folder-select">Folder mặc định</label>
+                <select id="import-folder-select" class="select full"></select>
+              </div>
+              <div class="field-group flex-1">
+                <label for="import-deck-name">Tên bộ thẻ mặc định</label>
+                <input type="text" id="import-deck-name" class="input" placeholder="Ví dụ: Bài 5 — Mua sắm" />
+              </div>
+            </div>
+
+            <div class="field-row import-actions-row">
+              <label class="toggle-chip">
+                <input type="checkbox" id="import-auto-split" checked />
+                <span>AI tự chia theo bài / chủ đề</span>
+              </label>
+              <div class="header-actions">
+                <select id="import-max-words" class="select compact-select" aria-label="Số từ tối đa">
+                  <option value="50">Tối đa 50 từ</option>
+                  <option value="200">Tối đa 200 từ</option>
+                  <option value="500">Tối đa 500 từ</option>
+                  <option value="1000" selected>Tối đa 1000 từ</option>
+                </select>
+                <button class="btn btn-outline btn-sm" id="stop-extract-btn" type="button" hidden>⏹ Dừng</button>
+                <button class="btn btn-primary" id="parse-btn" type="button">✨ Phân tích &amp; Tách thẻ</button>
+              </div>
+            </div>
+
+            <div class="status-banner" id="import-status" hidden></div>
+          </div>
+
+          <div class="card-panel">
+            <div class="section-head tight">
+              <div>
+                <h2>Xem trước &amp; Chia folder (<span id="preview-count">0</span>)</h2>
+                <div class="deck-meta" id="preview-route-summary">Có thể chọn folder và tên bộ thẻ riêng cho từng từ.</div>
+              </div>
+              <button class="btn btn-primary btn-sm" id="save-imported-btn" disabled>Lưu vào các folder</button>
+            </div>
+            <div class="preview-bulk-bar" id="preview-bulk-bar" hidden>
+              <span class="deck-meta">Gán nhanh tất cả vào:</span>
+              <select id="bulk-folder-select" class="select compact-select"></select>
+              <button class="btn btn-outline btn-sm" id="apply-bulk-folder-btn" type="button">Áp dụng tất cả</button>
+            </div>
+            <div id="import-preview-list" class="preview-list rich">
+              <p class="empty-hint">Chưa có dữ liệu xem trước. Hãy tải file PDF/TXT/CSV hoặc bấm <strong>"Nạp thử file mẫu HSK 2"</strong> ở góc phải trên để trải nghiệm ngay!</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUIZ GENERATOR (STUDY4 Style) -->
+      <section class="view" id="view-quiz">
+        <div class="view-header">
+          <div>
+            <h1>Phòng thi &amp; Luyện đề HSK</h1>
+            <p class="subtitle">Cấu trúc đề thi chuẩn <strong>HSK (Nghe + Đọc)</strong> theo giao diện luyện thi STUDY4 — có kiểm tra âm thanh, đồng hồ đếm ngược, đánh dấu câu hỏi ★, bật/tắt Pinyin <code>Aa</code> và chấm điểm chi tiết.</p>
+          </div>
+        </div>
+
+        <!-- STUDY4 Setup Card -->
+        <div class="s4-setup-card" id="quiz-config">
+          <div class="s4-setup-tabs" role="tablist">
+            <button type="button" class="s4-tab active" data-s4mode="practice">Luyện tập</button>
+            <button type="button" class="s4-tab" data-s4mode="full">Làm full test</button>
+            <button type="button" class="s4-tab" data-s4mode="library">Kho đề HSK 1–6</button>
+          </div>
+
+          <div class="s4-setup-body" id="s4-panel-config">
+            <div class="s4-protip" id="s4-protip">
+              <span class="s4-protip-icon">💡</span>
+              <span><strong>Pro tips:</strong> Hình thức luyện tập từng phần và chọn mức thời gian phù hợp sẽ giúp bạn tập trung vào giải đúng các câu hỏi thay vì phải chịu áp lực hoàn thành bài thi.</span>
+            </div>
+
+            <div class="s4-field-title">Chọn phần thi bạn muốn làm</div>
+            <div class="s4-part-list">
+              <label class="s4-part-item">
+                <input type="checkbox" id="s4-check-listening" checked />
+                <span class="s4-part-name">Listening (<span id="s4-listen-count">30</span> câu hỏi)</span>
+              </label>
+              <div class="s4-tag-row">
+                <span class="s4-tag">#[HSK Listening] Nghe từ vựng chọn nghĩa</span>
+                <span class="s4-tag">#[HSK Listening] Nghe câu chọn từ khóa</span>
+                <span class="s4-tag">#[HSK Listening] Choose the right answer</span>
+              </div>
+
+              <label class="s4-part-item" style="margin-top:14px;">
+                <input type="checkbox" id="s4-check-reading" checked />
+                <span class="s4-part-name">Reading (<span id="s4-read-count">30</span> câu hỏi)</span>
+              </label>
+              <div class="s4-tag-row">
+                <span class="s4-tag">#[HSK Reading] Choose the right meaning</span>
+                <span class="s4-tag">#[HSK Reading] Choose the right Pinyin</span>
+                <span class="s4-tag">#[HSK Reading] Fill in the gap</span>
+                <span class="s4-tag">#[HSK Reading] Meaning → Hanzi</span>
+              </div>
+            </div>
+
+            <div class="s4-select-grid">
+              <div class="s4-field">
+                <label for="quiz-deck-select">Nguồn từ vựng</label>
+                <select id="quiz-deck-select" class="s4-select"></select>
+              </div>
+              <div class="s4-field">
+                <label for="quiz-count-select">Tổng số câu hỏi</label>
+                <select id="quiz-count-select" class="s4-select">
+                  <option value="60" selected>60 câu chuẩn HSK (30 Nghe + 30 Đọc)</option>
+                  <option value="40">40 câu (20 Nghe + 20 Đọc)</option>
+                  <option value="20">20 câu (10 Nghe + 10 Đọc)</option>
+                  <option value="10">10 câu (5 Nghe + 5 Đọc · Nhanh)</option>
+                </select>
+              </div>
+              <div class="s4-field">
+                <label for="quiz-time-select">Giới hạn thời gian (Để trống để làm bài không giới hạn)</label>
+                <select id="quiz-time-select" class="s4-select">
+                  <option value="0">-- Chọn thời gian (Không giới hạn) --</option>
+                  <option value="15">15 phút</option>
+                  <option value="30">30 phút</option>
+                  <option value="45">45 phút</option>
+                  <option value="50" selected>50 phút (Chuẩn HSK)</option>
+                  <option value="60">60 phút</option>
+                </select>
+              </div>
+              <div class="s4-field">
+                <label for="quiz-mode-select">Chế độ câu hỏi</label>
+                <select id="quiz-mode-select" class="s4-select">
+                  <option value="hsk_full" selected>Chuẩn HSK (50% Nghe + 50% Đọc)</option>
+                  <option value="listening_only">Chỉ phần Bài nghe</option>
+                  <option value="reading_only">Chỉ phần Bài đọc</option>
+                  <option value="hanzi_to_meaning">Hán tự → Chọn nghĩa Việt</option>
+                  <option value="hanzi_to_pinyin">Hán tự → Chọn Pinyin đúng</option>
+                  <option value="meaning_to_hanzi">Nghĩa Việt → Chọn Hán tự</option>
+                  <option value="cloze">Điền từ vào câu ví dụ</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="header-actions" style="margin-top:18px;align-items:center;">
+              <button class="s4-btn-primary" id="start-quiz-btn" type="button">LUYỆN TẬP</button>
+              <button class="btn btn-secondary" id="start-ai-quiz-btn" type="button">✨ Tạo đề nâng cao bằng AI</button>
+              <button class="btn btn-outline btn-sm" id="stop-ai-quiz-btn" type="button" hidden>⏹ Dừng &amp; Làm ngay</button>
+            </div>
+
+            <div id="quiz-gen-progress" style="margin-top:14px;" hidden>
+              <div style="display:flex;justify-content:space-between;align-items:center;font-size:13px;margin-bottom:6px;gap:10px;flex-wrap:wrap;">
+                <strong id="quiz-gen-label">Đang chuẩn bị...</strong>
+                <span class="deck-meta" id="quiz-gen-stats">0.0s · 0 câu/giây</span>
+              </div>
+              <div class="progress-bar"><div class="progress-fill" id="quiz-gen-fill"></div></div>
+            </div>
+            <div class="status-banner" id="quiz-status" hidden></div>
+          </div>
+        </div>
+
+        <!-- Pre-test Audio Check Card (STUDY4 style) -->
+        <div class="s4-audio-check" id="s4-audio-check" hidden>
+          <div class="s4-bgm-card" id="s4-bgm-card">
+            <div class="s4-bgm-head">
+              <div>
+                <div class="s4-bgm-label">🎵 Nhạc nền mở màn đề thi (Random Top 10 BIGBANG)</div>
+                <div class="s4-bgm-title" id="s4-bgm-title">Chưa có file MP3 cục bộ</div>
+              </div>
+              <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+                <input type="file" id="s4-bgm-file-input" accept="audio/*" multiple hidden />
+                <button type="button" class="btn btn-outline btn-sm" id="s4-bgm-pick-btn">📁 Chọn nhạc MP3</button>
+                <button type="button" class="btn btn-outline btn-sm" id="s4-bgm-shuffle-btn">🔀 Đổi bài</button>
+                <button type="button" class="btn btn-ghost btn-sm" id="s4-bgm-stop-btn">⏹ Tắt nhạc</button>
+                <a class="btn btn-outline btn-sm" id="s4-bgm-yt-link" href="https://www.youtube.com/watch?v=2ips2mM7Zqw" target="_blank" rel="noopener">↗ Nghe gốc</a>
+              </div>
+            </div>
+            <audio id="s4-bgm-audio" controls preload="none" style="width:100%;height:36px;" hidden></audio>
+            <div class="s4-bgm-hint" id="s4-bgm-hint">
+              Chọn các file nhạc <code>.mp3</code> bạn có sẵn trên máy (hoặc bỏ vào thư mục <code>music/</code>) để phát nền không hiện MV.
+            </div>
+          </div>
+
+          <p class="s4-audio-check-text">
+            You are listening to a system audio test. Please adjust the volume as needed. If you can't hear the audio, please check if your device is muted or audio playback permissions are disabled.
+          </p>
+          <div class="s4-volume-row">
+            <span class="s4-vol-icon">🔊</span>
+            <input type="range" id="s4-volume-slider" class="s4-volume-slider" min="0" max="100" value="100" />
+            <span class="s4-vol-pct" id="s4-volume-pct">100%</span>
+          </div>
+          <div class="s4-audio-check-actions">
+            <button type="button" class="s4-audio-test-btn" id="s4-audio-test-btn" title="Nghe thử âm thanh">▶</button>
+            <button type="button" class="s4-start-orange-btn" id="s4-audio-start-btn">Bắt đầu</button>
+          </div>
+        </div>
+
+        <!-- Real Exam Library grouped by HSK 1 - HSK 6 -->
+        <div class="card-panel" id="exam-library-panel" style="margin-top:18px;">
+          <div class="section-head tight">
+            <div>
+              <h2>Kho đề thi thật (HSK 1 – HSK 6)</h2>
+              <div class="deck-meta">Tải sẵn về máy — mở PDF đề thi kèm đáp án và nghe MP3 trực tiếp ngay trên web.</div>
+            </div>
+            <a class="btn btn-outline btn-sm" href="https://study4.com/tests/hsk-1/" target="_blank" rel="noopener">↗ Mở STUDY4 HSK</a>
+          </div>
+          <div class="quick-prompts" id="exam-level-chips" style="margin:12px 0;">
+            <button class="chip" data-elevel="HSK 1">HSK 1 (18)</button>
+            <button class="chip active" data-elevel="HSK 2">HSK 2 (12 offline + 16)</button>
+            <button class="chip" data-elevel="HSK 3">HSK 3 (33)</button>
+            <button class="chip" data-elevel="HSK 4">HSK 4 (42)</button>
+            <button class="chip" data-elevel="HSK 5">HSK 5 (40)</button>
+            <button class="chip" data-elevel="HSK 6">HSK 6 (31)</button>
+          </div>
+          <div class="pptx-list" id="exam-library-list"></div>
+        </div>
+
+        <!-- Legacy inline container hidden when STUDY4 runner is active -->
+        <div class="card-panel" id="quiz-active" hidden>
+          <div class="quiz-topbar">
+            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+              <span class="badge" id="quiz-section-badge">🎧 PHẦN NGHE</span>
+              <span class="badge soft" id="quiz-progress-label">Câu 1 / 60</span>
+            </div>
+            <span class="badge jade" id="quiz-score-live">Đúng: 0</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" id="quiz-progress-fill"></div></div>
+          <div class="quiz-question-box">
+            <div class="quiz-q-type" id="quiz-q-type">Nghe và chọn đáp án đúng</div>
+            <div class="quiz-img-wrap" id="quiz-img-wrap" hidden>
+              <img id="quiz-image" class="quiz-img" alt="Hình minh họa câu hỏi" />
+            </div>
+            <div class="quiz-q-main" id="quiz-q-main">准备</div>
+            <div class="quiz-q-sub" id="quiz-q-sub"></div>
+            <div class="header-actions center" style="margin-top:8px;">
+              <button class="btn btn-primary btn-sm" id="quiz-speak-btn" type="button">🔊 Nghe câu hỏi</button>
+              <button class="btn btn-outline btn-sm" id="quiz-speak-slow-btn" type="button">🐢 Nghe chậm</button>
+            </div>
+          </div>
+          <div class="quiz-options" id="quiz-options"></div>
+          <div class="quiz-explanation" id="quiz-explanation" hidden></div>
+          <div class="quiz-footer">
+            <button class="btn btn-ghost btn-sm" id="quiz-quit-btn">Hủy đề</button>
+            <button class="btn btn-primary" id="quiz-next-btn" disabled>Câu tiếp theo →</button>
+          </div>
+        </div>
+
+        <!-- Quiz Result Card -->
+        <div class="card-panel" id="quiz-result" hidden>
+          <div class="result-hero">
+            <div class="result-score" id="result-score">48 / 60</div>
+            <h2 id="result-title">Làm tốt lắm!</h2>
+            <p class="subtitle" id="result-subtitle">Bạn nắm vững 80% câu hỏi trong đề này.</p>
+            <div class="header-actions center" id="result-breakdown" style="margin-top:12px;"></div>
+          </div>
+          <div class="header-actions center">
+            <button class="btn btn-secondary" id="quiz-retry-wrong-btn" hidden>Ôn lại câu sai</button>
+            <button class="btn btn-primary" id="quiz-new-btn">Tạo đề mới</button>
+          </div>
+          <div id="result-review-list" class="review-list"></div>
+        </div>
+      </section>
+
+      <!-- AI TUTOR -->
+      <section class="view" id="view-tutor">
+        <div class="view-header">
+          <div>
+            <h1>AI Gia sư HSK 2</h1>
+            <p class="subtitle">Hỏi ngữ pháp, tra từ trong bộ thẻ của bạn, luyện hội thoại hoặc nhờ AI sửa câu tiếng Trung.</p>
+          </div>
+          <button class="btn btn-ghost btn-sm" id="tutor-clear-btn">Xóa đoạn chat</button>
+        </div>
+
+        <div class="quick-prompts" id="quick-prompts">
+          <button class="chip" data-prompt="Giải thích cấu trúc so sánh với 比 trong HSK 2 kèm ví dụ">Cấu trúc 比</button>
+          <button class="chip" data-prompt="Phân biệt 就 và 才 đơn giản dễ nhớ">Phân biệt 就 / 才</button>
+          <button class="chip" data-prompt="Cách dùng từ 离 để nói khoảng cách">Cách dùng 离</button>
+          <button class="chip" data-prompt="Cho tôi một đoạn hội thoại ngắn HSK 2 chủ đề gọi món ăn">Hội thoại gọi món</button>
+          <button class="chip" data-prompt="Cho tôi 3 câu luyện dịch Việt - Trung trình độ HSK 2">Luyện dịch câu</button>
+        </div>
+
+        <div class="chat-shell card-panel">
+          <div class="chat-messages" id="chat-messages"></div>
+          <form class="chat-input-row" id="chat-form">
+            <input type="text" id="chat-input" class="input flex-1" placeholder="Hỏi AI về ngữ pháp, từ vựng HSK 2 hoặc gõ 1 câu tiếng Trung để sửa..." autocomplete="off" />
+            <button class="btn btn-primary" type="submit" id="chat-send-btn">Gửi</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Mobile bottom nav -->
+    <nav class="mobile-nav" aria-label="Điều hướng di động">
+      <button class="mnav-item active" data-view="dashboard"><span>◫</span><small>Tổng quan</small></button>
+      <button class="mnav-item" data-view="folders"><span>▤</span><small>Thư mục</small></button>
+      <button class="mnav-item" data-view="flashcards"><span>▣</span><small>Thẻ</small></button>
+      <button class="mnav-item" data-view="quiz"><span>✎</span><small>Đề thi</small></button>
+      <button class="mnav-item" data-view="tutor"><span>✦</span><small>Gia sư</small></button>
+    </nav>
+  </div>
+
+  <!-- Folder Create/Rename Modal -->
+  <div class="modal-backdrop" id="folder-modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="folder-modal-title">
+      <div class="modal-head">
+        <h2 id="folder-modal-title">Tạo thư mục mới</h2>
+        <button class="btn btn-ghost btn-sm" id="close-folder-modal-btn" aria-label="Đóng">✕</button>
+      </div>
+      <form id="folder-modal-form">
+        <div class="modal-body">
+          <div class="field-group" style="margin-top:0;">
+            <label for="folder-name-input">Tên thư mục</label>
+            <input type="text" id="folder-name-input" class="input" placeholder="Ví dụ: HSK 3, HSK 4, Đề thi thử..." required />
+          </div>
+          <div class="field-group">
+            <label>Biểu tượng</label>
+            <div class="icon-picker" id="folder-icon-picker">
+              <button type="button" class="icon-choice active" data-icon="📘">📘</button>
+              <button type="button" class="icon-choice" data-icon="📕">📕</button>
+              <button type="button" class="icon-choice" data-icon="📗">📗</button>
+              <button type="button" class="icon-choice" data-icon="📙">📙</button>
+              <button type="button" class="icon-choice" data-icon="📝">📝</button>
+              <button type="button" class="icon-choice" data-icon="🎧">🎧</button>
+              <button type="button" class="icon-choice" data-icon="🏆">🏆</button>
+              <button type="button" class="icon-choice" data-icon="📂">📂</button>
+            </div>
+          </div>
+          <div class="field-group">
+            <label for="folder-desc-input">Mô tả ngắn (tùy chọn)</label>
+            <input type="text" id="folder-desc-input" class="input" placeholder="Ví dụ: Ôn tập từ vựng, viết câu, đọc và nghe HSK 3" />
+          </div>
+        </div>
+        <div class="modal-foot" style="justify-content:flex-end;">
+          <button class="btn btn-ghost" type="button" id="cancel-folder-modal-btn">Hủy</button>
+          <button class="btn btn-primary" type="submit" id="save-folder-modal-btn">Tạo thư mục</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Anki-style Add Card Modal -->
+  <div class="modal-backdrop" id="anki-card-modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="anki-modal-title">
+      <div class="modal-head">
+        <h2 id="anki-modal-title">Tạo Flashcard mới (kiểu Anki)</h2>
+        <button class="btn btn-ghost btn-sm" id="close-anki-modal-btn" aria-label="Đóng">✕</button>
+      </div>
+      <form id="anki-card-form">
+        <div class="modal-body">
+          <div class="field-row" style="margin-top:0;">
+            <div class="field-group flex-1" style="margin-top:0;">
+              <label for="anki-folder-select">Thư mục (Folder)</label>
+              <select id="anki-folder-select" class="select full"></select>
+            </div>
+            <div class="field-group flex-1" style="margin-top:0;">
+              <label for="anki-deck-input">Bộ thẻ (Deck)</label>
+              <input type="text" id="anki-deck-input" class="input" list="anki-deck-suggestions" placeholder="Chọn hoặc nhập tên bộ mới..." required />
+              <datalist id="anki-deck-suggestions"></datalist>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field-group flex-1">
+              <label for="anki-hanzi-input">Mặt trước — Chữ Hán / Từ khóa</label>
+              <input type="text" id="anki-hanzi-input" class="input" placeholder="Ví dụ: 准备" required />
+            </div>
+            <div class="field-group flex-1">
+              <label for="anki-pinyin-input">Pinyin (tùy chọn)</label>
+              <input type="text" id="anki-pinyin-input" class="input" placeholder="Ví dụ: zhǔnbèi" />
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field-group flex-1">
+              <label for="anki-meaning-input">Mặt sau — Nghĩa tiếng Việt</label>
+              <input type="text" id="anki-meaning-input" class="input" placeholder="Ví dụ: chuẩn bị" required />
+            </div>
+            <div class="field-group" style="width:140px;">
+              <label for="anki-pos-input">Từ loại</label>
+              <input type="text" id="anki-pos-input" class="input" placeholder="dt., đgt., tt.…" />
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="anki-ex-cn-input">Câu ví dụ tiếng Trung (tùy chọn)</label>
+            <input type="text" id="anki-ex-cn-input" class="input" placeholder="我准备去中国旅游。" />
+          </div>
+
+          <div class="field-row">
+            <div class="field-group flex-1">
+              <label for="anki-ex-py-input">Pinyin ví dụ</label>
+              <input type="text" id="anki-ex-py-input" class="input" placeholder="Wǒ zhǔnbèi qù Zhōngguó lǚyóu." />
+            </div>
+            <div class="field-group flex-1">
+              <label for="anki-ex-vi-input">Nghĩa câu ví dụ</label>
+              <input type="text" id="anki-ex-vi-input" class="input" placeholder="Tôi chuẩn bị đi du lịch Trung Quốc." />
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="anki-note-input">Ghi chú ngữ pháp / Mẹo nhớ (Extra)</label>
+            <input type="text" id="anki-note-input" class="input" placeholder="Thường đứng trước động từ khác để chỉ dự định." />
+          </div>
+
+          <div class="field-group">
+            <label for="anki-img-file">Hình ảnh minh họa (chọn ảnh từ máy hoặc dán — tùy chọn)</label>
+            <input type="file" id="anki-img-file" accept="image/*" class="input" />
+            <div class="anki-img-preview-row" id="anki-img-preview-row" hidden>
+              <img id="anki-img-preview" class="anki-img-thumb" alt="Xem trước ảnh" />
+              <button type="button" class="btn btn-ghost btn-sm danger-text" id="anki-img-clear-btn">Bỏ ảnh</button>
+            </div>
+          </div>
+
+          <div class="status-banner" id="anki-modal-status" hidden></div>
+        </div>
+        <div class="modal-foot" style="justify-content:flex-end;">
+          <button type="button" class="btn btn-ghost" id="cancel-anki-modal-btn">Đóng</button>
+          <button type="submit" class="btn btn-secondary" data-save-mode="add-more">Lưu &amp; Thêm thẻ tiếp</button>
+          <button type="submit" class="btn btn-primary" data-save-mode="close">Lưu thẻ</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Settings Modal -->
+  <div class="modal-backdrop" id="settings-modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+      <div class="modal-head">
+        <h2 id="settings-title">Cài đặt &amp; Kết nối AI</h2>
+        <button class="btn btn-ghost btn-sm" id="close-settings-btn" aria-label="Đóng">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="subtitle small">
+          Chọn nhà cung cấp AI bạn muốn dùng. Khi chưa nối AI (hoặc chọn chế độ mẫu), web vẫn hoạt động đầy đủ với dữ liệu HSK 2 offline.
+          <strong>OpenRouter</strong> &amp; <strong>Groq</strong> có gói miễn phí không cần thẻ; <strong>Ollama</strong> chạy offline ngay trên máy (0 đồng, không giới hạn).
+        </p>
+
+        <div class="field-row">
+          <div class="field-group flex-1">
+            <label for="api-provider-select">Nhà cung cấp AI</label>
+            <select id="api-provider-select" class="select full">
+              <option value="openrouter">OpenRouter (Khuyên dùng · Có model Free)</option>
+              <option value="groq">Groq (Rất nhanh · Có gói Free)</option>
+              <option value="ollama">Ollama (Offline trên máy · Không cần key)</option>
+              <option value="gemini">Google Gemini (AI Studio)</option>
+            </select>
+          </div>
+          <div class="field-group flex-1">
+            <label for="tts-rate-select">Tốc độ đọc tiếng Trung</label>
+            <select id="tts-rate-select" class="select full">
+              <option value="0.9">Bình thường (0.9x)</option>
+              <option value="0.7">Chậm cho người mới (0.7x)</option>
+              <option value="1.05">Tự nhiên (1.05x)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-group" id="api-key-group">
+          <label for="api-key-input" id="api-key-label">API Key (chỉ lưu trong trình duyệt của bạn)</label>
+          <div class="input-with-btn">
+            <input type="password" id="api-key-input" class="input flex-1" placeholder="sk-or-v1-..." autocomplete="off" />
+            <button class="btn btn-outline btn-sm" id="toggle-key-vis-btn" type="button">Hiện</button>
+          </div>
+        </div>
+
+        <div class="field-group" id="ollama-url-group" hidden>
+          <label for="ollama-url-input">Địa chỉ Ollama local</label>
+          <input type="text" id="ollama-url-input" class="input" placeholder="http://localhost:11434" autocomplete="off" />
+        </div>
+
+        <div class="field-group">
+          <label for="api-model-input">Model AI (có thể chọn gợi ý hoặc tự gõ tên model)</label>
+          <div class="input-with-btn">
+            <input type="text" id="api-model-input" class="input flex-1" list="api-model-suggestions" placeholder="Tên model..." autocomplete="off" />
+            <button class="btn btn-secondary btn-sm" id="test-api-btn" type="button">Kiểm tra</button>
+          </div>
+          <datalist id="api-model-suggestions"></datalist>
+          <div class="field-hint" id="provider-help-text"></div>
+        </div>
+
+        <div class="status-banner" id="settings-status" hidden></div>
+
+        <div class="modal-tip">
+          <strong>Lưu ý bảo mật:</strong> Key chỉ lưu trong <code>localStorage</code> trên máy của bạn. Nếu đưa web lên mạng cho nhiều người dùng, hãy chuyển lệnh gọi AI sang backend.
+        </div>
+      </div>
+      <div class="modal-foot">
+        <button class="btn btn-ghost btn-sm danger-text" id="reset-data-btn">Khôi phục dữ liệu mẫu</button>
+        <div class="header-actions">
+          <button class="btn btn-secondary" id="clear-key-btn">Xóa Key</button>
+          <button class="btn btn-primary" id="save-settings-btn">Lưu cài đặt</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- In-app PDF Exam Viewer Modal -->
+  <div class="modal-backdrop" id="pdf-viewer-modal" hidden>
+    <div class="modal pdf-modal" role="dialog" aria-modal="true" aria-labelledby="pdf-viewer-title">
+      <div class="modal-head">
+        <h2 id="pdf-viewer-title">Đề thi PDF</h2>
+        <div style="display:flex;gap:8px;align-items:center;">
+          <a class="btn btn-outline btn-sm" id="pdf-viewer-ext-link" href="#" target="_blank" rel="noopener">↗ Mở tab mới</a>
+          <button class="btn btn-ghost btn-sm" id="close-pdf-viewer-btn" aria-label="Đóng">✕</button>
+        </div>
+      </div>
+      <div class="pdf-modal-audio" id="pdf-viewer-audio-wrap" hidden>
+        <span>🎧 File nghe MP3:</span>
+        <audio id="pdf-viewer-audio" controls preload="metadata" style="flex:1;height:36px;"></audio>
+      </div>
+      <iframe id="pdf-viewer-frame" class="pdf-modal-frame" title="Xem đề thi PDF"></iframe>
+    </div>
+  </div>
+
+  <!-- Full-screen STUDY4-style Exam Runner Overlay -->
+  <div class="s4-overlay" id="s4-exam-overlay" hidden>
+    <header class="s4-top-bar">
+      <div class="s4-brand-row">
+        <span class="s4-logo-mark">汉</span>
+        <span class="s4-logo-text">HSK Studio</span>
+        <span class="s4-exam-title" id="s4-exam-title">HSK Sample Test</span>
+      </div>
+      <button type="button" class="s4-exit-btn" id="s4-exit-btn">Thoát</button>
+    </header>
+
+    <div class="s4-sub-bar">
+      <div class="s4-sub-left">
+        <span class="s4-active-section" id="s4-active-section">听力</span>
+        <button type="button" class="s4-tool-btn" id="s4-tool-audio" title="Phát lại câu nghe">🔊</button>
+        <button type="button" class="s4-tool-btn active" id="s4-tool-pinyin" title="Bật/tắt Pinyin &amp; cỡ chữ">Aa</button>
+        <button type="button" class="s4-tool-btn" id="s4-tool-bookmark" title="Đánh dấu câu này (★)">☆</button>
+      </div>
+      <div class="s4-sub-right">
+        <span class="s4-timer" id="s4-timer">50:00</span>
+        <button type="button" class="s4-submit-btn" id="s4-submit-btn">NỘP BÀI</button>
+      </div>
+    </div>
+
+    <div class="s4-progress-track">
+      <div class="s4-progress-line" id="s4-progress-line"></div>
+    </div>
+
+    <div class="s4-workspace">
+      <aside class="s4-sidebar" id="s4-sidebar"></aside>
+      <main class="s4-main-pane">
+        <div class="s4-q-card">
+          <div class="s4-q-header">
+            <span class="s4-q-num-badge" id="s4-q-num">1</span>
+            <div class="s4-audio-bar" id="s4-audio-bar" hidden>
+              <button type="button" class="s4-play-btn" id="s4-play-btn" title="Nghe câu hỏi">▶</button>
+              <div class="s4-seek-track">
+                <div class="s4-seek-fill" id="s4-seek-fill"></div>
+              </div>
+              <span class="s4-audio-time" id="s4-audio-time">0:00</span>
+              <select id="s4-speed-select" class="s4-speed-select" aria-label="Tốc độ đọc">
+                <option value="0.7">0.75x</option>
+                <option value="0.95" selected>1x</option>
+                <option value="1.2">1.25x</option>
+              </select>
+            </div>
+            <span class="s4-q-part-label" id="s4-q-part-label">Nghe và chọn đáp án đúng</span>
+          </div>
+
+          <div class="s4-q-body">
+            <div class="s4-q-img-wrap" id="s4-q-img-wrap" hidden>
+              <img id="s4-q-img" alt="Hình minh họa" />
+            </div>
+            <div class="s4-q-prompt" id="s4-q-prompt"></div>
+            <div class="s4-q-sub" id="s4-q-sub"></div>
+            <div class="s4-options-list" id="s4-options-list"></div>
+            <div class="s4-explanation" id="s4-explanation" hidden></div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <footer class="s4-bottom-bar">
+      <div class="s4-bottom-hint">
+        <span id="s4-answered-summary">Đã làm: 0 / 60</span>
+      </div>
+      <div class="s4-bottom-actions">
+        <button type="button" class="s4-nav-btn" id="s4-prev-btn">‹ Câu trước</button>
+        <button type="button" class="s4-nav-btn next" id="s4-next-btn">Câu sau ›</button>
+        <button type="button" class="s4-grid-btn" id="s4-toggle-sidebar-btn" title="Ẩn/hiện danh sách câu">☰</button>
+      </div>
+    </footer>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="data.js"></script>
+  <script src="hsk1_data.js"></script>
+  <script src="hsk1_writing_data.js"></script>
+  <script src="hsk2_data.js"></script>
+  <script src="grammar_data.js"></script>
+  <script src="pptx_links_data.js"></script>
+  <script src="exam_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
