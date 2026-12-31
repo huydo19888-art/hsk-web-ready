@@ -503,15 +503,17 @@
       label: "Ollama (Local)",
       keyPlaceholder: "",
       keyLabel: "",
-      defaultModel: "qwen2.5:3b",
+      defaultModel: "gemma4:e4b",
       suggestions: [
+        "gemma4:e4b",
+        "qwen3.5:9b",
         "qwen2.5:3b",
         "qwen2.5:7b",
         "qwen2.5:14b",
         "llama3.2:3b"
       ],
       helpHtml:
-        `Cài <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a> rồi chạy <code>ollama run qwen2.5:3b</code>. ` +
+        `Cài <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a> rồi chạy <code>ollama pull gemma4:e4b</code> hoặc <code>ollama run qwen3.5:9b</code>. ` +
         `Nếu mở trực tiếp file HTML bị lỗi CORS, chạy Ollama với <code>OLLAMA_ORIGINS=*</code>.`
     },
     gemini: {
