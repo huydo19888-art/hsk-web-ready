@@ -330,22 +330,27 @@
       }
     }
 
-    // Merge HSK 1 400 writing/translation sentences into f_hsk1.writing
-    const hsk1Writing = Array.isArray(window.HSK1_WRITING) ? window.HSK1_WRITING : [];
-    if (hsk1Writing.length) {
-      const f1 = st.folders.find((f) => f.id === "f_hsk1");
-      if (f1) {
-        f1.writing = Array.isArray(f1.writing) ? f1.writing : [];
-        const existingWMap = new Map(f1.writing.map((x) => [x.id, x]));
-        for (const wi of hsk1Writing) {
-          const prevW = existingWMap.get(wi.id);
-          if (!prevW) {
-            f1.writing.push(structuredClone(wi));
-            changed = true;
-          } else if (wi.answerPy && !prevW.answerPy) {
-            prevW.answerPy = wi.answerPy;
-            changed = true;
-          }
+    // Merge HSK 1, HSK 2, HSK 3 writing/translation sentences into their folders
+    const writingBundles = [
+      { folderId: "f_hsk1", list: window.HSK1_WRITING },
+      { folderId: "f_hsk2", list: window.HSK2_WRITING },
+      { folderId: "f_hsk3", list: window.HSK3_WRITING }
+    ];
+    for (const bundle of writingBundles) {
+      const items = Array.isArray(bundle.list) ? bundle.list : [];
+      if (!items.length) continue;
+      const folder = st.folders.find((f) => f.id === bundle.folderId);
+      if (!folder) continue;
+      folder.writing = Array.isArray(folder.writing) ? folder.writing : [];
+      const existingWMap = new Map(folder.writing.map((x) => [x.id, x]));
+      for (const wi of items) {
+        const prevW = existingWMap.get(wi.id);
+        if (!prevW) {
+          folder.writing.push(structuredClone(wi));
+          changed = true;
+        } else if (wi.answerPy && !prevW.answerPy) {
+          prevW.answerPy = wi.answerPy;
+          changed = true;
         }
       }
     }
@@ -712,6 +717,7 @@
       }
     }
     if (view === "grammar") renderGrammar();
+    if (view === "vocab") renderVocab();
     if (view === "import") populateFolderSelect();
     if (view === "flashcards") {
       populateDeckSelects();
@@ -1383,6 +1389,405 @@
     });
   }
 
+  let currentVocabLevel = "all";
+  let vocabPage = 1;
+  const VOCAB_PAGE_SIZE = 20;
+  let extraVocabItems = null; // loaded from IndexedDB/localStorage if user imported 312-page PDF
+
+  function highlightHanziHtml(sentence, hanzi) {
+    const safeS = escapeHtml(sentence || "");
+    const hz = (hanzi || "").trim();
+    if (!hz || !sentence || !sentence.includes(hz)) return safeS;
+    const safeHz = escapeHtml(hz);
+    return safeS.split(safeHz).join(`<mark class="vocab-hl">${safeHz}</mark>`);
+  }
+
+  function splitLeakedViAndEn(rawVi, rawEn, hz) {
+    let vi = (rawVi || "").replace(/\s+/g, " ").trim();
+    let en = (rawEn || "").replace(/\s+/g, " ").trim();
+    let leakedCn = "";
+    let leakedVi = "";
+
+    // Detect Chinese sentence accidentally merged into the Vietnamese meaning column
+    const cnMatch = vi.match(/([\u4e00-\u9fff][^\n]*?[。！？!?])/);
+    if (cnMatch) {
+      const idx = cnMatch.index;
+      const before = vi.slice(0, idx).trim();
+      leakedCn = cnMatch[1].trim();
+      leakedVi = vi.slice(idx + cnMatch[1].length).trim();
+      vi = before;
+    } else if (/[\u4e00-\u9fff]/.test(vi)) {
+      const idx = vi.search(/[\u4e00-\u9fff]/);
+      const before = vi.slice(0, idx).trim();
+      const after = vi.slice(idx).trim();
+      const mLatin = after.match(/^([\u4e00-\u9fff，。！？、；：（）“”‘’\s]+)(.*)$/);
+      if (mLatin) {
+        leakedCn = mLatin[1].trim();
+        leakedVi = (mLatin[2] || "").trim();
+      }
+      vi = before;
+    }
+
+    // If Vietnamese text accidentally spilled into the end of `en` (e.g. "Spare parts linh")
+    if (en) {
+      const vnDiacritic = /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/i;
+      const parts = en.split(/\s+/);
+      let spillStart = -1;
+      for (let i = 0; i < parts.length; i++) {
+        if (vnDiacritic.test(parts[i])) { spillStart = i; break; }
+      }
+      if (spillStart > 0) {
+        const spilled = parts.slice(spillStart).join(" ");
+        en = parts.slice(0, spillStart).join(" ").trim();
+        if (!vi) vi = spilled;
+      } else if (!vi && parts.length > 2 && /^[a-z]/.test(parts[parts.length - 1])) {
+        const last = parts[parts.length - 1];
+        if (!/^(to|of|in|on|at|for|with|by|and|or|the|a|an|up|out|off|as|is|be)$/i.test(last)) {
+          // Trailing lowercase word from Vietnamese meaning when `vi` became empty
+          if (leakedVi && leakedVi.length > 6) {
+            vi = last;
+            en = parts.slice(0, -1).join(" ").trim();
+          }
+        }
+      }
+    }
+
+    // Clean leftover punctuation/spaces on vi
+    vi = vi.replace(/^[\s\-–—·.,;:]+|[\s\-–—·.,;:]+$/g, "").trim();
+    en = en.replace(/^[\s\-–—·.,;:()]+|[\s\-–—·.,;:()]+$/g, "").trim();
+
+    // If vi is still empty after removing leaked CN, show a clean short fallback
+    if (!vi && leakedVi) {
+      vi = leakedVi;
+      leakedVi = "";
+    }
+    if (!vi && hz) vi = en || hz;
+
+    return { vi, en, leakedCn, leakedVi };
+  }
+
+  function normalizeVocab30Item(w) {
+    if (!w) return w;
+    const hz = (w.hanzi || "").trim();
+    const py = (w.pinyin || "").trim();
+    const { vi, en, leakedCn, leakedVi } = splitLeakedViAndEn(w.vi, w.en, hz);
+    const shortVi = ((vi.split(/[;,/]/)[0] || vi).replace(/[\u4e00-\u9fff]+/g, "").trim() || en || hz);
+
+    const rawExs = Array.isArray(w.examples) ? w.examples : [];
+    const exs = [];
+    const seenCn = new Set();
+
+    const pushEx = (cn, exPy, exVi) => {
+      const c = (cn || "").replace(/\s+/g, " ").trim();
+      if (!c || seenCn.has(c)) return;
+      let cleanVi = (exVi || "").replace(/\s+/g, " ").trim();
+      // Remove leaked Chinese sentence embedded inside template string
+      if (/^Hôm nay chúng ta học từ/i.test(cleanVi) && /[\u4e00-\u9fff]/.test(cleanVi)) {
+        cleanVi = `Hôm nay chúng ta học từ “${shortVi}”.`;
+      } else if (/^Bạn biết dùng từ/i.test(cleanVi) && /[\u4e00-\u9fff]/.test(cleanVi)) {
+        cleanVi = `Bạn biết dùng từ “${shortVi}” để đặt câu không?`;
+      } else if (/^Xin hãy đọc lại/i.test(cleanVi) && /[\u4e00-\u9fff]/.test(cleanVi)) {
+        cleanVi = `Xin hãy đọc lại một lần từ “${shortVi}”.`;
+      } else if (/[\u4e00-\u9fff]/.test(cleanVi)) {
+        cleanVi = cleanVi.replace(/[\u4e00-\u9fff，。！？、；：（）“”‘’]+/g, "").replace(/\s+/g, " ").trim() || shortVi;
+      }
+      seenCn.add(c);
+      exs.push({
+        cn: c,
+        py: (exPy || "").replace(/\s+/g, " ").trim(),
+        vi: cleanVi
+      });
+    };
+
+    if (leakedCn) {
+      pushEx(leakedCn, "", leakedVi || shortVi);
+    }
+    rawExs.forEach((ex) => {
+      if (ex && ex.cn) pushEx(ex.cn, ex.py, ex.vi);
+    });
+
+    if (exs.length < 3) {
+      pushEx(`我们今天学习“${hz}”。`, `Wǒmen jīntiān xuéxí “${py}”.`, `Hôm nay chúng ta học từ “${shortVi}”.`);
+    }
+    if (exs.length < 3) {
+      pushEx(`你会用“${hz}”造句吗？`, `Nǐ huì yòng “${py}” zàojù ma?`, `Bạn biết dùng từ “${shortVi}” để đặt câu không?`);
+    }
+    if (exs.length < 3) {
+      pushEx(`请再读一遍“${hz}”。`, `Qǐng zài dú yí biàn “${py}”.`, `Xin hãy đọc lại một lần từ “${shortVi}”.`);
+    }
+
+    return {
+      ...w,
+      hanzi: hz,
+      pinyin: py,
+      vi,
+      en,
+      examples: exs.slice(0, 3)
+    };
+  }
+
+  function getAllVocab30() {
+    const base = Array.isArray(window.HSK_VOCAB_30) ? window.HSK_VOCAB_30 : [];
+    if (extraVocabItems && extraVocabItems.length) return extraVocabItems;
+    try {
+      const saved = localStorage.getItem("hsk_vocab30_pdf_v1");
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        if (Array.isArray(parsed) && parsed.length) {
+          extraVocabItems = parsed.map(normalizeVocab30Item);
+          return extraVocabItems;
+        }
+      }
+    } catch {}
+    return base.map(normalizeVocab30Item);
+  }
+
+  function renderVocab() {
+    const list = $("#vocab-list");
+    if (!list) return;
+    const all = getAllVocab30();
+    const q = ($("#vocab-search-input")?.value || "").trim().toLowerCase();
+
+    const filtered = all.filter((w) => {
+      if (currentVocabLevel !== "all" && w.level !== currentVocabLevel) return false;
+      if (q) {
+        const hay = `${w.hanzi} ${w.pinyin} ${w.vi} ${w.en || ""} ${(w.examples || []).map((e) => e.cn + " " + e.py + " " + e.vi).join(" ")}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    const totalPages = Math.max(1, Math.ceil(filtered.length / VOCAB_PAGE_SIZE));
+    if (vocabPage > totalPages) vocabPage = totalPages;
+    if (vocabPage < 1) vocabPage = 1;
+    const startIdx = (vocabPage - 1) * VOCAB_PAGE_SIZE;
+    const pageItems = filtered.slice(startIdx, startIdx + VOCAB_PAGE_SIZE);
+
+    const counts = { "HSK 1": 0, "HSK 2": 0, "HSK 3": 0, "HSK 4": 0, "HSK 5": 0 };
+    all.forEach((w) => { if (counts[w.level] !== undefined) counts[w.level] += 1; });
+    $$("#vocab-level-chips .chip").forEach((ch) => {
+      const lv = ch.dataset.vlevel;
+      ch.textContent = lv === "all" ? `Tất cả (${all.length})` : `${lv} (${counts[lv] || 0})`;
+    });
+
+    const sumEl = $("#vocab-count-summary");
+    if (sumEl) sumEl.textContent = `Hiển thị ${pageItems.length} / ${filtered.length} từ (${currentVocabLevel === "all" ? "HSK 1–5" : currentVocabLevel})`;
+
+    const pag = $("#v-pagination");
+    if (pag) {
+      pag.hidden = filtered.length <= VOCAB_PAGE_SIZE;
+      $("#v-page-label").textContent = `Trang ${vocabPage} / ${totalPages}`;
+      const pInp = $("#v-page-input");
+      if (pInp) {
+        pInp.max = String(totalPages);
+        pInp.value = String(vocabPage);
+      }
+      $("#v-prev-page-btn").disabled = vocabPage <= 1;
+      $("#v-next-page-btn").disabled = vocabPage >= totalPages;
+    }
+
+    list.innerHTML = "";
+    if (!pageItems.length) {
+      list.innerHTML = `<div class="card-panel" style="grid-column:1/-1;"><p class="empty-hint">Chưa có từ vựng khớp bộ lọc <strong>${escapeHtml(currentVocabLevel)}</strong>. Bạn có thể bấm <strong>📄 Nạp PDF HSK 1–5 (312 trang)</strong> ở góc phải trên để nhập toàn bộ từ HSK 1–5 ngay trên trình duyệt!</p></div>`;
+      return;
+    }
+
+    pageItems.forEach((w) => {
+      const card = document.createElement("div");
+      card.className = "vocab-card";
+      const exs = Array.isArray(w.examples) ? w.examples.slice(0, 3) : [];
+      card.innerHTML = `
+        <div class="vocab-card-head">
+          <div class="vocab-head-main">
+            <div class="vocab-hanzi">${escapeHtml(w.hanzi)}</div>
+            <div class="vocab-pinyin">${escapeHtml(w.pinyin || "")}</div>
+          </div>
+          <div class="vocab-head-side">
+            <span class="badge vocab-badge">${escapeHtml(w.level)}${w.stt ? ` · #${w.stt}` : ""}</span>
+            <button type="button" class="btn btn-outline btn-sm" data-v-speak="${escapeHtml(w.hanzi)}">🔊 Đọc</button>
+          </div>
+        </div>
+        <div class="vocab-meaning-box">
+          <div class="vocab-meaning">${escapeHtml(w.vi || "")}</div>
+          ${w.en ? `<div class="vocab-en">EN: ${escapeHtml(w.en)}</div>` : ""}
+        </div>
+        <div class="vocab-examples">
+          ${exs
+            .map(
+              (ex, i) => `
+              <div class="vocab-ex-row">
+                <span class="vocab-ex-num">${i + 1}</span>
+                <div class="vocab-ex-body">
+                  <div class="vocab-ex-cn">${highlightHanziHtml(ex.cn, w.hanzi)}</div>
+                  ${ex.py ? `<div class="vocab-ex-py">${escapeHtml(ex.py)}</div>` : ""}
+                  ${ex.vi ? `<div class="vocab-ex-vi">${escapeHtml(ex.vi)}</div>` : ""}
+                </div>
+                <button type="button" class="btn btn-ghost btn-sm vocab-ex-speak" data-v-speak="${escapeHtml(ex.cn)}" title="Nghe câu">🔊</button>
+              </div>`
+            )
+            .join("")}
+        </div>
+        <div class="vocab-card-actions">
+          <button type="button" class="btn btn-secondary btn-sm" data-v-add-fc="1">+ Thêm vào Flashcard</button>
+          <button type="button" class="btn btn-outline btn-sm" data-v-ask-ai="1">✦ AI đặt thêm ví dụ</button>
+        </div>
+      `;
+      card.querySelectorAll("[data-v-speak]").forEach((btn) =>
+        btn.addEventListener("click", () => speakChinese(btn.dataset.vSpeak))
+      );
+      card.querySelector("[data-v-ask-ai]")?.addEventListener("click", () => {
+        document.body.classList.add("right-ai-open");
+        handleTutorSend(
+          `Cho tôi 3 câu ví dụ thực tế khác với từ "${w.hanzi}" (${w.pinyin} — ${w.vi}), trình độ ${w.level}. Mỗi câu ghi đủ: Tiếng Trung + Pinyin La tinh + Nghĩa tiếng Việt.`
+        );
+      });
+      card.querySelector("[data-v-add-fc]")?.addEventListener("click", () => {
+        const fid = { "HSK 1": "f_hsk1", "HSK 2": "f_hsk2", "HSK 3": "f_hsk3", "HSK 4": "f_hsk4", "HSK 5": "f_hsk5" }[w.level] || "f_hsk2";
+        const deckName = `${w.level} · Từ vựng 3.0`;
+        let deck = state.decks.find((d) => d.folderId === fid && d.name === deckName);
+        if (!deck) {
+          deck = { id: `v3deck_${fid}`, folderId: fid, name: deckName, description: `Từ vựng 3.0 ${w.level}` };
+          state.decks.unshift(deck);
+        }
+        const ex0 = exs[0] || {};
+        state.cards.push({
+          id: `v3c_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+          deckId: deck.id,
+          hanzi: w.hanzi,
+          pinyin: w.pinyin,
+          meaningVi: w.vi,
+          pos: w.pos || "từ vựng",
+          exampleCn: ex0.cn || "",
+          examplePy: ex0.py || "",
+          exampleVi: ex0.vi || "",
+          note: exs[1] ? `Ví dụ khác: ${exs[1].cn} (${exs[1].py} — ${exs[1].vi})` : "",
+          reps: 0,
+          interval: 0,
+          ease: 2.5,
+          dueDate: TODAY()
+        });
+        saveState();
+        populateDeckSelects();
+        $("#due-badge").textContent = getDueCards().length;
+        const btn = card.querySelector("[data-v-add-fc]");
+        if (btn) { btn.textContent = "✓ Đã thêm"; btn.disabled = true; }
+      });
+      list.appendChild(card);
+    });
+  }
+
+  async function importVocab30FromPdf(file) {
+    if (!file) return;
+    if (typeof pdfjsLib === "undefined") {
+      showStatus("#vocab-import-status", "Không tải được thư viện pdf.js. Hãy kiểm tra kết nối mạng.", "error");
+      return;
+    }
+    pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+    showStatus("#vocab-import-status", `⏳ Đang đọc "${file.name}" bằng pdf.js...`, "ok");
+
+    try {
+      const buf = await file.arrayBuffer();
+      const pdf = await pdfjsLib.getDocument({ data: buf }).promise;
+      const total = pdf.numPages;
+      const parsed = [];
+      let curLevel = "HSK 1";
+
+      for (let p = 1; p <= total; p++) {
+        if (p % 15 === 0 || p === total) {
+          showStatus("#vocab-import-status", `⏳ Đang tách trang ${p} / ${total} (${parsed.length} từ)...`, "ok");
+        }
+        const page = await pdf.getPage(p);
+        const content = await page.getTextContent();
+        const items = content.items
+          .filter((it) => it.str && it.str.trim())
+          .map((it) => ({
+            x: it.transform[4],
+            y: it.transform[5],
+            s: it.str.trim()
+          }));
+
+        const topText = items.filter((i) => i.y > 620).map((i) => i.s).join(" ").toUpperCase();
+        for (const lv of ["HSK 1", "HSK 2", "HSK 3", "HSK 4", "HSK 5"]) {
+          if (topText.includes(lv)) curLevel = lv;
+        }
+
+        const stts = items
+          .filter((i) => i.x < 68 && /^\d{1,4}$/.test(i.s))
+          .sort((a, b) => b.y - a.y);
+        if (!stts.length) continue;
+
+        // Detect dynamic column bounds from header row when available
+        let cBounds = [58, 140, 222, 315, 405];
+        const hdrItems = items.filter((i) => i.y > stts[0].y + 8 && i.y < stts[0].y + 70);
+        const findHdrX = (re) => hdrItems.find((i) => re.test(i.s))?.x;
+        const xHz = findHdrX(/Từ|Chữ Hán|Hanzi/i);
+        const xPy = findHdrX(/Pinyin|Phiên âm/i);
+        const xEn = findHdrX(/Anh|English/i);
+        const xVi = findHdrX(/Việt|Nghĩa/i);
+        const xEx = findHdrX(/Ví dụ|Example/i);
+        if (xHz && xPy && xEn && xVi && xEx) {
+          cBounds = [xHz - 6, xPy - 6, xEn - 6, xVi - 6, xEx - 6];
+        }
+
+        for (let i = 0; i < stts.length; i++) {
+          const sy = stts[i].y;
+          const yHi = i > 0 ? (stts[i - 1].y + sy) / 2 : sy + 24;
+          const yLo = i + 1 < stts.length ? (sy + stts[i + 1].y) / 2 : -999;
+          const row = items.filter((it) => it.y > yLo && it.y <= yHi).sort((a, b) => Math.abs(a.y - b.y) > 5 ? b.y - a.y : a.x - b.x);
+          const cols = ["", "", "", "", "", ""];
+          row.forEach((it) => {
+            if (it.x < cBounds[0]) cols[0] += it.s + " ";
+            else if (it.x < cBounds[1]) cols[1] += it.s;
+            else if (it.x < cBounds[2]) cols[2] += it.s + " ";
+            else if (it.x < cBounds[3]) cols[3] += it.s + " ";
+            else if (it.x < cBounds[4]) cols[4] += it.s + " ";
+            else cols[5] += it.s + " ";
+          });
+          const hz = cols[1].replace(/\s+/g, " ").trim();
+          const py = cols[2].replace(/\s+/g, " ").trim();
+          const en = cols[3].replace(/\s+/g, " ").trim();
+          const vi = cols[4].replace(/\s+/g, " ").trim();
+          if (!hz || !/[\u4e00-\u9fff]/.test(hz)) continue;
+
+          const exRaw = cols[5].replace(/\s+/g, " ").trim();
+          const parts = exRaw.split(/\s*[–—]\s*/);
+          const exVi = (parts[1] || "").trim();
+          const left = (parts[0] || "").trim();
+          const m = left.match(/([A-Za-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ].*)$/);
+          const exCn = m ? left.slice(0, m.index).trim() : left;
+          const exPy = m ? m[1].trim() : py;
+
+          const rawItem = {
+            id: `vp_${parsed.length + 1}`,
+            stt: Number(stts[i].s),
+            level: curLevel,
+            hanzi: hz,
+            pinyin: py,
+            en,
+            vi,
+            examples: exCn ? [{ cn: exCn, py: exPy, vi: exVi }] : []
+          };
+          parsed.push(normalizeVocab30Item(rawItem));
+        }
+      }
+
+      if (!parsed.length) throw new Error("Không tìm thấy bảng từ vựng trong file PDF này.");
+      extraVocabItems = parsed;
+      try {
+        localStorage.setItem("hsk_vocab30_pdf_v1", JSON.stringify(parsed));
+      } catch {
+        // Fallback if localStorage quota exceeded — stays active in current session
+      }
+      vocabPage = 1;
+      currentVocabLevel = "all";
+      $$("#vocab-level-chips .chip").forEach((c) => c.classList.toggle("active", c.dataset.vlevel === "all"));
+      renderVocab();
+      showStatus("#vocab-import-status", `✓ Đã nạp thành công ${parsed.length} từ vựng (HSK 1–5) từ ${total} trang PDF — mỗi từ đủ 3 câu ví dụ (Trung · Pinyin · Việt)!`, "ok");
+    } catch (err) {
+      showStatus("#vocab-import-status", `Lỗi đọc PDF: ${err.message}`, "error");
+    }
+  }
+
   let currentGrammarLevel = "all";
   function renderGrammar() {
     const list = $("#grammar-list");
@@ -1393,7 +1798,7 @@
     const filtered = all.filter((g) => {
       if (currentGrammarLevel !== "all" && g.level !== currentGrammarLevel) return false;
       if (q) {
-        const hay = `${g.title} ${g.pattern} ${g.explain} ${g.examples.map((e) => e.cn + " " + e.vi).join(" ")}`.toLowerCase();
+        const hay = `${g.code || ""} ${g.titleCn || ""} ${g.title} ${g.pattern} ${g.explainCn || ""} ${g.explain} ${g.examples.map((e) => e.cn + " " + e.py + " " + e.vi).join(" ")} ${(g.tips || []).join(" ")}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -1407,16 +1812,28 @@
 
     filtered.forEach((g) => {
       const card = document.createElement("div");
-      card.className = "grammar-card";
+      card.className = "grammar-card book-style";
+      const tipsHtml = Array.isArray(g.tips) && g.tips.length
+        ? `<div class="grammar-tips-box">
+             <div class="grammar-sec-label tip">💡 小提示 · Gợi ý &amp; lỗi thường gặp</div>
+             <ul>${g.tips.map((t) => `<li>${escapeHtml(t)}</li>`).join("")}</ul>
+           </div>`
+        : "";
       card.innerHTML = `
         <div class="grammar-card-head">
           <div>
-            <h2 style="font-size:18px;margin-bottom:4px;">${escapeHtml(g.title)}</h2>
+            ${g.code ? `<span class="badge soft" style="margin-bottom:6px;display:inline-block;">${escapeHtml(g.code)}</span>` : ""}
+            ${g.titleCn ? `<div class="grammar-title-cn">${escapeHtml(g.titleCn)}</div>` : ""}
+            <h2 style="font-size:17px;margin:2px 0 0;">${escapeHtml(g.title)}</h2>
           </div>
           <span class="badge">${escapeHtml(g.level)} · ${g.examples.length} ví dụ</span>
         </div>
+        <div class="grammar-sec-label">◎ 基本意义及用法 · Ngữ nghĩa cơ bản &amp; cách dùng</div>
+        ${g.explainCn ? `<div class="grammar-explain-cn">${escapeHtml(g.explainCn)}</div>` : ""}
+        <p class="grammar-explain" style="margin-top:2px;">${escapeHtml(g.explain)}</p>
+        <div class="grammar-sec-label">◎ 结构特点 · Đặc điểm cấu trúc</div>
         <div class="grammar-pattern">${escapeHtml(g.pattern)}</div>
-        <p class="grammar-explain">${escapeHtml(g.explain)}</p>
+        <div class="grammar-sec-label">◎ 典型例句 · Câu ví dụ (Trung · Pinyin · Việt)</div>
         <div class="grammar-examples">
           ${g.examples
             .map(
@@ -1432,7 +1849,17 @@
             )
             .join("")}
         </div>
+        ${tipsHtml}
+        <div style="margin-top:12px;display:flex;justify-content:flex-end;">
+          <button class="btn btn-outline btn-sm" type="button" data-g-ask-ai="1">✦ Nhờ AI giảng thêm điểm này</button>
+        </div>
       `;
+      card.querySelector("[data-g-ask-ai]")?.addEventListener("click", () => {
+        document.body.classList.add("right-ai-open");
+        handleTutorSend(
+          `Giảng chi tiết điểm ngữ pháp "${g.titleCn || g.title}" (${g.level}, ${g.code || ""}): công thức, lỗi người Việt hay sai, và cho thêm 3 câu hội thoại ngắn kèm Pinyin La tinh + nghĩa tiếng Việt.`
+        );
+      });
       card.querySelectorAll("[data-g-speak]").forEach((btn) =>
         btn.addEventListener("click", () => speakChinese(btn.dataset.gSpeak))
       );
@@ -3041,11 +3468,156 @@
   }
 
   // ---------- AI Tutor ----------
+  let pendingChatAttachments = []; // { id, kind: "image"|"file", name, mimeType, base64, dataUrl, textContent, sizeLabel }
+
+  function formatFileSize(bytes) {
+    if (!bytes && bytes !== 0) return "";
+    if (bytes < 1024) return `${bytes} B`;
+    if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(1)} KB`;
+    return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
+  }
+
+  function renderChatAttachments() {
+    const bars = [$("#chat-attachments-bar"), $("#right-ai-attachments-bar")].filter(Boolean);
+    const hasItems = pendingChatAttachments.length > 0;
+    const html = pendingChatAttachments
+      .map(
+        (att) => `
+        <span class="chat-att-chip" title="${escapeHtml(att.name)}">
+          ${att.kind === "image" ? `<img src="${att.dataUrl}" alt="${escapeHtml(att.name)}" />` : `<span>📄</span>`}
+          <span class="chat-att-name">${escapeHtml(att.name)}</span>
+          <button type="button" class="chat-att-remove" data-remove-att="${att.id}" title="Bỏ đính kèm">✕</button>
+        </span>`
+      )
+      .join("");
+    bars.forEach((bar) => {
+      bar.hidden = !hasItems;
+      bar.innerHTML = hasItems ? html : "";
+      bar.querySelectorAll("[data-remove-att]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          pendingChatAttachments = pendingChatAttachments.filter((x) => x.id !== btn.dataset.removeAtt);
+          renderChatAttachments();
+        });
+      });
+    });
+  }
+
+  function compressImageToDataUrl(file, maxDim = 1400, quality = 0.82) {
+    return new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onerror = () => reject(new Error("Không đọc được file ảnh."));
+      reader.onload = () => {
+        const img = new Image();
+        img.onerror = () => resolve({ dataUrl: reader.result, mimeType: file.type || "image/jpeg" });
+        img.onload = () => {
+          let w = img.naturalWidth || img.width;
+          let h = img.naturalHeight || img.height;
+          if (w > maxDim || h > maxDim) {
+            const scale = maxDim / Math.max(w, h);
+            w = Math.round(w * scale);
+            h = Math.round(h * scale);
+          }
+          const canvas = document.createElement("canvas");
+          canvas.width = w;
+          canvas.height = h;
+          const ctx = canvas.getContext("2d");
+          ctx.drawImage(img, 0, 0, w, h);
+          const outMime = file.type === "image/png" && w * h < 400000 ? "image/png" : "image/jpeg";
+          resolve({ dataUrl: canvas.toDataURL(outMime, quality), mimeType: outMime });
+        };
+        img.src = reader.result;
+      };
+      reader.readAsDataURL(file);
+    });
+  }
+
+  async function extractPdfTextForChat(file, maxPages = 25, maxChars = 18000) {
+    if (typeof pdfjsLib === "undefined") {
+      throw new Error("Không tải được thư viện pdf.js để đọc PDF.");
+    }
+    pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+    const buf = await file.arrayBuffer();
+    const pdf = await pdfjsLib.getDocument({ data: buf }).promise;
+    const pages = Math.min(pdf.numPages, maxPages);
+    let out = "";
+    for (let p = 1; p <= pages; p++) {
+      const page = await pdf.getPage(p);
+      const tc = await page.getTextContent();
+      const line = tc.items.map((it) => it.str || "").join(" ").replace(/\s+/g, " ").trim();
+      if (line) out += `\n[Trang ${p}] ${line}`;
+      if (out.length >= maxChars) break;
+    }
+    return out.slice(0, maxChars).trim();
+  }
+
+  async function addChatFiles(fileList) {
+    const files = Array.from(fileList || []);
+    if (!files.length) return;
+    for (const file of files) {
+      if (pendingChatAttachments.length >= 4) break;
+      const id = `att_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`;
+      try {
+        if ((file.type || "").startsWith("image/") || /\.(png|jpe?g|webp|gif)$/i.test(file.name)) {
+          const { dataUrl, mimeType } = await compressImageToDataUrl(file);
+          const base64 = dataUrl.split(",")[1] || "";
+          pendingChatAttachments.push({
+            id,
+            kind: "image",
+            name: file.name || "anh-dan.png",
+            mimeType,
+            dataUrl,
+            base64,
+            sizeLabel: formatFileSize(file.size)
+          });
+        } else if (/\.pdf$/i.test(file.name) || file.type === "application/pdf") {
+          const textContent = await extractPdfTextForChat(file);
+          pendingChatAttachments.push({
+            id,
+            kind: "file",
+            name: file.name,
+            mimeType: "application/pdf",
+            textContent: textContent || "(PDF dạng ảnh scan không có text — hãy chụp ảnh trang cần hỏi rồi gửi kèm.)",
+            sizeLabel: formatFileSize(file.size)
+          });
+        } else {
+          const rawText = await file.text();
+          pendingChatAttachments.push({
+            id,
+            kind: "file",
+            name: file.name,
+            mimeType: file.type || "text/plain",
+            textContent: rawText.slice(0, 18000),
+            sizeLabel: formatFileSize(file.size)
+          });
+        }
+      } catch (err) {
+        state.chatHistory.push({
+          role: "bot",
+          time: nowTime(),
+          mode: "sample",
+          text: `Không đọc được file "${file.name}": ${err.message}`
+        });
+        renderChat();
+      }
+    }
+    renderChatAttachments();
+  }
+
   function renderChat() {
     const html = state.chatHistory
-      .map(
-        (m) => `<div class="msg ${m.role}"><div class="msg-meta"><span>${m.role === "user" ? "Bạn" : m.mode === "ai" ? escapeHtml(m.providerLabel || "AI Gia sư") : "Gia sư HSK 2 (Mẫu)"}</span><span>· ${escapeHtml(m.time || "")}</span></div><div class="msg-body">${escapeHtml(m.text)}</div></div>`
-      )
+      .map((m) => {
+        const atts = Array.isArray(m.attachments) ? m.attachments : [];
+        const attHtml = atts.length
+          ? `<div class="msg-attachments">${atts
+              .map((a) =>
+                a.kind === "image" && a.dataUrl
+                  ? `<img class="msg-att-img" src="${a.dataUrl}" alt="${escapeHtml(a.name || "ảnh")}" />`
+                  : `<span class="msg-att-file">${a.kind === "image" ? "🖼" : "📄"} ${escapeHtml(a.name || "file")}</span>`
+              )
+              .join("")}</div>`
+          : "";
+        return `<div class="msg ${m.role}"><div class="msg-meta"><span>${m.role === "user" ? "Bạn" : m.mode === "ai" ? escapeHtml(m.providerLabel || "AI Gia sư") : "Gia sư HSK 2 (Mẫu)"}</span><span>· ${escapeHtml(m.time || "")}</span></div>${attHtml}<div class="msg-body">${escapeHtml(m.text)}</div></div>`;
+      })
       .join("");
     const box = $("#chat-messages");
     if (box) {
@@ -3147,18 +3719,36 @@
   }
 
   async function handleTutorSend(text) {
-    const clean = text.trim();
-    if (!clean) return;
+    const attachments = pendingChatAttachments.slice();
+    const raw = (text || "").trim();
+    if (!raw && !attachments.length) return;
+    const clean = raw || (attachments.some((a) => a.kind === "image")
+      ? "Hãy phân tích, dịch và giải thích nội dung tiếng Trung trong ảnh này (kèm Pinyin La tinh có dấu và nghĩa tiếng Việt)."
+      : "Hãy tóm tắt và giải thích nội dung file này (mọi từ/câu tiếng Trung kèm Pinyin La tinh và nghĩa tiếng Việt).");
 
-    state.chatHistory.push({ role: "user", time: nowTime(), text: clean });
-    saveState();
+    const savedAtts = attachments.map((a) => ({
+      kind: a.kind,
+      name: a.name,
+      dataUrl: a.kind === "image" && a.dataUrl && a.dataUrl.length < 450000 ? a.dataUrl : undefined
+    }));
+    state.chatHistory.push({
+      role: "user",
+      time: nowTime(),
+      text: clean,
+      attachments: savedAtts.length ? savedAtts : undefined
+    });
+    pendingChatAttachments = [];
+    renderChatAttachments();
+    try { saveState(); } catch {}
     renderChat();
     $("#chat-input").value = "";
     if ($("#right-ai-input")) $("#right-ai-input").value = "";
 
     const liveAI = isAIConfigured();
     if (!liveAI) {
-      const reply = buildOfflineTutorReply(clean);
+      const reply = attachments.length
+        ? `Bạn đã đính kèm ${attachments.length} tệp (${attachments.map((a) => a.name).join(", ")}), nhưng hiện đang ở Chế độ mẫu (Offline).\n\n👉 Để AI đọc ảnh và phân tích file PDF/TXT trực tiếp, hãy mở "Cài đặt & API Key" và kết nối OpenRouter, Gemini hoặc Ollama (model hỗ trợ ảnh).`
+        : buildOfflineTutorReply(clean);
       state.chatHistory.push({ role: "bot", time: nowTime(), mode: "sample", text: reply });
       saveState();
       renderChat();
@@ -3181,8 +3771,25 @@
         `QUY TẮC BẮT BUỘC: MỌI từ hoặc câu tiếng Trung bạn viết ra ĐỀU PHẢI đi kèm phiên âm Pinyin La tinh (có đủ dấu thanh, vd: zhǔnbèi) VÀ nghĩa tiếng Việt.\n` +
         `Từ vựng người học đang ôn: ${vocabSample}.`;
 
+      let composedText = clean;
+      const fileBlocks = attachments
+        .filter((a) => a.kind === "file" && a.textContent)
+        .map((a) => `\n\n--- NỘI DUNG FILE: ${a.name} ---\n${a.textContent}`);
+      if (fileBlocks.length) composedText += fileBlocks.join("");
+
+      const imgAtts = attachments.filter((a) => a.kind === "image" && a.base64);
+      const parts = imgAtts.length
+        ? [
+            { text: composedText },
+            ...imgAtts.map((img) => ({
+              inline_data: { mime_type: img.mimeType || "image/jpeg", data: img.base64 }
+            }))
+          ]
+        : null;
+
       const reply = await callAI({
-        textPrompt: clean,
+        textPrompt: composedText,
+        parts,
         systemInstruction
       });
       state.chatHistory[state.chatHistory.length - 1] = {
@@ -3202,7 +3809,7 @@
     } finally {
       $("#chat-send-btn").disabled = false;
       if ($("#right-ai-send-btn")) $("#right-ai-send-btn").disabled = false;
-      saveState();
+      try { saveState(); } catch {}
       renderChat();
     }
   }
@@ -3456,6 +4063,45 @@
       });
     });
     $("#grammar-search-input")?.addEventListener("input", renderGrammar);
+
+    // Vocabulary 3.0 view events
+    $$("#vocab-level-chips .chip").forEach((chip) => {
+      chip.addEventListener("click", () => {
+        currentVocabLevel = chip.dataset.vlevel;
+        vocabPage = 1;
+        $$("#vocab-level-chips .chip").forEach((c) => c.classList.toggle("active", c === chip));
+        renderVocab();
+      });
+    });
+    $("#vocab-search-input")?.addEventListener("input", () => {
+      vocabPage = 1;
+      renderVocab();
+    });
+    $("#v-prev-page-btn")?.addEventListener("click", () => {
+      if (vocabPage > 1) { vocabPage -= 1; renderVocab(); window.scrollTo({ top: 0, behavior: "smooth" }); }
+    });
+    $("#v-next-page-btn")?.addEventListener("click", () => {
+      vocabPage += 1; renderVocab(); window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+    const jumpVocabPage = () => {
+      const inp = $("#v-page-input");
+      if (!inp) return;
+      const t = Math.floor(Number(inp.value));
+      if (!Number.isFinite(t) || t < 1) return;
+      vocabPage = Math.min(Number(inp.max) || 9999, Math.max(1, t));
+      renderVocab();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+    $("#v-jump-page-btn")?.addEventListener("click", jumpVocabPage);
+    $("#v-page-input")?.addEventListener("keydown", (e) => {
+      if (e.key === "Enter") { e.preventDefault(); jumpVocabPage(); }
+    });
+    $("#vocab-import-pdf-btn")?.addEventListener("click", () => $("#vocab-pdf-input")?.click());
+    $("#vocab-pdf-input")?.addEventListener("change", (e) => {
+      const f = e.target.files[0];
+      if (f) importVocab30FromPdf(f);
+      e.target.value = "";
+    });
 
     // Folder modal
     $("#close-folder-modal-btn").addEventListener("click", closeFolderModal);
@@ -4096,11 +4742,25 @@
       e.preventDefault();
       handleTutorSend($("#chat-input").value);
     });
+    $("#chat-attach-btn")?.addEventListener("click", () => $("#chat-file-input")?.click());
+    $("#chat-file-input")?.addEventListener("change", (e) => {
+      addChatFiles(e.target.files);
+      e.target.value = "";
+    });
+    $("#chat-input")?.addEventListener("paste", (e) => {
+      const files = Array.from(e.clipboardData?.files || []);
+      if (files.length) {
+        e.preventDefault();
+        addChatFiles(files);
+      }
+    });
     $$("#quick-prompts .chip").forEach((chip) =>
       chip.addEventListener("click", () => handleTutorSend(chip.dataset.prompt))
     );
     $("#tutor-clear-btn").addEventListener("click", () => {
       state.chatHistory = [buildInitialState().chatHistory[0]];
+      pendingChatAttachments = [];
+      renderChatAttachments();
       saveState();
       renderChat();
     });
@@ -4120,8 +4780,22 @@
     });
     $("#right-ai-clear-btn")?.addEventListener("click", () => {
       state.chatHistory = [buildInitialState().chatHistory[0]];
+      pendingChatAttachments = [];
+      renderChatAttachments();
       saveState();
       renderChat();
+    });
+    $("#right-ai-attach-btn")?.addEventListener("click", () => $("#right-ai-file-input")?.click());
+    $("#right-ai-file-input")?.addEventListener("change", (e) => {
+      addChatFiles(e.target.files);
+      e.target.value = "";
+    });
+    $("#right-ai-input")?.addEventListener("paste", (e) => {
+      const files = Array.from(e.clipboardData?.files || []);
+      if (files.length) {
+        e.preventDefault();
+        addChatFiles(files);
+      }
     });
     $("#right-ai-form")?.addEventListener("submit", (e) => {
       e.preventDefault();

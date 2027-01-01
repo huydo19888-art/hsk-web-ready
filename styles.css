@@ -1466,10 +1466,90 @@ textarea { resize: vertical; line-height: 1.5; }
 
 .chat-input-row {
   display: flex;
+  align-items: center;
   gap: 10px;
-  padding: 14px;
+  padding: 12px 14px;
   border-top: 1px solid var(--line);
   background: var(--surface);
+}
+.chat-attach-btn {
+  flex-shrink: 0;
+  padding: 8px 10px;
+  font-size: 16px;
+  line-height: 1;
+}
+.chat-attachments-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 8px 14px;
+  border-top: 1px solid var(--line);
+  background: var(--surface-alt, #f8f6f2);
+}
+.right-ai-attachments-bar {
+  padding: 8px 12px;
+}
+.chat-att-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  border-radius: 8px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  font-size: 12px;
+  color: var(--ink);
+  max-width: 220px;
+}
+.chat-att-chip img {
+  width: 28px;
+  height: 28px;
+  object-fit: cover;
+  border-radius: 5px;
+  flex-shrink: 0;
+}
+.chat-att-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.chat-att-remove {
+  border: none;
+  background: transparent;
+  color: var(--ink-muted);
+  cursor: pointer;
+  padding: 0 2px;
+  font-size: 13px;
+  line-height: 1;
+}
+.chat-att-remove:hover {
+  color: var(--accent);
+}
+.msg-attachments {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+.msg-att-img {
+  max-width: 210px;
+  max-height: 180px;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  display: block;
+}
+.msg-att-file {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  border-radius: 7px;
+  font-size: 12px;
+  background: rgba(0, 0, 0, 0.06);
+}
+.msg.user .msg-att-file {
+  background: rgba(255, 255, 255, 0.22);
+  color: inherit;
 }
 
 /* Modal */
@@ -2500,4 +2580,196 @@ body.on-tutor-view .right-ai-panel {
     padding: 9px 13px;
     font-size: 12.5px;
   }
+}
+
+/* Book-style Grammar Handbook (HSK 3.0 《语法学习手册 – 初等》) */
+.grammar-card.book-style {
+  border-top: 3px solid var(--jade);
+}
+.grammar-title-cn {
+  font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--accent-dark);
+}
+.grammar-sec-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--jade);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin: 12px 0 6px;
+}
+.grammar-sec-label.tip {
+  color: #92400e;
+  margin-top: 0;
+}
+.grammar-explain-cn {
+  font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  font-size: 13.5px;
+  color: #374151;
+  margin-bottom: 2px;
+}
+.grammar-tips-box {
+  margin-top: 12px;
+  padding: 11px 14px;
+  border-radius: var(--radius-sm);
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  font-size: 13px;
+  color: #78350f;
+}
+.grammar-tips-box ul {
+  margin: 4px 0 0;
+  padding-left: 18px;
+}
+.grammar-tips-box li {
+  margin-bottom: 4px;
+}
+
+/* Vocabulary HSK 1-5 (3.0) */
+.vocab-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+.vocab-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+}
+.vocab-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+.vocab-head-main {
+  min-width: 0;
+  flex: 1;
+}
+.vocab-head-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.vocab-badge {
+  white-space: nowrap;
+}
+.vocab-hanzi {
+  font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: 0.02em;
+}
+.vocab-pinyin {
+  color: var(--accent);
+  font-size: 14.5px;
+  font-weight: 600;
+  margin-top: 4px;
+  letter-spacing: 0.01em;
+}
+.vocab-meaning-box {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--surface-alt, #f8f6f2);
+  border: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.vocab-meaning {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.vocab-en {
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  font-weight: 400;
+  line-height: 1.35;
+}
+.vocab-examples {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.vocab-ex-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--bg);
+  border-left: 3px solid var(--jade);
+}
+.vocab-ex-num {
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background: rgba(15, 118, 110, 0.12);
+  color: var(--jade);
+  font-size: 11.5px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.vocab-ex-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.vocab-ex-cn {
+  font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  font-size: 15.5px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--ink);
+}
+.vocab-hl {
+  background: rgba(245, 158, 11, 0.22);
+  color: inherit;
+  padding: 0 3px;
+  border-radius: 4px;
+  font-weight: 700;
+}
+.vocab-ex-py {
+  font-size: 13px;
+  color: var(--accent);
+  line-height: 1.45;
+}
+.vocab-ex-vi {
+  font-size: 13px;
+  color: var(--ink-muted);
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.vocab-ex-speak {
+  flex-shrink: 0;
+}
+.vocab-card-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: auto;
+  padding-top: 4px;
+}
+@media (max-width: 960px) {
+  .vocab-grid { grid-template-columns: 1fr; }
 }

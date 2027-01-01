@@ -34,6 +34,10 @@
           <span class="nav-icon">📐</span>
           <span>Ngữ pháp</span>
         </button>
+        <button class="nav-item" data-view="vocab">
+          <span class="nav-icon">📚</span>
+          <span>Từ vựng 3.0</span>
+        </button>
         <button class="nav-item" data-view="flashcards">
           <span class="nav-icon">▣</span>
           <span>Flashcard</span>
@@ -330,23 +334,63 @@
       <section class="view" id="view-grammar">
         <div class="view-header">
           <div>
-            <h1>Ngữ pháp HSK 1–4</h1>
-            <p class="subtitle">Tổng hợp <strong>32 cấu trúc ngữ pháp trọng tâm</strong> (HSK 1–4). Mỗi cấu trúc đều có công thức, giải thích ngắn gọn và <strong>đủ 5 câu ví dụ</strong> kèm Pinyin, dịch nghĩa &amp; nút nghe phát âm.</p>
+            <h1>Giáo trình Ngữ pháp Sơ cấp (HSK 3.0)</h1>
+            <p class="subtitle">Biên soạn theo bố cục cuốn <strong>《语法学习手册 – 初等》</strong> (44 bài học chi tiết · <strong>220 câu ví dụ</strong> đầy đủ Tiếng Trung + Pinyin La tinh + nghĩa Việt + nút nghe phát âm + mục <strong>小提示</strong> lỗi thường gặp).</p>
           </div>
         </div>
 
         <div class="grammar-toolbar">
           <div class="quick-prompts" id="grammar-level-chips" style="margin-bottom:0;">
-            <button class="chip active" data-glevel="all">Tất cả (32)</button>
-            <button class="chip" data-glevel="HSK 1">HSK 1 (8)</button>
-            <button class="chip" data-glevel="HSK 2">HSK 2 (8)</button>
-            <button class="chip" data-glevel="HSK 3">HSK 3 (8)</button>
+            <button class="chip active" data-glevel="all">Tất cả (44)</button>
+            <button class="chip" data-glevel="HSK 1">HSK 1 · 一级 (12)</button>
+            <button class="chip" data-glevel="HSK 2">HSK 2 · 二级 (12)</button>
+            <button class="chip" data-glevel="HSK 3">HSK 3 · 三级 (12)</button>
             <button class="chip" data-glevel="HSK 4">HSK 4 (8)</button>
           </div>
-          <input type="text" id="grammar-search-input" class="input grammar-search" placeholder="Tìm cấu trúc (vd: 比, 把, 虽然, 只要...)" />
+          <input type="text" id="grammar-search-input" class="input grammar-search" placeholder="Tìm mã bài hoặc cấu trúc (vd: 一01, 把, 被, 越...越...)" />
         </div>
 
         <div class="grammar-grid" id="grammar-list"></div>
+      </section>
+
+      <!-- VOCABULARY HSK 1-5 (3.0) -->
+      <section class="view" id="view-vocab">
+        <div class="view-header">
+          <div>
+            <h1>Kho Từ vựng HSK 1–5 (3.0)</h1>
+            <p class="subtitle">Mỗi từ vựng đều có <strong>3 câu ví dụ</strong> đầy đủ Tiếng Trung + Pinyin La tinh + Nghĩa tiếng Việt + nút nghe phát âm &amp; nút <strong>+ Thêm vào Flashcard</strong>. Có sẵn 544 từ HSK 1–2; bấm nút bên phải để nạp toàn bộ PDF <strong>HSK 1–5 (312 trang)</strong> bằng <code>pdf.js</code> ngay trên trình duyệt.</p>
+          </div>
+          <div class="header-actions">
+            <input type="file" id="vocab-pdf-input" accept=".pdf" hidden />
+            <button type="button" class="btn btn-primary" id="vocab-import-pdf-btn">📄 Nạp PDF HSK 1–5 (312 trang)</button>
+          </div>
+        </div>
+        <div class="status-banner" id="vocab-import-status" hidden></div>
+
+        <div class="grammar-toolbar">
+          <div class="quick-prompts" id="vocab-level-chips" style="margin-bottom:0;">
+            <button class="chip active" data-vlevel="all">Tất cả</button>
+            <button class="chip" data-vlevel="HSK 1">HSK 1</button>
+            <button class="chip" data-vlevel="HSK 2">HSK 2</button>
+            <button class="chip" data-vlevel="HSK 3">HSK 3</button>
+            <button class="chip" data-vlevel="HSK 4">HSK 4</button>
+            <button class="chip" data-vlevel="HSK 5">HSK 5</button>
+          </div>
+          <input type="text" id="vocab-search-input" class="input grammar-search" placeholder="Tìm chữ Hán, Pinyin hoặc nghĩa Việt..." />
+        </div>
+
+        <div class="deck-meta" id="vocab-count-summary" style="margin-bottom:12px;"></div>
+        <div class="vocab-grid" id="vocab-list"></div>
+
+        <div class="writing-pagination" id="v-pagination" hidden>
+          <button class="btn btn-outline btn-sm" id="v-prev-page-btn" type="button">← Trang trước</button>
+          <span class="deck-meta" id="v-page-label">Trang 1 / 1</span>
+          <span class="w-page-jump">
+            <input type="number" id="v-page-input" class="input w-page-input" min="1" placeholder="Số trang" aria-label="Nhập số trang từ vựng" />
+            <button class="btn btn-secondary btn-sm" id="v-jump-page-btn" type="button">Đi</button>
+          </span>
+          <button class="btn btn-outline btn-sm" id="v-next-page-btn" type="button">Trang sau →</button>
+        </div>
       </section>
 
       <!-- FLASHCARDS -->
@@ -769,8 +813,11 @@
 
         <div class="chat-shell card-panel">
           <div class="chat-messages" id="chat-messages"></div>
+          <div class="chat-attachments-bar" id="chat-attachments-bar" hidden></div>
           <form class="chat-input-row" id="chat-form">
-            <input type="text" id="chat-input" class="input flex-1" placeholder="Hỏi AI về ngữ pháp, từ vựng HSK 2 hoặc gõ 1 câu tiếng Trung để sửa..." autocomplete="off" />
+            <input type="file" id="chat-file-input" accept="image/*,.pdf,.txt,.md,.csv,.json,.tsv,.srt,.lrc" multiple hidden />
+            <button type="button" class="btn btn-outline btn-sm chat-attach-btn" id="chat-attach-btn" title="Gửi ảnh hoặc file (PDF, TXT, MD, CSV...)">📎</button>
+            <input type="text" id="chat-input" class="input flex-1" placeholder="Hỏi AI, dán ảnh (Ctrl+V) hoặc đính kèm file..." autocomplete="off" />
             <button class="btn btn-primary" type="submit" id="chat-send-btn">Gửi</button>
           </form>
         </div>
@@ -1101,8 +1148,11 @@
       <button type="button" class="chip" data-rprompt="Giải thích nhanh cấu trúc ngữ pháp của từ hoặc câu tôi vừa gửi">Ngữ pháp</button>
     </div>
     <div class="right-ai-messages" id="right-ai-messages"></div>
+    <div class="chat-attachments-bar right-ai-attachments-bar" id="right-ai-attachments-bar" hidden></div>
     <form class="right-ai-form" id="right-ai-form">
-      <input type="text" id="right-ai-input" class="input flex-1" placeholder="Hỏi nhanh AI về từ này..." autocomplete="off" />
+      <input type="file" id="right-ai-file-input" accept="image/*,.pdf,.txt,.md,.csv,.json,.tsv,.srt,.lrc" multiple hidden />
+      <button type="button" class="btn btn-outline btn-sm chat-attach-btn" id="right-ai-attach-btn" title="Gửi ảnh hoặc file (PDF, TXT, MD, CSV...)">📎</button>
+      <input type="text" id="right-ai-input" class="input flex-1" placeholder="Hỏi AI, dán ảnh hoặc gửi file..." autocomplete="off" />
       <button type="submit" class="btn btn-primary btn-sm" id="right-ai-send-btn">Gửi</button>
     </form>
   </aside>
@@ -1112,7 +1162,10 @@
   <script src="hsk1_data.js"></script>
   <script src="hsk1_writing_data.js"></script>
   <script src="hsk2_data.js"></script>
+  <script src="hsk2_writing_data.js"></script>
+  <script src="hsk3_writing_data.js"></script>
   <script src="grammar_data.js"></script>
+  <script src="vocab30_data.js"></script>
   <script src="pptx_links_data.js"></script>
   <script src="exam_data.js"></script>
   <script src="app.js"></script>
