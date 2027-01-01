@@ -88,7 +88,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你好，王老师！",
     "examplePy": "Nǐ hǎo, Wáng lǎoshī!",
     "exampleVi": "",
-    "note": "Ví dụ khác: 同学，你好！",
+    "note": "Ví dụ khác: 同学，你好！ (tóngxué， nǐ hǎo！ — bạn học xin chào)",
     "image": "assets/hsk1/h1_001.jpg"
   },
   {
@@ -101,7 +101,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你好，王老师！",
     "examplePy": "Nǐ hǎo, Wáng lǎoshī!",
     "exampleVi": "",
-    "note": "Họ + 老师 để gọi thầy/cô giáo.",
+    "note": "Họ + 老师 (lǎoshī — thầy giáo) để gọi thầy/cô giáo.",
     "image": "assets/hsk1/h1_002.jpg"
   },
   {
@@ -114,7 +114,7 @@ window.HSK1_CARDS = [
     "exampleCn": "大家好！",
     "examplePy": "Dàjiā hǎo!",
     "exampleVi": "",
-    "note": "Ví dụ khác: 谢谢大家！",
+    "note": "Ví dụ khác: 谢谢大家！ (xièxie dàjiā！ — cảm ơn mọi người)",
     "image": "assets/hsk1/h1_003.jpg"
   },
   {
@@ -127,7 +127,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他学习很好。",
     "examplePy": "Tā xuéxí hěn hǎo.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我中文不好。",
+    "note": "Ví dụ khác: 我中文不好。 (wǒ Zhōngwén bù hǎo。 — tôi tiếng Trung Quốc không tốt)",
     "image": "assets/hsk1/h1_004.jpg"
   },
   {
@@ -140,7 +140,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他是李老师的学生。",
     "examplePy": "Tā shì Lǐ lǎoshī de xuésheng.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你们学校有多少学生？",
+    "note": "Ví dụ khác: 你们学校有多少学生？ (nǐmen xuéxiào yǒu duōshao xuésheng？ — các bạn trường học có bao nhiêu học sinh)",
     "image": "assets/hsk1/h1_005.jpg"
   },
   {
@@ -153,7 +153,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你们好吗？",
     "examplePy": "Nǐmen hǎo ma?",
     "exampleVi": "",
-    "note": "Dùng sau đại từ nhân xưng hoặc danh từ chỉ người. Vd: 他们正在上课。",
+    "note": "Dùng sau đại từ nhân xưng hoặc danh từ chỉ người. Vd: 他们正在上课。 (tāmen zhèngzài shàngkè。 — họ đang (làm gì) lên lớp)",
     "image": "assets/hsk1/h1_006.jpg"
   },
   {
@@ -166,7 +166,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他是老师。",
     "examplePy": "Tā shì lǎoshī.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 她是我的中文老师。",
+    "note": "Ví dụ khác: 她是我的中文老师。 (tā shì wǒ de Zhōngwén lǎoshī。 — cô ấy là tôi của (dùng sau định ngữ) tiếng Trung Quốc thầy giáo)",
     "image": "assets/hsk1/h1_007.jpg"
   },
   {
@@ -179,7 +179,7 @@ window.HSK1_CARDS = [
     "exampleCn": "您好！",
     "examplePy": "Nín hǎo!",
     "exampleVi": "",
-    "note": "Ví dụ khác: 您去哪儿？",
+    "note": "Ví dụ khác: 您去哪儿？ (nín qù nǎr？ — ngài đi đâu)",
     "image": "assets/hsk1/h1_008.jpg"
   },
   {
@@ -192,7 +192,7 @@ window.HSK1_CARDS = [
     "exampleCn": "谢谢你们。",
     "examplePy": "Xièxie nǐmen.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你们是哪里人？",
+    "note": "Ví dụ khác: 你们是哪里人？ (nǐmen shì nǎlǐ rén？ — các bạn là đâu người)",
     "image": "assets/hsk1/h1_009.jpg"
   },
   {
@@ -205,7 +205,7 @@ window.HSK1_CARDS = [
     "exampleCn": "谢谢你！",
     "examplePy": "Xièxie nǐ!",
     "exampleVi": "",
-    "note": "Ví dụ khác: 谢谢大家！",
+    "note": "Ví dụ khác: 谢谢大家！ (xièxie dàjiā！ — cảm ơn mọi người)",
     "image": "assets/hsk1/h1_010.jpg"
   },
   {
@@ -218,7 +218,7 @@ window.HSK1_CARDS = [
     "exampleCn": "A：谢谢！ B：不客气！",
     "examplePy": "A: xièxie! B: bú kèqi!",
     "exampleVi": "",
-    "note": "Lời đáp lịch sự cho 谢谢.",
+    "note": "Lời đáp lịch sự cho 谢谢 (xièxie — cảm ơn).",
     "image": "assets/hsk1/h1_011.jpg"
   },
   {
@@ -231,7 +231,7 @@ window.HSK1_CARDS = [
     "exampleCn": "同学们好！",
     "examplePy": "Tóngxué men hǎo!",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我和他是同学。",
+    "note": "Ví dụ khác: 我和他是同学。 (wǒ hé tā shì tóngxué。 — tôi với anh ấy là bạn học)",
     "image": "assets/hsk1/h1_012.jpg"
   },
   {
@@ -244,7 +244,7 @@ window.HSK1_CARDS = [
     "exampleCn": "再见，明天见！",
     "examplePy": "Zàijiàn, míngtiān jiàn!",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我下班了，再见。",
+    "note": "Ví dụ khác: 我下班了，再见。 (wǒ xiàbān le， zàijiàn。 — tôi tan làm đã (sau động từ: hoàn thành) tạm biệt)",
     "image": "assets/hsk1/h1_013.jpg"
   },
   {
@@ -257,7 +257,7 @@ window.HSK1_CARDS = [
     "exampleCn": "请问超市在哪儿？",
     "examplePy": "Qǐngwèn chāoshì zài nǎr?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 请问，您是王老师吗？",
+    "note": "Ví dụ khác: 请问，您是王老师吗？ (qǐngwèn， nín shì Wáng lǎoshī ma？ — xin hỏi ngài là Cô Vương ... phải không? (cuối câu hỏi))",
     "image": "assets/hsk1/h1_014.jpg"
   },
   {
@@ -270,7 +270,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你好！",
     "examplePy": "Nǐ hǎo!",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你是谁？",
+    "note": "Ví dụ khác: 你是谁？ (nǐ shì shéi？ — bạn là ai)",
     "image": "assets/hsk1/h1_015.jpg"
   },
   {
@@ -283,7 +283,7 @@ window.HSK1_CARDS = [
     "exampleCn": "她的名字叫什么？",
     "examplePy": "Tā de míngzi jiào shénme?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我的猫叫Coco。",
+    "note": "Ví dụ khác: 我的猫叫 (wǒ de māo jiào — tôi của (dùng sau định ngữ) mèo gọi là)Coco。",
     "image": "assets/hsk1/h1_016.jpg"
   },
   {
@@ -296,7 +296,7 @@ window.HSK1_CARDS = [
     "exampleCn": "这是什么？",
     "examplePy": "Zhè shì shénme?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他什么时候来？",
+    "note": "Ví dụ khác: 他什么时候来？ (tā shénme shíhou lái？ — anh ấy gì lúc đến)",
     "image": "assets/hsk1/h1_017.jpg"
   },
   {
@@ -309,7 +309,7 @@ window.HSK1_CARDS = [
     "exampleCn": "这个名字真好。",
     "examplePy": "Zhège míngzi zhēn hǎo.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你的猫叫什么名字？",
+    "note": "Ví dụ khác: 你的猫叫什么名字？ (nǐ de māo jiào shénme míngzi？ — bạn của (dùng sau định ngữ) mèo gọi là gì tên)",
     "image": "assets/hsk1/h1_018.jpg"
   },
   {
@@ -322,7 +322,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我是学生。",
     "examplePy": "Wǒ shì xuésheng.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我也去。",
+    "note": "Ví dụ khác: 我也去。 (wǒ yě qù。 — tôi cũng đi)",
     "image": "assets/hsk1/h1_019.jpg"
   },
   {
@@ -335,7 +335,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我不是白家月。",
     "examplePy": "Wǒ bú shì Bái Jiāyuè.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 这个名字不好。",
+    "note": "Ví dụ khác: 这个名字不好。 (zhège míngzi bù hǎo。 — cái này tên không tốt)",
     "image": "assets/hsk1/h1_020.jpg"
   },
   {
@@ -348,7 +348,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我是学生。",
     "examplePy": "Wǒ shì xuésheng.",
     "exampleVi": "",
-    "note": "Cấu trúc A = B (là). Ví dụ khác: 她是谁？",
+    "note": "Cấu trúc A = B (là). Ví dụ khác: 她是谁？ (tā shì shéi？ — cô ấy là ai)",
     "image": ""
   },
   {
@@ -374,7 +374,7 @@ window.HSK1_CARDS = [
     "exampleCn": "A：对不起！ B：没关系！/没事！",
     "examplePy": "A: duìbuqǐ! B: méi guānxi!/méishì!",
     "exampleVi": "",
-    "note": "Đáp lại 对不起.",
+    "note": "Đáp lại 对不起 (duìbuqǐ — xin lỗi).",
     "image": "assets/hsk1/h1_023.jpg"
   },
   {
@@ -387,7 +387,7 @@ window.HSK1_CARDS = [
     "exampleCn": "A：对不起！ B：没关系！/没事！",
     "examplePy": "A: duìbuqǐ! B: méi guānxi!/méishì!",
     "exampleVi": "",
-    "note": "Thân mật hơn 没关系.",
+    "note": "Thân mật hơn 没关系 (méi guānxi — không sao).",
     "image": "assets/hsk1/h1_024.jpg"
   },
   {
@@ -400,7 +400,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我很好。",
     "examplePy": "Wǒ hěn hǎo.",
     "exampleVi": "",
-    "note": "Mức độ cao · rất. Vd: 我们很高兴。",
+    "note": "Mức độ cao · rất. Vd: 我们很高兴。 (wǒmen hěn gāoxìng。 — chúng tôi rất vui)",
     "image": ""
   },
   {
@@ -413,7 +413,7 @@ window.HSK1_CARDS = [
     "exampleCn": "很高兴认识你。",
     "examplePy": "Hěn gāoxìng rènshi nǐ.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你为什么不高兴？",
+    "note": "Ví dụ khác: 你为什么不高兴？ (nǐ wèi shénme bù gāoxìng？ — bạn tại sao không vui)",
     "image": "assets/hsk1/h1_026.jpg"
   },
   {
@@ -426,7 +426,7 @@ window.HSK1_CARDS = [
     "exampleCn": "很高兴认识你！",
     "examplePy": "Hěn gāoxìng rènshi nǐ!",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你认识他吗？",
+    "note": "Ví dụ khác: 你认识他吗？ (nǐ rènshi tā ma？ — bạn quen anh ấy ... phải không? (cuối câu hỏi))",
     "image": "assets/hsk1/h1_027.jpg"
   },
   {
@@ -439,7 +439,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我也很高兴。",
     "examplePy": "Wǒ yě hěn gāoxìng.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你也认识她？",
+    "note": "Ví dụ khác: 你也认识她？ (nǐ yě rènshi tā？ — bạn cũng quen cô ấy)",
     "image": "assets/hsk1/h1_028.jpg"
   },
   {
@@ -452,7 +452,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他是一个好人。",
     "examplePy": "Tā shì yí ge hǎo rén.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你认识这个人吗？",
+    "note": "Ví dụ khác: 你认识这个人吗？ (nǐ rènshi zhège rén ma？ — bạn quen cái này người ... phải không? (cuối câu hỏi))",
     "image": "assets/hsk1/h1_029.jpg"
   },
   {
@@ -465,7 +465,7 @@ window.HSK1_CARDS = [
     "exampleCn": "王老师是他的老师。",
     "examplePy": "Wáng lǎoshī shì tā de lǎoshī.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你的名字很好。",
+    "note": "Ví dụ khác: 你的名字很好。 (nǐ de míngzi hěn hǎo。 — bạn của (dùng sau định ngữ) tên rất rất)",
     "image": "assets/hsk1/h1_030.jpg"
   },
   {
@@ -478,7 +478,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我是中国人。",
     "examplePy": "Wǒ shì Zhōngguó rén.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他在中国学习。",
+    "note": "Ví dụ khác: 他在中国学习。 (tā zài Zhōngguó xuéxí。 — anh ấy đang Trung Quốc học)",
     "image": "assets/hsk1/h1_031.jpg"
   },
   {
@@ -491,7 +491,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我认识一个法国人。",
     "examplePy": "Wǒ rènshi yí ge Fǎguó rén.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我是法国学生。",
+    "note": "Ví dụ khác: 我是法国学生。 (wǒ shì Fǎguó xuésheng。 — tôi là Pháp học sinh)",
     "image": "assets/hsk1/h1_032.jpg"
   },
   {
@@ -504,7 +504,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他中文很好。",
     "examplePy": "Tā Zhōngwén hěn hǎo.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 同学们一起学中文。",
+    "note": "Ví dụ khác: 同学们一起学中文。 (tóngxué men yìqǐ xué Zhōngwén。 — bạn học các cùng học tiếng Trung Quốc)",
     "image": "assets/hsk1/h1_033.jpg"
   },
   {
@@ -517,7 +517,7 @@ window.HSK1_CARDS = [
     "exampleCn": "这是谁？",
     "examplePy": "Zhè shì shéi?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 这个人是我的同学。",
+    "note": "Ví dụ khác: 这个人是我的同学。 (zhège rén shì wǒ de tóngxué。 — cái này người là tôi của (dùng sau định ngữ) bạn học)",
     "image": "assets/hsk1/h1_034.jpg"
   },
   {
@@ -530,7 +530,7 @@ window.HSK1_CARDS = [
     "exampleCn": "这是谁？",
     "examplePy": "Zhè shì shéi?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 谁认识法国人？",
+    "note": "Ví dụ khác: 谁认识法国人？ (shéi rènshi Fǎguó rén？ — ai quen Pháp người)",
     "image": "assets/hsk1/h1_035.jpg"
   },
   {
@@ -543,7 +543,7 @@ window.HSK1_CARDS = [
     "exampleCn": "她是谁的女朋友？",
     "examplePy": "Tā shì shéi de nǚpéngyou?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他的女朋友很漂亮。",
+    "note": "Ví dụ khác: 他的女朋友很漂亮。 (tā de nǚpéngyou hěn piàoliang。 — anh ấy của (dùng sau định ngữ) bạn gái rất đẹp)",
     "image": "assets/hsk1/h1_036.jpg"
   },
   {
@@ -556,7 +556,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他是哪国人？",
     "examplePy": "Tā shì nǎ guó rén?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 哪个人是你女朋友？",
+    "note": "Ví dụ khác: 哪个人是你女朋友？ (nǎge rén shì nǐ nǚpéngyou？ — cái nào người là bạn bạn gái)",
     "image": "assets/hsk1/h1_037.jpg"
   },
   {
@@ -569,7 +569,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你是哪国人？",
     "examplePy": "Nǐ shì nǎ guó rén?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 两国学生是朋友。",
+    "note": "Ví dụ khác: 两国学生是朋友。 (liǎng guó xuésheng shì péngyou。 — quốc gia học sinh là bạn)",
     "image": "assets/hsk1/h1_038.jpg"
   },
   {
@@ -582,7 +582,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你认识她吗？",
     "examplePy": "Nǐ rènshi tā ma?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 她是英国人。",
+    "note": "Ví dụ khác: 她是英国人。 (tā shì Yīngguó rén。 — cô ấy là quốc gia người)",
     "image": "assets/hsk1/h1_039.jpg"
   },
   {
@@ -595,7 +595,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我想去泰国。",
     "examplePy": "Wǒ xiǎng qù Tàiguó.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我的女朋友是泰国人。",
+    "note": "Ví dụ khác: 我的女朋友是泰国人。 (wǒ de nǚpéngyou shì Tàiguó rén。 — tôi của (dùng sau định ngữ) bạn gái là Thái Lan người)",
     "image": "assets/hsk1/h1_040.jpg"
   },
   {
@@ -608,7 +608,7 @@ window.HSK1_CARDS = [
     "exampleCn": "喂，请问是王老师吗？",
     "examplePy": "Wèi, qǐngwèn shì Wáng lǎoshī ma?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 喂！你叫什么名字？",
+    "note": "Ví dụ khác: 喂！你叫什么名字？ (wèi！ nǐ jiào shénme míngzi？ — a lô bạn gọi là gì tên)",
     "image": "assets/hsk1/h1_041.jpg"
   },
   {
@@ -621,7 +621,7 @@ window.HSK1_CARDS = [
     "exampleCn": "她姐姐是我同学。",
     "examplePy": "Tā jiějie shì wǒ tóngxué.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他们没有姐姐。",
+    "note": "Ví dụ khác: 他们没有姐姐。 (tāmen méiyǒu jiějie。 — họ không có chị gái)",
     "image": "assets/hsk1/h1_042.jpg"
   },
   {
@@ -634,7 +634,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你喜欢什么工作？",
     "examplePy": "Nǐ xǐhuan shénme gōngzuò?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 她的工作很好。",
+    "note": "Ví dụ khác: 她的工作很好。 (tā de gōngzuò hěn hǎo。 — cô ấy của (dùng sau định ngữ) làm việc rất rất)",
     "image": "assets/hsk1/h1_043.jpg"
   },
   {
@@ -647,7 +647,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你还忙吗？",
     "examplePy": "Nǐ hái máng ma?",
     "exampleVi": "",
-    "note": "Tiếp diễn trạng thái. Vd: 她还在泰国吗？",
+    "note": "Tiếp diễn trạng thái. Vd: 她还在泰国吗？ (tā hái zài Tàiguó ma？ — cô ấy vẫn đang Thái Lan ... phải không? (cuối câu hỏi))",
     "image": ""
   },
   {
@@ -660,7 +660,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他的工作很忙。",
     "examplePy": "Tā de gōngzuò hěn máng.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我今天不忙。",
+    "note": "Ví dụ khác: 我今天不忙。 (wǒ jīntiān bù máng。 — tôi hôm nay không bận)",
     "image": "assets/hsk1/h1_045.jpg"
   },
   {
@@ -673,7 +673,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你有工作吗？",
     "examplePy": "Nǐ yǒu gōngzuò ma?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你认识中国人吗？",
+    "note": "Ví dụ khác: 你认识中国人吗？ (nǐ rènshi Zhōngguó rén ma？ — bạn quen Trung Quốc người ... phải không? (cuối câu hỏi))",
     "image": "assets/hsk1/h1_046.jpg"
   },
   {
@@ -699,7 +699,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他太忙了。",
     "examplePy": "Tā tài máng le.",
     "exampleVi": "",
-    "note": "Thường đi với 了. Vd: 太好了！",
+    "note": "Thường đi với 了 (le — đã (sau động từ: hoàn thành)). Vd: 太好了！ (tài hǎo le！ — quá rất đã (sau động từ: hoàn thành))",
     "image": "assets/hsk1/h1_048.jpg"
   },
   {
@@ -712,7 +712,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我们是同学。",
     "examplePy": "Wǒmen shì tóngxué.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我们一起去上学。",
+    "note": "Ví dụ khác: 我们一起去上学。 (wǒmen yìqǐ qù shàngxué。 — chúng tôi cùng đi đi học)",
     "image": "assets/hsk1/h1_049.jpg"
   },
   {
@@ -725,7 +725,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我想你了。",
     "examplePy": "Wǒ xiǎng nǐ le.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他很想她。",
+    "note": "Ví dụ khác: 他很想她。 (tā hěn xiǎng tā。 — anh ấy rất muốn cô ấy)",
     "image": "assets/hsk1/h1_050.jpg"
   },
   {
@@ -738,7 +738,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他有女朋友。",
     "examplePy": "Tā yǒu nǚpéngyou.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你有法国同学吗？",
+    "note": "Ví dụ khác: 你有法国同学吗？ (nǐ yǒu Fǎguó tóngxué ma？ — bạn có Pháp bạn học ... phải không? (cuối câu hỏi))",
     "image": "assets/hsk1/h1_051.jpg"
   },
   {
@@ -751,7 +751,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你还有多少钱？",
     "examplePy": "Nǐ hái yǒu duōshao qián?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你们学校有多少学生？",
+    "note": "Ví dụ khác: 你们学校有多少学生？ (nǐmen xuéxiào yǒu duōshao xuésheng？ — các bạn trường học có bao nhiêu học sinh)",
     "image": "assets/hsk1/h1_052.jpg"
   },
   {
@@ -764,7 +764,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我有一个姐姐。",
     "examplePy": "Wǒ yǒu yí ge jiějie.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他是一个学生。",
+    "note": "Ví dụ khác: 他是一个学生。 (tā shì yí ge xuésheng。 — anh ấy là cái học sinh)",
     "image": "assets/hsk1/h1_053.jpg"
   },
   {
@@ -777,7 +777,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他是王老师的哥哥。",
     "examplePy": "Tā shì Wáng lǎoshī de gēge.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 她哥哥很好。",
+    "note": "Ví dụ khác: 她哥哥很好。 (tā gēge hěn hǎo。 — cô ấy anh trai rất rất)",
     "image": "assets/hsk1/h1_054.jpg"
   },
   {
@@ -790,7 +790,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我叫陈天中，你呢？",
     "examplePy": "Wǒ jiào Chén tiān zhōng, nǐ ne?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我有三个泰国同学，你呢？",
+    "note": "Ví dụ khác: 我有三个泰国同学，你呢？ (wǒ yǒu sān gè Tàiguó tóngxué， nǐ ne？ — tôi có cái Thái Lan bạn học bạn đang... / nhấn mạnh ngữ khí)",
     "image": "assets/hsk1/h1_055.jpg"
   },
   {
@@ -803,7 +803,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他还没有女朋友。",
     "examplePy": "Tā hái méiyǒu nǚpéngyou.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我没有哥哥。",
+    "note": "Ví dụ khác: 我没有哥哥。 (wǒ méiyǒu gēge。 — tôi không có anh trai)",
     "image": "assets/hsk1/h1_056.jpg"
   },
   {
@@ -816,7 +816,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我家有三口人。",
     "examplePy": "Wǒ jiā yǒu sān kǒu rén.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 她家没有狗。",
+    "note": "Ví dụ khác: 她家没有狗。 (tā jiā méiyǒu gǒu。 — cô ấy cái không có chó)",
     "image": "assets/hsk1/h1_057.jpg"
   },
   {
@@ -829,7 +829,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他有几个哥哥？",
     "examplePy": "Tā yǒu jǐ ge gēge?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你家有几口人？",
+    "note": "Ví dụ khác: 你家有几口人？ (nǐ jiā yǒu jǐ kǒu rén？ — bạn cái có vài nhân khẩu (người trong gia đình) người)",
     "image": "assets/hsk1/h1_058.jpg"
   },
   {
@@ -842,7 +842,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我家有五口人。",
     "examplePy": "Wǒ jiā yǒu wǔ kǒu rén.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你家有几口人？",
+    "note": "Ví dụ khác: 你家有几口人？ (nǐ jiā yǒu jǐ kǒu rén？ — bạn cái có vài nhân khẩu (người trong gia đình) người)",
     "image": "assets/hsk1/h1_059.jpg"
   },
   {
@@ -855,7 +855,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他是白家月的爸爸。",
     "examplePy": "Tā shì Bái Jiāyuè de bàba.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我爸爸的工作很忙。",
+    "note": "Ví dụ khác: 我爸爸的工作很忙。 (wǒ bàba de gōngzuò hěn máng。 — tôi bố của (dùng sau định ngữ) làm việc rất bận)",
     "image": "assets/hsk1/h1_060.jpg"
   },
   {
@@ -868,7 +868,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他妈妈在法国。",
     "examplePy": "Tā māma zài Fǎguó.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我很想妈妈。",
+    "note": "Ví dụ khác: 我很想妈妈。 (wǒ hěn xiǎng māma。 — tôi rất muốn mẹ)",
     "image": "assets/hsk1/h1_061.jpg"
   },
   {
@@ -881,7 +881,7 @@ window.HSK1_CARDS = [
     "exampleCn": "她是我的妹妹。",
     "examplePy": "Tā shì wǒ de mèimei.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他没有妹妹。",
+    "note": "Ví dụ khác: 他没有妹妹。 (tā méiyǒu mèimei。 — anh ấy không có em gái)",
     "image": "assets/hsk1/h1_062.jpg"
   },
   {
@@ -894,7 +894,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我和她是同学。",
     "examplePy": "Wǒ hé tā shì tóngxué.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 哥哥和妹妹一起学中文。",
+    "note": "Ví dụ khác: 哥哥和妹妹一起学中文。 (gēge hé mèimei yìqǐ xué Zhōngwén。 — anh trai với em gái cùng học tiếng Trung Quốc)",
     "image": "assets/hsk1/h1_063.jpg"
   },
   {
@@ -907,7 +907,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他是李老师的儿子。",
     "examplePy": "Tā shì Lǐ lǎoshī de érzi.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他是家里的第一个儿子。",
+    "note": "Ví dụ khác: 他是家里的第一个儿子。 (tā shì jiā li de dì yí ge érzi。 — anh ấy là cái trong của (dùng sau định ngữ) thứ (chỉ số thứ tự) cái con trai)",
     "image": "assets/hsk1/h1_064.jpg"
   },
   {
@@ -920,7 +920,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我们都是她的孩子。",
     "examplePy": "Wǒmen dōu shì tā de háizi.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他还是一个孩子。",
+    "note": "Ví dụ khác: 他还是一个孩子。 (tā háishi yí ge háizi。 — anh ấy hay cái con)",
     "image": "assets/hsk1/h1_065.jpg"
   },
   {
@@ -933,7 +933,7 @@ window.HSK1_CARDS = [
     "exampleCn": "她喜欢女儿。",
     "examplePy": "Tā xǐhuan nǚ'ér.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 她是家里的第二个女儿。",
+    "note": "Ví dụ khác: 她是家里的第二个女儿。 (tā shì jiā li de dì èr gè nǚ'ér。 — cô ấy là cái trong của (dùng sau định ngữ) thứ (chỉ số thứ tự) cái con gái)",
     "image": "assets/hsk1/h1_066.jpg"
   },
   {
@@ -946,7 +946,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你几岁了？",
     "examplePy": "Nǐ jǐ suì le?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我十岁了。",
+    "note": "Ví dụ khác: 我十岁了。 (wǒ shí suì le。 — tôi tuổi đã (sau động từ: hoàn thành))",
     "image": "assets/hsk1/h1_067.jpg"
   },
   {
@@ -959,7 +959,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他是你哥哥吗？",
     "examplePy": "Tā shì nǐ gēge ma?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他是我同学。",
+    "note": "Ví dụ khác: 他是我同学。 (tā shì wǒ tóngxué。 — anh ấy là tôi bạn học)",
     "image": "assets/hsk1/h1_068.jpg"
   },
   {
@@ -972,7 +972,7 @@ window.HSK1_CARDS = [
     "exampleCn": "今年是2026年。",
     "examplePy": "Jīnnián shì 2026nián.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 今年他还在中国。",
+    "note": "Ví dụ khác: 今年他还在中国。 (jīnnián tā hái zài Zhōngguó。 — năm nay anh ấy vẫn đang Trung Quốc)",
     "image": "assets/hsk1/h1_069.jpg"
   },
   {
@@ -998,7 +998,7 @@ window.HSK1_CARDS = [
     "exampleCn": "她才两岁大。",
     "examplePy": "Tā cái liǎng suì dà.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他姐姐今年多大？",
+    "note": "Ví dụ khác: 他姐姐今年多大？ (tā jiějie jīnnián duō dà？ — anh ấy chị gái năm nay nhiều lớn)",
     "image": "assets/hsk1/h1_071.jpg"
   },
   {
@@ -1011,7 +1011,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我今天很高兴。",
     "examplePy": "Wǒ jīntiān hěn gāoxìng.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 今天他来找我。",
+    "note": "Ví dụ khác: 今天他来找我。 (jīntiān tā lái zhǎo wǒ。 — hôm nay anh ấy đến tìm tôi)",
     "image": "assets/hsk1/h1_072.jpg"
   },
   {
@@ -1024,7 +1024,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我们3月1号上课。",
     "examplePy": "Wǒmen 3yuè 1hào shàngkè.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你几号上班？",
+    "note": "Ví dụ khác: 你几号上班？ (nǐ jǐ hào shàngbān？ — bạn vài số đi làm)",
     "image": "assets/hsk1/h1_073.jpg"
   },
   {
@@ -1037,7 +1037,7 @@ window.HSK1_CARDS = [
     "exampleCn": "今天是2026年3月6日。",
     "examplePy": "Jīntiān shì 2026nián 3yuè 6rì.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我工作了三个月。",
+    "note": "Ví dụ khác: 我工作了三个月。 (wǒ gōngzuò le sān gè yuè。 — tôi làm việc đã (sau động từ: hoàn thành) cái tháng)",
     "image": "assets/hsk1/h1_074.jpg"
   },
   {
@@ -1050,7 +1050,7 @@ window.HSK1_CARDS = [
     "exampleCn": "明天是9月7日。",
     "examplePy": "Míngtiān shì 9yuè 7rì.",
     "exampleVi": "",
-    "note": "Mẫu: ……月……日",
+    "note": "Mẫu: ……月 (yuè — tháng)……日 (rì — ngày)",
     "image": "assets/hsk1/h1_075.jpg"
   },
   {
@@ -1063,7 +1063,7 @@ window.HSK1_CARDS = [
     "exampleCn": "今天星期几？",
     "examplePy": "Jīntiān xīngqī jǐ?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 她要去美国两个星期。",
+    "note": "Ví dụ khác: 她要去美国两个星期。 (tā yào qù Měiguó liǎng ge xīngqī。 — cô ấy cần đi quốc gia cái thứ)",
     "image": "assets/hsk1/h1_076.jpg"
   },
   {
@@ -1076,7 +1076,7 @@ window.HSK1_CARDS = [
     "exampleCn": "星期天/星期日我不上学。",
     "examplePy": "Xīngqītiān /Xīngqīrì wǒ bù shàngxué.",
     "exampleVi": "",
-    "note": "Văn viết. Vd: 星期日我和妹妹在家里玩。",
+    "note": "Văn viết. Vd: 星期日我和妹妹在家里玩。 (Xīngqīrì wǒ hé mèimei zài jiā li wán。 — Chủ nhật tôi với em gái đang cái trong chơi)",
     "image": ""
   },
   {
@@ -1089,7 +1089,7 @@ window.HSK1_CARDS = [
     "exampleCn": "星期天/星期日我不上学。",
     "examplePy": "Xīngqītiān /Xīngqīrì wǒ bù shàngxué.",
     "exampleVi": "",
-    "note": "Khẩu ngữ. Vd: 星期天我和妹妹在家里玩。",
+    "note": "Khẩu ngữ. Vd: 星期天我和妹妹在家里玩。 (Xīngqītiān wǒ hé mèimei zài jiā li wán。 — Chủ nhật (khẩu ngữ) tôi với em gái đang cái trong chơi)",
     "image": ""
   },
   {
@@ -1102,7 +1102,7 @@ window.HSK1_CARDS = [
     "exampleCn": "星期天我休息。",
     "examplePy": "Xīngqītiān wǒ xiūxi.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他想好好休息一下。",
+    "note": "Ví dụ khác: 他想好好休息一下。 (tā xiǎng hǎo hǎo xiūxi yíxià。 — anh ấy muốn rất rất nghỉ một chút)",
     "image": "assets/hsk1/h1_079.jpg"
   },
   {
@@ -1115,7 +1115,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我会说中文。",
     "examplePy": "Wǒ huì shuō Zhōngwén.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他会写字。",
+    "note": "Ví dụ khác: 他会写字。 (tā huì xiě zì。 — anh ấy biết viết chữ)",
     "image": "assets/hsk1/h1_080.jpg"
   },
   {
@@ -1128,7 +1128,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我们都会做饭。",
     "examplePy": "Wǒmen dōu huì zuò fàn.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我喜欢做饭。",
+    "note": "Ví dụ khác: 我喜欢做饭。 (wǒ xǐhuan zuò fàn。 — tôi thích nấu ăn)",
     "image": "assets/hsk1/h1_081.jpg"
   },
   {
@@ -1141,7 +1141,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我做了三个菜。",
     "examplePy": "Wǒ zuò le sān gè cài.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 今天做什么吃？",
+    "note": "Ví dụ khác: 今天做什么吃？ (jīntiān zuò shénme chī？ — hôm nay làm gì ăn)",
     "image": "assets/hsk1/h1_082.jpg"
   },
   {
@@ -1154,7 +1154,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我喜欢吃面条儿。",
     "examplePy": "Wǒ xǐhuan chī miàntiáor.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 妈妈今天做面条儿。",
+    "note": "Ví dụ khác: 妈妈今天做面条儿。 (māma jīntiān zuò miàntiáor。 — mẹ hôm nay làm mì)",
     "image": "assets/hsk1/h1_083.jpg"
   },
   {
@@ -1167,7 +1167,7 @@ window.HSK1_CARDS = [
     "exampleCn": "饺子很好吃。",
     "examplePy": "Jiǎozi hěn hǎo chī.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 很多中国人喜欢吃饺子。",
+    "note": "Ví dụ khác: 很多中国人喜欢吃饺子。 (hěn duō Zhōngguó rén xǐhuan chī jiǎozi。 — rất nhiều Trung Quốc người thích ăn sủi cảo)",
     "image": "assets/hsk1/h1_084.jpg"
   },
   {
@@ -1180,7 +1180,7 @@ window.HSK1_CARDS = [
     "exampleCn": "今天做的一些菜我很喜欢吃。",
     "examplePy": "Jīntiān zuò de yìxiē cài wǒ hěn xǐhuan chī.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 一些人喜欢饺子也喜欢面条儿。",
+    "note": "Ví dụ khác: 一些人喜欢饺子也喜欢面条儿。 (yìxiē rén xǐhuan jiǎozi yě xǐhuan miàntiáor。 — một số người thích sủi cảo cũng thích mì)",
     "image": "assets/hsk1/h1_085.jpg"
   },
   {
@@ -1193,7 +1193,7 @@ window.HSK1_CARDS = [
     "exampleCn": "她想学做菜。",
     "examplePy": "Tā xiǎng xué zuò cài.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我爸爸喜欢吃我妈妈做的菜。",
+    "note": "Ví dụ khác: 我爸爸喜欢吃我妈妈做的菜。 (wǒ bàba xǐhuan chī wǒ māma zuò de cài。 — tôi bố thích ăn tôi mẹ làm của (dùng sau định ngữ) thức ăn)",
     "image": "assets/hsk1/h1_086.jpg"
   },
   {
@@ -1206,7 +1206,7 @@ window.HSK1_CARDS = [
     "exampleCn": "下班了我可以休息。",
     "examplePy": "Xiàbān le wǒ kěyǐ xiūxi.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 她六点下班。",
+    "note": "Ví dụ khác: 她六点下班。 (tā liù diǎn xiàbān。 — cô ấy gọi tan làm)",
     "image": "assets/hsk1/h1_087.jpg"
   },
   {
@@ -1219,7 +1219,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我买了一件新衣服。",
     "examplePy": "Wǒ mǎi le yí jiàn xīn yīfu.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 明天是新的一天。",
+    "note": "Ví dụ khác: 明天是新的一天。 (míngtiān shì xīn de yī tiān。 — ngày mai là mới của (dùng sau định ngữ) ngày)",
     "image": "assets/hsk1/h1_088.jpg"
   },
   {
@@ -1232,7 +1232,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我想要一个新电脑。",
     "examplePy": "Wǒ xiǎng yào yí ge xīn diànnǎo.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 这个电脑非常贵。",
+    "note": "Ví dụ khác: 这个电脑非常贵。 (zhège diànnǎo fēicháng guì。 — cái này máy tính rất đắt)",
     "image": "assets/hsk1/h1_089.jpg"
   },
   {
@@ -1245,7 +1245,7 @@ window.HSK1_CARDS = [
     "exampleCn": "这个菜真好吃！",
     "examplePy": "Zhège cài zhēn hǎochī!",
     "exampleVi": "",
-    "note": "Ví dụ khác: 那个同学真漂亮！",
+    "note": "Ví dụ khác: 那个同学真漂亮！ (nàge tóngxué zhēn piàoliang！ — đó bạn học thật đẹp)",
     "image": "assets/hsk1/h1_090.jpg"
   },
   {
@@ -1258,7 +1258,7 @@ window.HSK1_CARDS = [
     "exampleCn": "这件新衣服真好看！",
     "examplePy": "Zhè jiàn xīn yīfu zhēn hǎokàn!",
     "exampleVi": "",
-    "note": "Ví dụ khác: 这本书很好看。",
+    "note": "Ví dụ khác: 这本书很好看。 (zhè běn shū hěn hǎo kàn。 — này quyển sách rất đẹp)",
     "image": "assets/hsk1/h1_091.jpg"
   },
   {
@@ -1271,7 +1271,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他很喜欢李老师。",
     "examplePy": "Tā hěn xǐhuan Lǐ lǎoshī.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我喜欢玩电脑。",
+    "note": "Ví dụ khác: 我喜欢玩电脑。 (wǒ xǐhuan wán diànnǎo。 — tôi thích chơi máy tính)",
     "image": "assets/hsk1/h1_092.jpg"
   },
   {
@@ -1297,7 +1297,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我喜欢我的新手机。",
     "examplePy": "Wǒ xǐhuan wǒ de xīn shǒujī.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 这个手机很好看。",
+    "note": "Ví dụ khác: 这个手机很好看。 (zhège shǒujī hěn hǎo kàn。 — cái này điện thoại di động rất đẹp)",
     "image": "assets/hsk1/h1_094.jpg"
   },
   {
@@ -1310,7 +1310,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他正在打电话呢。",
     "examplePy": "Tā zhèngzài dǎ diànhuà ne.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我们在电话里说吧。",
+    "note": "Ví dụ khác: 我们在电话里说吧。 (wǒmen zài diànhuà li shuō ba。 — chúng tôi đang điện thoại (máy cố định) trong nói nhé (đề nghị)",
     "image": "assets/hsk1/h1_095.jpg"
   },
   {
@@ -1323,7 +1323,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你知道他的电话号吗？",
     "examplePy": "Nǐ zhīdào tā de diànhuà hào ma?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我的手机号是+86 135××××1160。",
+    "note": "Ví dụ khác: 我的手机号是 (wǒ de shǒujī hào shì — tôi của (dùng sau định ngữ) điện thoại di động số là)+86 135××××1160。",
     "image": "assets/hsk1/h1_096.jpg"
   },
   {
@@ -1336,7 +1336,7 @@ window.HSK1_CARDS = [
     "exampleCn": "明天我休息，不工作。",
     "examplePy": "Míngtiān wǒ xiūxi, bù gōngzuò.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你明天去哪儿？",
+    "note": "Ví dụ khác: 你明天去哪儿？ (nǐ míngtiān qù nǎr？ — bạn ngày mai đi đâu)",
     "image": "assets/hsk1/h1_097.jpg"
   },
   {
@@ -1349,7 +1349,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你明天去公司吗？",
     "examplePy": "Nǐ míngtiān qù gōngsī ma?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我去学校。",
+    "note": "Ví dụ khác: 我去学校。 (wǒ qù xuéxiào。 — tôi đi trường học)",
     "image": "assets/hsk1/h1_098.jpg"
   },
   {
@@ -1362,7 +1362,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你们去哪儿玩？",
     "examplePy": "Nǐmen qù nǎr wán?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你家在哪儿？",
+    "note": "Ví dụ khác: 你家在哪儿？ (nǐ jiā zài nǎr？ — bạn cái đang đâu)",
     "image": "assets/hsk1/h1_099.jpg"
   },
   {
@@ -1375,7 +1375,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我想看电影。",
     "examplePy": "Wǒ xiǎng kàn diànyǐng.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你想吃面条儿吗？",
+    "note": "Ví dụ khác: 你想吃面条儿吗？ (nǐ xiǎng chī miàntiáor ma？ — bạn muốn ăn mì ... phải không? (cuối câu hỏi))",
     "image": "assets/hsk1/h1_100.jpg"
   },
   {
@@ -1388,7 +1388,7 @@ window.HSK1_CARDS = [
     "exampleCn": "妈妈去超市买菜。",
     "examplePy": "Māma qù chāoshì mǎi cài.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 超市里有很多东西。",
+    "note": "Ví dụ khác: 超市里有很多东西。 (chāoshì li yǒu hěn duō dōngxi。 — siêu thị trong có rất nhiều đồ)",
     "image": "assets/hsk1/h1_101.jpg"
   },
   {
@@ -1401,7 +1401,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我买了一个新手机。",
     "examplePy": "Wǒ mǎi le yí ge xīn shǒujī.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 妹妹在买衣服。",
+    "note": "Ví dụ khác: 妹妹在买衣服。 (mèimei zài mǎi yīfu。 — em gái đang mua quần áo)",
     "image": "assets/hsk1/h1_102.jpg"
   },
   {
@@ -1414,7 +1414,7 @@ window.HSK1_CARDS = [
     "exampleCn": "这是什么东西？",
     "examplePy": "Zhè shì shénme dōngxi?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我去超市买东西。",
+    "note": "Ví dụ khác: 我去超市买东西。 (wǒ qù chāoshì mǎi dōngxi。 — tôi đi siêu thị mua đồ)",
     "image": "assets/hsk1/h1_103.jpg"
   },
   {
@@ -1427,7 +1427,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你吃些苹果吧。",
     "examplePy": "Nǐ chī xiē píngguǒ ba.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 面条儿里放些菜吧。",
+    "note": "Ví dụ khác: 面条儿里放些菜吧。 (miàntiáor li fàng xiē cài ba。 — mì trong một ít thức ăn nhé (đề nghị)",
     "image": "assets/hsk1/h1_104.jpg"
   },
   {
@@ -1440,7 +1440,7 @@ window.HSK1_CARDS = [
     "exampleCn": "牛奶很好喝。",
     "examplePy": "Niúnǎi hěn hǎo hē.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我妹妹爱喝牛奶。",
+    "note": "Ví dụ khác: 我妹妹爱喝牛奶。 (wǒ mèimei ài hē niúnǎi。 — tôi em gái thích uống sữa (bò))",
     "image": "assets/hsk1/h1_105.jpg"
   },
   {
@@ -1453,7 +1453,7 @@ window.HSK1_CARDS = [
     "exampleCn": "姐姐在吃饭。",
     "examplePy": "Jiějie zài chīfàn.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我喜欢吃水果。",
+    "note": "Ví dụ khác: 我喜欢吃水果。 (wǒ xǐhuan chī shuǐguǒ。 — tôi thích ăn hoa quả)",
     "image": "assets/hsk1/h1_106.jpg"
   },
   {
@@ -1466,7 +1466,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我们家六点吃晚饭。",
     "examplePy": "Wǒmen jiā liù diǎn chī wǎnfàn.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 晚饭你想吃什么？",
+    "note": "Ví dụ khác: 晚饭你想吃什么？ (wǎnfàn nǐ xiǎng chī shénme？ — bữa tối bạn muốn ăn gì)",
     "image": "assets/hsk1/h1_107.jpg"
   },
   {
@@ -1479,7 +1479,7 @@ window.HSK1_CARDS = [
     "exampleCn": "看那边！",
     "examplePy": "Kàn nàbiān!",
     "exampleVi": "",
-    "note": "Ví dụ khác: 那边有很多人。",
+    "note": "Ví dụ khác: 那边有很多人。 (nàbiān yǒu hěn duō rén。 — bên kia có rất nhiều người)",
     "image": "assets/hsk1/h1_108.jpg"
   },
   {
@@ -1492,7 +1492,7 @@ window.HSK1_CARDS = [
     "exampleCn": "晚饭我想吃包子。",
     "examplePy": "Wǎnfàn wǒ xiǎng chī bāozi.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 早上我吃了两个包子。",
+    "note": "Ví dụ khác: 早上我吃了两个包子。 (zǎoshang wǒ chī le liǎng ge bāozi。 — buổi sáng tôi ăn đã (sau động từ: hoàn thành) cái bánh bao (có nhân))",
     "image": "assets/hsk1/h1_109.jpg"
   },
   {
@@ -1505,7 +1505,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我爸爸做饭非常好吃。",
     "examplePy": "Wǒ bàba zuò fàn fēicháng hǎochī.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 这本书非常好看。",
+    "note": "Ví dụ khác: 这本书非常好看。 (zhè běn shū fēicháng hǎokàn。 — này quyển sách rất đẹp)",
     "image": "assets/hsk1/h1_110.jpg"
   },
   {
@@ -1518,7 +1518,7 @@ window.HSK1_CARDS = [
     "exampleCn": "法国菜很好吃。",
     "examplePy": "Fǎguó cài hěn hǎo chī.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 学校的饭不好吃。",
+    "note": "Ví dụ khác: 学校的饭不好吃。 (xuéxiào de fàn bù hǎochī。 — trường học của (dùng sau định ngữ) cơm không tốt ăn)",
     "image": "assets/hsk1/h1_111.jpg"
   },
   {
@@ -1531,7 +1531,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我喜欢吃米饭。",
     "examplePy": "Wǒ xǐhuan chī mǐfàn.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你做米饭了吗？",
+    "note": "Ví dụ khác: 你做米饭了吗？ (nǐ zuò mǐfàn le ma？ — bạn làm cơm (cơm trắng) đã (sau động từ: hoàn thành) ... phải không? (cuối câu hỏi))",
     "image": "assets/hsk1/h1_112.jpg"
   },
   {
@@ -1544,7 +1544,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你知道这个菜怎么做吗？",
     "examplePy": "Nǐ zhīdào zhège cài zěnme zuò ma?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 请问，怎么去这家电影院？",
+    "note": "Ví dụ khác: 请问，怎么去这家电影院？ (qǐngwèn， zěnme qù zhè jiā diànyǐngyuàn？ — xin hỏi thế nào đi này cái rạp chiếu phim)",
     "image": "assets/hsk1/h1_113.jpg"
   },
   {
@@ -1557,7 +1557,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我坐车去。",
     "examplePy": "Wǒ zuò chē qù.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你们可以坐火车。",
+    "note": "Ví dụ khác: 你们可以坐火车。 (nǐmen kěyǐ zuò huǒchē。 — các bạn có thể ngồi tàu)",
     "image": "assets/hsk1/h1_114.jpg"
   },
   {
@@ -1570,7 +1570,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我现在叫出租车。",
     "examplePy": "Wǒ xiànzài jiào chūzūchē.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他开了两年出租车。",
+    "note": "Ví dụ khác: 他开了两年出租车。 (tā kāi le liǎng nián chūzūchē。 — anh ấy lái đã (sau động từ: hoàn thành) năm xe taxi)",
     "image": "assets/hsk1/h1_115.jpg"
   },
   {
@@ -1596,7 +1596,7 @@ window.HSK1_CARDS = [
     "exampleCn": "现在我要去看书了。",
     "examplePy": "Xiànzài wǒ yào qù kàn shū le.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你现在去学校吗？",
+    "note": "Ví dụ khác: 你现在去学校吗？ (nǐ xiànzài qù xuéxiào ma？ — bạn bây giờ đi trường học ... phải không? (cuối câu hỏi))",
     "image": "assets/hsk1/h1_117.jpg"
   },
   {
@@ -1609,7 +1609,7 @@ window.HSK1_CARDS = [
     "exampleCn": "现在几点？",
     "examplePy": "Xiànzài jǐ diǎn?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我家七点吃晚饭。",
+    "note": "Ví dụ khác: 我家七点吃晚饭。 (wǒ jiā qī diǎn chī wǎnfàn。 — tôi cái gọi ăn bữa tối)",
     "image": "assets/hsk1/h1_118.jpg"
   },
   {
@@ -1622,7 +1622,7 @@ window.HSK1_CARDS = [
     "exampleCn": "早上好！",
     "examplePy": "Zǎoshang hǎo!",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我早上坐出租车去上班。",
+    "note": "Ví dụ khác: 我早上坐出租车去上班。 (wǒ zǎoshang zuò chūzūchē qù shàngbān。 — tôi buổi sáng ngồi xe taxi đi đi làm)",
     "image": "assets/hsk1/h1_119.jpg"
   },
   {
@@ -1635,7 +1635,7 @@ window.HSK1_CARDS = [
     "exampleCn": "上午我不休息。",
     "examplePy": "Shàngwǔ wǒ bù xiūxi.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他上午打了一个电话。",
+    "note": "Ví dụ khác: 他上午打了一个电话。 (tā shàngwǔ dǎ le yí ge diànhuà。 — anh ấy buổi sáng đánh đã (sau động từ: hoàn thành) cái điện thoại (máy cố định))",
     "image": "assets/hsk1/h1_120.jpg"
   },
   {
@@ -1648,7 +1648,7 @@ window.HSK1_CARDS = [
     "exampleCn": "现在是3点10分。",
     "examplePy": "Xiànzài shì 3diǎn 10fēn.",
     "exampleVi": "",
-    "note": "Mẫu: ……点……分",
+    "note": "Mẫu: ……点 (diǎn — gọi)……分 (fēn — phút)",
     "image": "assets/hsk1/h1_121.jpg"
   },
   {
@@ -1661,7 +1661,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我今天有很多课。",
     "examplePy": "Wǒ jīntiān yǒu hěn duō kè.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 今天我们学第三课。",
+    "note": "Ví dụ khác: 今天我们学第三课。 (jīntiān wǒmen xué dì sān kè。 — hôm nay chúng tôi học thứ (chỉ số thứ tự) tiết học)",
     "image": "assets/hsk1/h1_122.jpg"
   },
   {
@@ -1674,7 +1674,7 @@ window.HSK1_CARDS = [
     "exampleCn": "下午4点爸爸回家了。",
     "examplePy": "Xiàwǔ 4diǎn bàba huí jiā le.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我们今天下午不上课。",
+    "note": "Ví dụ khác: 我们今天下午不上课。 (wǒmen jīntiān xiàwǔ bù shàngkè。 — chúng tôi hôm nay buổi chiều không lên lớp)",
     "image": "assets/hsk1/h1_123.jpg"
   },
   {
@@ -1687,7 +1687,7 @@ window.HSK1_CARDS = [
     "exampleCn": "明天见！",
     "examplePy": "Míngtiān jiàn!",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我们下午三点在家家超市见。",
+    "note": "Ví dụ khác: 我们下午三点在家家超市见。 (wǒmen xiàwǔ sān diǎn zài jiā jiā chāoshì jiàn。 — chúng tôi buổi chiều gọi đang cái cái siêu thị gặp)",
     "image": "assets/hsk1/h1_124.jpg"
   },
   {
@@ -1700,7 +1700,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我们去那家饭店吃饭吧。",
     "examplePy": "Wǒmen qù nà jiā fàndiàn chīfàn ba.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你早点儿休息吧。",
+    "note": "Ví dụ khác: 你早点儿休息吧。 (nǐ zǎo diǎn r xiūxi ba。 — bạn sớm gọi nghỉ nhé (đề nghị)",
     "image": "assets/hsk1/h1_125.jpg"
   },
   {
@@ -1713,7 +1713,7 @@ window.HSK1_CARDS = [
     "exampleCn": "电影院人很多。",
     "examplePy": "Diànyǐngyuàn rén hěn duō.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我和妈妈去电影院看电影。",
+    "note": "Ví dụ khác: 我和妈妈去电影院看电影。 (wǒ hé māma qù diànyǐngyuàn kàn diànyǐng。 — tôi với mẹ đi rạp chiếu phim xem phim)",
     "image": "assets/hsk1/h1_126.jpg"
   },
   {
@@ -1726,7 +1726,7 @@ window.HSK1_CARDS = [
     "exampleCn": "今年我看了很多书。",
     "examplePy": "Jīnnián wǒ kàn le hěn duō shū.",
     "exampleVi": "",
-    "note": "Cụm hay gặp: 看书, 看电视, 看电影, 看手机.",
+    "note": "Cụm hay gặp: 看书 (kàn shū — xem sách), 看电视 (kàn diànshì — xem ti vi), 看电影 (kàn diànyǐng — xem phim), 看手机 (kàn shǒujī — xem điện thoại di động).",
     "image": "assets/hsk1/h1_127.jpg"
   },
   {
@@ -1739,7 +1739,7 @@ window.HSK1_CARDS = [
     "exampleCn": "这个电影很好看。",
     "examplePy": "Zhège diànyǐng hěn hǎo kàn.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 她喜欢看中国电影。",
+    "note": "Ví dụ khác: 她喜欢看中国电影。 (tā xǐhuan kàn Zhōngguó diànyǐng。 — cô ấy thích xem Trung Quốc phim)",
     "image": "assets/hsk1/h1_128.jpg"
   },
   {
@@ -1752,7 +1752,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我这个星期事太多了。",
     "examplePy": "Wǒ zhè ge xīngqī shì tài duō le.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他有很多事要忙。",
+    "note": "Ví dụ khác: 他有很多事要忙。 (tā yǒu hěn duō shì yào máng。 — anh ấy có rất nhiều việc cần bận)",
     "image": "assets/hsk1/h1_129.jpg"
   },
   {
@@ -1765,7 +1765,7 @@ window.HSK1_CARDS = [
     "exampleCn": "同学们在上课。",
     "examplePy": "Tóngxué men zài shàngkè.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我病了，不能去上课了。",
+    "note": "Ví dụ khác: 我病了，不能去上课了。 (wǒ bìng le， bù néng qù shàngkè le。 — tôi ốm đã (sau động từ: hoàn thành) không có thể (có khả năng) đi lên lớp đã (sau động từ: hoàn thành))",
     "image": "assets/hsk1/h1_130.jpg"
   },
   {
@@ -1778,7 +1778,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我在吃饭呢。",
     "examplePy": "Wǒ zài chīfàn ne.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 外边下雨呢。",
+    "note": "Ví dụ khác: 外边下雨呢。 (wàibian xià yǔ ne。 — phía ngoài mưa đang... / nhấn mạnh ngữ khí)",
     "image": "assets/hsk1/h1_131.jpg"
   },
   {
@@ -1791,7 +1791,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我吃了半个苹果。",
     "examplePy": "Wǒ chī le bàn gè píngguǒ.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 她半年没回家了。",
+    "note": "Ví dụ khác: 她半年没回家了。 (tā bàn nián méi huí jiā le。 — cô ấy một nửa năm không về cái đã (sau động từ: hoàn thành))",
     "image": "assets/hsk1/h1_132.jpg"
   },
   {
@@ -1804,7 +1804,7 @@ window.HSK1_CARDS = [
     "exampleCn": "下课了，我要去吃饭。",
     "examplePy": "Xiàkè le, wǒ yào qù chīfàn.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 下课后我要和朋友看电影。",
+    "note": "Ví dụ khác: 下课后我要和朋友看电影。 (xiàkè hòu wǒ yào hé péngyou kàn diànyǐng。 — tan học sau tôi cần với bạn xem phim)",
     "image": "assets/hsk1/h1_133.jpg"
   },
   {
@@ -1817,7 +1817,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我在学校呢。",
     "examplePy": "Wǒ zài xuéxiào ne.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我的手机在房间里。",
+    "note": "Ví dụ khác: 我的手机在房间里。 (wǒ de shǒujī zài fángjiān li。 — tôi của (dùng sau định ngữ) điện thoại di động đang căn phòng trong)",
     "image": ""
   },
   {
@@ -1830,7 +1830,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我星期五回家。",
     "examplePy": "Wǒ Xīngqīwǔ huí jiā.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 您家真漂亮。",
+    "note": "Ví dụ khác: 您家真漂亮。 (nín jiā zhēn piàoliang。 — ngài cái thật đẹp)",
     "image": "assets/hsk1/h1_135.jpg"
   },
   {
@@ -1843,7 +1843,7 @@ window.HSK1_CARDS = [
     "exampleCn": "学校里有很多学生。",
     "examplePy": "Xuéxiào li yǒu hěn duō xuésheng.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 小猫在房间里边呢。",
+    "note": "Ví dụ khác: 小猫在房间里边呢。 (xiǎo māo zài fángjiān lǐbian ne。 — nhỏ mèo đang căn phòng trong phía đang... / nhấn mạnh ngữ khí)",
     "image": "assets/hsk1/h1_136.jpg"
   },
   {
@@ -1856,7 +1856,7 @@ window.HSK1_CARDS = [
     "exampleCn": "晚上好！",
     "examplePy": "Wǎnshang hǎo!",
     "exampleVi": "",
-    "note": "Ví dụ khác: 晚上大家都在家里看电视。",
+    "note": "Ví dụ khác: 晚上大家都在家里看电视。 (wǎnshang dàjiā dōu zài jiā li kàn diànshì。 — buổi tối mọi người đều đang cái trong xem ti vi)",
     "image": "assets/hsk1/h1_137.jpg"
   },
   {
@@ -1869,7 +1869,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他生病去医院了。",
     "examplePy": "Tā shēngbìng qù yīyuàn le.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我爸爸在医院工作。",
+    "note": "Ví dụ khác: 我爸爸在医院工作。 (wǒ bàba zài yīyuàn gōngzuò。 — tôi bố đang bệnh viện làm việc)",
     "image": "assets/hsk1/h1_138.jpg"
   },
   {
@@ -1882,7 +1882,7 @@ window.HSK1_CARDS = [
     "exampleCn": "爸爸妈妈上班，我上学。",
     "examplePy": "Bàba māma shàngbān, wǒ shàngxué.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我生病了，没去上班。",
+    "note": "Ví dụ khác: 我生病了，没去上班。 (wǒ shēngbìng le， méi qù shàngbān。 — tôi ốm đã (sau động từ: hoàn thành) không đi đi làm)",
     "image": "assets/hsk1/h1_139.jpg"
   },
   {
@@ -1895,7 +1895,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你去菜店买些菜吧。",
     "examplePy": "Nǐ qù cài diàn mǎi xiē cài ba.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 这家店卖电脑和手机。",
+    "note": "Ví dụ khác: 这家店卖电脑和手机。 (zhè jiā diàn mài diànnǎo hé shǒujī。 — này cái cửa hàng bán máy tính với điện thoại di động)",
     "image": "assets/hsk1/h1_140.jpg"
   },
   {
@@ -1908,7 +1908,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你吃点儿菜吧。",
     "examplePy": "Nǐ chī diǎn r cài ba.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我明天早上去店里买菜。",
+    "note": "Ví dụ khác: 我明天早上去店里买菜。 (wǒ míngtiān zǎoshang qù diàn li mǎi cài。 — tôi ngày mai buổi sáng đi cửa hàng trong mua thức ăn)",
     "image": "assets/hsk1/h1_141.jpg"
   },
   {
@@ -1921,7 +1921,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我还有十分钟能到。",
     "examplePy": "Wǒ hái yǒu shí fēnzhōng néng dào.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 弟弟看了十分钟电视。",
+    "note": "Ví dụ khác: 弟弟看了十分钟电视。 (dìdi kàn le shí fēnzhōng diànshì。 — em trai xem đã (sau động từ: hoàn thành) phút ti vi)",
     "image": "assets/hsk1/h1_142.jpg"
   },
   {
@@ -1934,7 +1934,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我20分钟后到。",
     "examplePy": "Wǒ 20fēnzhōng hòu dào.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我坐在他后边。",
+    "note": "Ví dụ khác: 我坐在他后边。 (wǒ zuò zài tā hòubian。 — tôi ngồi đang anh ấy sau phía)",
     "image": ""
   },
   {
@@ -1947,7 +1947,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我家有三个房间。",
     "examplePy": "Wǒ jiā yǒu sān gè fángjiān.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我的房间很漂亮。",
+    "note": "Ví dụ khác: 我的房间很漂亮。 (wǒ de fángjiān hěn piàoliang。 — tôi của (dùng sau định ngữ) căn phòng rất đẹp)",
     "image": "assets/hsk1/h1_144.jpg"
   },
   {
@@ -1960,7 +1960,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我在房间外，她在房间里。",
     "examplePy": "Wǒ zài fángjiān wài, tā zài fángjiān li.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 学校外有一家商店。",
+    "note": "Ví dụ khác: 学校外有一家商店。 (xuéxiào wài yǒu yī jiā shāngdiàn。 — trường học ngoài có cái cửa hàng)",
     "image": "assets/hsk1/h1_145.jpg"
   },
   {
@@ -1973,7 +1973,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我有一只猫。",
     "examplePy": "Wǒ yǒu yì zhī māo.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他有只狗。",
+    "note": "Ví dụ khác: 他有只狗。 (tā yǒu zhī gǒu。 — anh ấy có con (chim chó)",
     "image": "assets/hsk1/h1_146.jpg"
   },
   {
@@ -1986,7 +1986,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我家有只小猫。",
     "examplePy": "Wǒ jiā yǒu zhī xiǎo māo.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我有一个小妹妹。",
+    "note": "Ví dụ khác: 我有一个小妹妹。 (wǒ yǒu yí ge xiǎo mèimei。 — tôi có cái nhỏ em gái)",
     "image": "assets/hsk1/h1_147.jpg"
   },
   {
@@ -1999,7 +1999,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我很喜欢我的小猫。",
     "examplePy": "Wǒ hěn xǐhuan wǒ de xiǎo māo.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 猫白天喜欢睡觉，晚上喜欢玩。",
+    "note": "Ví dụ khác: 猫白天喜欢睡觉，晚上喜欢玩。 (māo báitiān xǐhuan shuìjiào， wǎnshang xǐhuan wán。 — mèo ban ngày thích ngủ buổi tối thích chơi)",
     "image": "assets/hsk1/h1_148.jpg"
   },
   {
@@ -2012,7 +2012,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我还没吃饭呢。",
     "examplePy": "Wǒ hái méi chīfàn ne.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他没买菜，我现在去买。",
+    "note": "Ví dụ khác: 他没买菜，我现在去买。 (tā méi mǎi cài， wǒ xiànzài qù mǎi。 — anh ấy không mua thức ăn tôi bây giờ đi mua)",
     "image": ""
   },
   {
@@ -2025,7 +2025,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我看见小猫了。",
     "examplePy": "Wǒ kànjiàn xiǎo māo le.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他没看见我。",
+    "note": "Ví dụ khác: 他没看见我。 (tā méi kànjiàn wǒ。 — anh ấy không nhìn thấy tôi)",
     "image": "assets/hsk1/h1_150.jpg"
   },
   {
@@ -2038,7 +2038,7 @@ window.HSK1_CARDS = [
     "exampleCn": "桌子上有很多菜。",
     "examplePy": "Zhuōzi shàng yǒu hěn duō cài.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 小猫在桌子下睡觉。",
+    "note": "Ví dụ khác: 小猫在桌子下睡觉。 (xiǎo māo zài zhuōzi xià shuìjiào。 — nhỏ mèo đang bàn (mưa ngủ)",
     "image": "assets/hsk1/h1_151.jpg"
   },
   {
@@ -2051,7 +2051,7 @@ window.HSK1_CARDS = [
     "exampleCn": "车下有一只小猫。",
     "examplePy": "Chē xià yǒu yì zhī xiǎo māo.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你的书在桌子下呢。",
+    "note": "Ví dụ khác: 你的书在桌子下呢。 (nǐ de shū zài zhuōzi xià ne。 — bạn của (dùng sau định ngữ) sách đang bàn (mưa đang... / nhấn mạnh ngữ khí)",
     "image": "assets/hsk1/h1_152.jpg"
   },
   {
@@ -2064,7 +2064,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我的小猫很漂亮。",
     "examplePy": "Wǒ de xiǎo māo hěn piàoliang.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你觉得这件衣服漂亮吗？",
+    "note": "Ví dụ khác: 你觉得这件衣服漂亮吗？ (nǐ juéde zhè jiàn yīfu piàoliang ma？ — bạn cảm thấy này chiếc quần áo đẹp ... phải không? (cuối câu hỏi))",
     "image": "assets/hsk1/h1_153.jpg"
   },
   {
@@ -2077,7 +2077,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你在哪儿吃饭呢？",
     "examplePy": "Nǐ zài nǎr chīfàn ne?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我在商店买衣服呢。",
+    "note": "Ví dụ khác: 我在商店买衣服呢。 (wǒ zài shāngdiàn mǎi yīfu ne。 — tôi đang cửa hàng mua quần áo đang... / nhấn mạnh ngữ khí)",
     "image": "assets/hsk1/h1_154.jpg"
   },
   {
@@ -2090,7 +2090,7 @@ window.HSK1_CARDS = [
     "exampleCn": "学校里有老师和同学。",
     "examplePy": "Xuéxiào li yǒu lǎoshī hé tóngxué.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我很喜欢我们学校。",
+    "note": "Ví dụ khác: 我很喜欢我们学校。 (wǒ hěn xǐhuan wǒmen xuéxiào。 — tôi rất thích chúng tôi trường học)",
     "image": "assets/hsk1/h1_155.jpg"
   },
   {
@@ -2103,7 +2103,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我要去书店买书。",
     "examplePy": "Wǒ yào qù shūdiàn mǎi shū.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 学校里有一家书店。",
+    "note": "Ví dụ khác: 学校里有一家书店。 (xuéxiào li yǒu yī jiā shūdiàn。 — trường học trong có cái hiệu sách)",
     "image": "assets/hsk1/h1_156.jpg"
   },
   {
@@ -2116,7 +2116,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他坐在我的前边。",
     "examplePy": "Tā zuò zài wǒ de qiánbian.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 电脑前的手机是谁的？",
+    "note": "Ví dụ khác: 电脑前的手机是谁的？ (diànnǎo qián de shǒujī shì shéi de？ — máy tính phía trước của (dùng sau định ngữ) điện thoại di động là ai của (dùng sau định ngữ))",
     "image": "assets/hsk1/h1_157.jpg"
   },
   {
@@ -2129,7 +2129,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我能做很多菜。",
     "examplePy": "Wǒ néng zuò hěn duō cài.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 她能说汉语，她妹妹不能。",
+    "note": "Ví dụ khác: 她能说汉语，她妹妹不能。 (tā néng shuō Hànyǔ， tā mèimei bù néng。 — cô ấy có thể (có khả năng) nói tiếng Trung Quốc cô ấy em gái không có thể (có khả năng))",
     "image": ""
   },
   {
@@ -2142,7 +2142,7 @@ window.HSK1_CARDS = [
     "exampleCn": "喂，我到了，你在哪儿呢？",
     "examplePy": "Wèi, wǒ dào le, nǐ zài nǎr ne?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你两点前能到公司吗？",
+    "note": "Ví dụ khác: 你两点前能到公司吗？ (nǐ liǎng diǎn qián néng dào gōngsī ma？ — bạn gọi phía trước có thể (có khả năng) đến công ty ... phải không? (cuối câu hỏi))",
     "image": "assets/hsk1/h1_159.jpg"
   },
   {
@@ -2155,7 +2155,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我在家里吃午饭。",
     "examplePy": "Wǒ zài jiā li chī wǔfàn.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 今天的午饭是面条儿。",
+    "note": "Ví dụ khác: 今天的午饭是面条儿。 (jīntiān de wǔfàn shì miàntiáor。 — hôm nay của (dùng sau định ngữ) bữa trưa là mì)",
     "image": "assets/hsk1/h1_160.jpg"
   },
   {
@@ -2168,7 +2168,7 @@ window.HSK1_CARDS = [
     "exampleCn": "吃饭的时候不要说话。",
     "examplePy": "Chīfàn de shíhou búyào shuōhuà.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 今天你做饭，好吗？",
+    "note": "Ví dụ khác: 今天你做饭，好吗？ (jīntiān nǐ zuò fàn， hǎo ma？ — hôm nay bạn nấu ăn rất ... phải không? (cuối câu hỏi))",
     "image": "assets/hsk1/h1_161.jpg"
   },
   {
@@ -2181,7 +2181,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我家很大。",
     "examplePy": "Wǒ jiā hěn dà.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你的房间大不大？",
+    "note": "Ví dụ khác: 你的房间大不大？ (nǐ de fángjiān dà bù dà？ — bạn của (dùng sau định ngữ) căn phòng lớn không lớn)",
     "image": "assets/hsk1/h1_162.jpg"
   },
   {
@@ -2194,7 +2194,7 @@ window.HSK1_CARDS = [
     "exampleCn": "医院里有很多病人。",
     "examplePy": "Yīyuàn li yǒu hěn duō bìngrén.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你是病人，要好好休息。",
+    "note": "Ví dụ khác: 你是病人，要好好休息。 (nǐ shì bìngrén， yào hǎo hǎo xiūxi。 — bạn là bệnh nhân cần rất rất nghỉ)",
     "image": "assets/hsk1/h1_163.jpg"
   },
   {
@@ -2207,7 +2207,7 @@ window.HSK1_CARDS = [
     "exampleCn": "她认识的朋友很多。",
     "examplePy": "Tā rènshi de péngyou hěn duō.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 妈妈买的东西太多了！",
+    "note": "Ví dụ khác: 妈妈买的东西太多了！ (māma mǎi de dōngxi tài duō le！ — mẹ mua của (dùng sau định ngữ) đồ quá nhiều đã (sau động từ: hoàn thành))",
     "image": "assets/hsk1/h1_164.jpg"
   },
   {
@@ -2220,7 +2220,7 @@ window.HSK1_CARDS = [
     "exampleCn": "生病了要去看医生。",
     "examplePy": "Shēngbìng le yào qù kàn yīshēng.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 医生在医院看病。",
+    "note": "Ví dụ khác: 医生在医院看病。 (yīshēng zài yīyuàn kànbìng。 — bác sĩ đang bệnh viện khám bệnh)",
     "image": "assets/hsk1/h1_165.jpg"
   },
   {
@@ -2233,7 +2233,7 @@ window.HSK1_CARDS = [
     "exampleCn": "老师在学校工作。",
     "examplePy": "Lǎoshī zài xuéxiào gōngzuò.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 白天，人们都在工作。",
+    "note": "Ví dụ khác: 白天，人们都在工作。 (báitiān， rén men dōu zài gōngzuò。 — ban ngày người các đều đang làm việc)",
     "image": "assets/hsk1/h1_166.jpg"
   },
   {
@@ -2246,7 +2246,7 @@ window.HSK1_CARDS = [
     "exampleCn": "胡医生家有两个医生。",
     "examplePy": "Hú yīshēng jiā yǒu liǎng ge yīshēng.",
     "exampleVi": "",
-    "note": "Họ + chức danh (医生).",
+    "note": "Họ + chức danh (医生 (yīshēng — bác sĩ)).",
     "image": ""
   },
   {
@@ -2259,7 +2259,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我在他们前边。",
     "examplePy": "Wǒ zài tāmen qiánbian.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 超市前边是一家书店。",
+    "note": "Ví dụ khác: 超市前边是一家书店。 (chāoshì qiánbian shì yī jiā shūdiàn。 — siêu thị phía trước là cái hiệu sách)",
     "image": "assets/hsk1/h1_168.jpg"
   },
   {
@@ -2272,7 +2272,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你后边是谁？",
     "examplePy": "Nǐ hòubian shì shéi?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 桌子有四条边。",
+    "note": "Ví dụ khác: 桌子有四条边。 (zhuōzi yǒu sì tiáo bian。 — bàn có cái phía)",
     "image": "assets/hsk1/h1_169.jpg"
   },
   {
@@ -2285,7 +2285,7 @@ window.HSK1_CARDS = [
     "exampleCn": "那是一家新书店。",
     "examplePy": "Nà shì yī jiā xīn shūdiàn.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 两家人, 一家公司.",
+    "note": "Ví dụ khác: 两家人 (liǎng jiārén — người nhà), 一家公司 (yī jiā gōngsī — cái công ty).",
     "image": "assets/hsk1/h1_170.jpg"
   },
   {
@@ -2298,7 +2298,7 @@ window.HSK1_CARDS = [
     "exampleCn": "那个人我认识。",
     "examplePy": "Nàge rén wǒ rènshi.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我觉得那个菜非常好吃。",
+    "note": "Ví dụ khác: 我觉得那个菜非常好吃。 (wǒ juéde nàge cài fēicháng hǎochī。 — tôi cảm thấy đó thức ăn rất ngon)",
     "image": "assets/hsk1/h1_171.jpg"
   },
   {
@@ -2311,7 +2311,7 @@ window.HSK1_CARDS = [
     "exampleCn": "外边在下雨。",
     "examplePy": "Wàibian zài xià yǔ.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你学了30分钟了，看看外边吧。",
+    "note": "Ví dụ khác: 你学了 (nǐ xué le — bạn học đã (sau động từ: hoàn thành))30分钟了，看看外边吧。 (fēnzhōng le， kàn kàn wàibian ba。 — phút đã (sau động từ: hoàn thành) xem xem phía ngoài nhé (đề nghị)",
     "image": "assets/hsk1/h1_172.jpg"
   },
   {
@@ -2324,7 +2324,7 @@ window.HSK1_CARDS = [
     "exampleCn": "小猫在椅子上睡觉。",
     "examplePy": "Xiǎo māo zài yǐzi shàng shuìjiào.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 椅子下边有一本书。",
+    "note": "Ví dụ khác: 椅子下边有一本书。 (yǐzi xià bian yǒu yì běn shū。 — ghế (mưa phía có quyển sách)",
     "image": "assets/hsk1/h1_173.jpg"
   },
   {
@@ -2337,7 +2337,7 @@ window.HSK1_CARDS = [
     "exampleCn": "书上的这些字，你认识哪个？",
     "examplePy": "Shū shàng de zhèxiē zì, nǐ rènshi nǎge?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 桌子上面有什么？",
+    "note": "Ví dụ khác: 桌子上面有什么？ (zhuōzi shàngmiàn yǒu shénme？ — bàn phía trên có gì)",
     "image": "assets/hsk1/h1_174.jpg"
   },
   {
@@ -2350,7 +2350,7 @@ window.HSK1_CARDS = [
     "exampleCn": "今天发了七本书。",
     "examplePy": "Jīntiān fā le qī běn shū.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我喜欢读这本书。",
+    "note": "Ví dụ khác: 我喜欢读这本书。 (wǒ xǐhuan dú zhè běn shū。 — tôi thích học này quyển sách)",
     "image": "assets/hsk1/h1_175.jpg"
   },
   {
@@ -2363,7 +2363,7 @@ window.HSK1_CARDS = [
     "exampleCn": "人要多看书。",
     "examplePy": "Rén yào duō kàn shū.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我上午在家读书。",
+    "note": "Ví dụ khác: 我上午在家读书。 (wǒ shàngwǔ zài jiā dúshū。 — tôi buổi sáng đang cái đọc sách)",
     "image": "assets/hsk1/h1_176.jpg"
   },
   {
@@ -2376,7 +2376,7 @@ window.HSK1_CARDS = [
     "exampleCn": "那是什么？",
     "examplePy": "Nà shì shénme?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 那只小狗真好看！",
+    "note": "Ví dụ khác: 那只小狗真好看！ (nà zhī xiǎo gǒu zhēn hǎokàn！ — vậy con (chim nhỏ chó thật đẹp)",
     "image": "assets/hsk1/h1_177.jpg"
   },
   {
@@ -2389,7 +2389,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你看的第一本中文书是什么书？",
     "examplePy": "Nǐ kàn de dì yì běn Zhōngwén shū shì shénme shū?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我是第一！",
+    "note": "Ví dụ khác: 我是第一！ (wǒ shì dì yī！ — tôi là thứ (chỉ số thứ tự))",
     "image": "assets/hsk1/h1_178.jpg"
   },
   {
@@ -2402,7 +2402,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我要好好学习。",
     "examplePy": "Wǒ yào hǎo hǎo xuéxí.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他想学习中文。",
+    "note": "Ví dụ khác: 他想学习中文。 (tā xiǎng xuéxí Zhōngwén。 — anh ấy muốn học tiếng Trung Quốc)",
     "image": "assets/hsk1/h1_179.jpg"
   },
   {
@@ -2415,7 +2415,7 @@ window.HSK1_CARDS = [
     "exampleCn": "爸爸在做早饭。",
     "examplePy": "Bàba zài zuò zǎofàn.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我有很多事要做。",
+    "note": "Ví dụ khác: 我有很多事要做。 (wǒ yǒu hěn duō shì yào zuò。 — tôi có rất nhiều việc cần làm)",
     "image": "assets/hsk1/h1_180.jpg"
   },
   {
@@ -2428,7 +2428,7 @@ window.HSK1_CARDS = [
     "exampleCn": "今天白天我都在家。",
     "examplePy": "Jīntiān báitiān wǒ dōu zài jiā.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 人们白天工作，晚上休息。",
+    "note": "Ví dụ khác: 人们白天工作，晚上休息。 (rén men báitiān gōngzuò， wǎnshang xiūxi。 — người các ban ngày làm việc buổi tối nghỉ)",
     "image": "assets/hsk1/h1_181.jpg"
   },
   {
@@ -2441,7 +2441,7 @@ window.HSK1_CARDS = [
     "exampleCn": "星期天我要去书店读书。",
     "examplePy": "Xīngqītiān wǒ yào qù shūdiàn dúshū.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 妹妹非常喜欢读书。",
+    "note": "Ví dụ khác: 妹妹非常喜欢读书。 (mèimei fēicháng xǐhuan dúshū。 — em gái rất thích đọc sách)",
     "image": "assets/hsk1/h1_182.jpg"
   },
   {
@@ -2454,7 +2454,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我和你去吧。",
     "examplePy": "Wǒ hé nǐ qù ba.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我喜欢和我家的小狗玩。",
+    "note": "Ví dụ khác: 我喜欢和我家的小狗玩。 (wǒ xǐhuan hé wǒ jiā de xiǎo gǒu wán。 — tôi thích với tôi cái của (dùng sau định ngữ) nhỏ chó chơi)",
     "image": "assets/hsk1/h1_183.jpg"
   },
   {
@@ -2467,7 +2467,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我们是好朋友。",
     "examplePy": "Wǒmen shì hǎo péngyou.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他的朋友很多。",
+    "note": "Ví dụ khác: 他的朋友很多。 (tā de péngyou hěn duō。 — anh ấy của (dùng sau định ngữ) bạn rất nhiều)",
     "image": "assets/hsk1/h1_184.jpg"
   },
   {
@@ -2480,7 +2480,7 @@ window.HSK1_CARDS = [
     "exampleCn": "她会唱很多中文歌。",
     "examplePy": "Tā huì chàng hěn duō Zhōngwén gē.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 王老师唱歌很好听。",
+    "note": "Ví dụ khác: 王老师唱歌很好听。 (Wáng lǎoshī chànggē hěn hǎo tīng。 — Cô Vương hát bài hát rất hay)",
     "image": "assets/hsk1/h1_185.jpg"
   },
   {
@@ -2493,7 +2493,7 @@ window.HSK1_CARDS = [
     "exampleCn": "妹妹喜欢唱歌。",
     "examplePy": "Mèimei xǐhuan chànggē.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我喜欢听法语歌。",
+    "note": "Ví dụ khác: 我喜欢听法语歌。 (wǒ xǐhuan tīng Fǎyǔ gē。 — tôi thích nghe bài hát)",
     "image": "assets/hsk1/h1_186.jpg"
   },
   {
@@ -2506,7 +2506,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他唱歌很好听。",
     "examplePy": "Tā chànggē hěn hǎo tīng.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 她说话真好听。",
+    "note": "Ví dụ khác: 她说话真好听。 (tā shuōhuà zhēn hǎotīng。 — cô ấy nói chuyện thật hay)",
     "image": "assets/hsk1/h1_187.jpg"
   },
   {
@@ -2519,7 +2519,7 @@ window.HSK1_CARDS = [
     "exampleCn": "妹妹要看电视。",
     "examplePy": "Mèimei yào kàn diànshì.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我们去买新电视吧。",
+    "note": "Ví dụ khác: 我们去买新电视吧。 (wǒmen qù mǎi xīn diànshì ba。 — chúng tôi đi mua mới ti vi nhé (đề nghị)",
     "image": "assets/hsk1/h1_188.jpg"
   },
   {
@@ -2532,7 +2532,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我们都喜欢小狗。",
     "examplePy": "Wǒmen dōu xǐhuan xiǎo gǒu.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我家有一只狗。",
+    "note": "Ví dụ khác: 我家有一只狗。 (wǒ jiā yǒu yì zhī gǒu。 — tôi cái có con (chim chó)",
     "image": "assets/hsk1/h1_189.jpg"
   },
   {
@@ -2545,7 +2545,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我喜欢玩电脑。",
     "examplePy": "Wǒ xǐhuan wán diànnǎo.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 回家后我和小狗玩了20分钟。",
+    "note": "Ví dụ khác: 回家后我和小狗玩了 (huí jiā hòu wǒ hé xiǎo gǒu wán le — về cái sau tôi với nhỏ chó chơi đã (sau động từ: hoàn thành))20分钟。 (fēnzhōng。 — phút)",
     "image": "assets/hsk1/h1_190.jpg"
   },
   {
@@ -2558,7 +2558,7 @@ window.HSK1_CARDS = [
     "exampleCn": "这个杯子太小了。",
     "examplePy": "Zhège bēizi tài xiǎo le.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 昨天我买了四个杯子。",
+    "note": "Ví dụ khác: 昨天我买了四个杯子。 (zuótiān wǒ mǎi le sì gè bēizi。 — hôm qua tôi mua đã (sau động từ: hoàn thành) cái cốc)",
     "image": "assets/hsk1/h1_191.jpg"
   },
   {
@@ -2571,7 +2571,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我是这个商店的售货员。",
     "examplePy": "Wǒ shì zhège shāngdiàn de shòuhuòyuán.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 这个杯子多少钱？",
+    "note": "Ví dụ khác: 这个杯子多少钱？ (zhège bēizi duōshao qián？ — cái này cốc bao nhiêu tiền)",
     "image": "assets/hsk1/h1_192.jpg"
   },
   {
@@ -2584,7 +2584,7 @@ window.HSK1_CARDS = [
     "exampleCn": "来这边坐吧。",
     "examplePy": "Lái zhèbiān zuò ba.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我住在这边。",
+    "note": "Ví dụ khác: 我住在这边。 (wǒ zhù zài zhèbiān。 — tôi ở đang bên này)",
     "image": "assets/hsk1/h1_193.jpg"
   },
   {
@@ -2597,7 +2597,7 @@ window.HSK1_CARDS = [
     "exampleCn": "她这个月没有钱了。",
     "examplePy": "Tā zhège yuè méiyǒu qián le.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 这些苹果八块钱。",
+    "note": "Ví dụ khác: 这些苹果八块钱。 (zhèxiē píngguǒ bā kuài qián。 — những cái này táo đồng (đơn vị tiền tệ) tiền)",
     "image": "assets/hsk1/h1_194.jpg"
   },
   {
@@ -2610,7 +2610,7 @@ window.HSK1_CARDS = [
     "exampleCn": "这些人都我认识。",
     "examplePy": "Zhèxiē rén dōu wǒ rènshi.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 这些东西都是你的吗？",
+    "note": "Ví dụ khác: 这些东西都是你的吗？ (zhèxiē dōngxi dōu shì nǐ de ma？ — những cái này đồ đều là bạn của (dùng sau định ngữ) ... phải không? (cuối câu hỏi))",
     "image": "assets/hsk1/h1_195.jpg"
   },
   {
@@ -2623,7 +2623,7 @@ window.HSK1_CARDS = [
     "exampleCn": "这些苹果15块钱？",
     "examplePy": "Zhèxiē píngguǒ 15kuài qián?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 这本书40块钱。",
+    "note": "Ví dụ khác: 这本书 (zhè běn shū — này quyển sách)40块钱。 (kuài qián。 — đồng (đơn vị tiền tệ) tiền)",
     "image": "assets/hsk1/h1_196.jpg"
   },
   {
@@ -2636,7 +2636,7 @@ window.HSK1_CARDS = [
     "exampleCn": "那些书是我的。",
     "examplePy": "Nàxiē shū shì wǒ de.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 那些人来做什么？",
+    "note": "Ví dụ khác: 那些人来做什么？ (nàxiē rén lái zuò shénme？ — những cái kia người đến làm gì)",
     "image": "assets/hsk1/h1_197.jpg"
   },
   {
@@ -2649,7 +2649,7 @@ window.HSK1_CARDS = [
     "exampleCn": "请问，这儿卖水果吗？",
     "examplePy": "Qǐngwèn, zhèr mài shuǐguǒ ma?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 这儿有一些苹果。",
+    "note": "Ví dụ khác: 这儿有一些苹果。 (zhèr yǒu yìxiē píngguǒ。 — ở đây có một số táo)",
     "image": "assets/hsk1/h1_198.jpg"
   },
   {
@@ -2662,7 +2662,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你喜欢吃什么水果？",
     "examplePy": "Nǐ xǐhuan chī shénme shuǐguǒ?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 水果店在哪儿？",
+    "note": "Ví dụ khác: 水果店在哪儿？ (shuǐguǒ diàn zài nǎr？ — hoa quả cửa hàng đang đâu)",
     "image": "assets/hsk1/h1_199.jpg"
   },
   {
@@ -2675,7 +2675,7 @@ window.HSK1_CARDS = [
     "exampleCn": "今天她买了不少水果。",
     "examplePy": "Jīntiān tā mǎi le bù shǎo shuǐguǒ.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 她认识的中国朋友很少。",
+    "note": "Ví dụ khác: 她认识的中国朋友很少。 (tā rènshi de Zhōngguó péngyou hěn shǎo。 — cô ấy quen của (dùng sau định ngữ) Trung Quốc bạn rất ít)",
     "image": "assets/hsk1/h1_200.jpg"
   },
   {
@@ -2688,7 +2688,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我买了一斤苹果，很便宜。",
     "examplePy": "Wǒ mǎi le yì jīn píngguǒ, hěn piányi.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 苹果三块五一斤。",
+    "note": "Ví dụ khác: 苹果三块五一斤。 (píngguǒ sān kuài wǔ yì jīn。 — táo đồng (đơn vị tiền tệ) cân TQ (1 cân = 0)",
     "image": "assets/hsk1/h1_201.jpg"
   },
   {
@@ -2701,7 +2701,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我早上吃了一个苹果。",
     "examplePy": "Wǒ zǎoshang chī le yí ge píngguǒ.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我去超市买了些苹果。",
+    "note": "Ví dụ khác: 我去超市买了些苹果。 (wǒ qù chāoshì mǎi le xiē píngguǒ。 — tôi đi siêu thị mua đã (sau động từ: hoàn thành) một ít táo)",
     "image": "assets/hsk1/h1_202.jpg"
   },
   {
@@ -2714,7 +2714,7 @@ window.HSK1_CARDS = [
     "exampleCn": "这件衣服不贵，很便宜。",
     "examplePy": "Zhè jiàn yīfu bù guì, hěn piányi.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我觉得这个手机不便宜。",
+    "note": "Ví dụ khác: 我觉得这个手机不便宜。 (wǒ juéde zhège shǒujī bù piányi。 — tôi cảm thấy cái này điện thoại di động không rẻ)",
     "image": "assets/hsk1/h1_203.jpg"
   },
   {
@@ -2727,7 +2727,7 @@ window.HSK1_CARDS = [
     "exampleCn": "妈妈去商店买了几件衣服。",
     "examplePy": "Māma qù shāngdiàn mǎi le jǐ jiàn yīfu.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 这家商店很小，东西不多。",
+    "note": "Ví dụ khác: 这家商店很小，东西不多。 (zhè jiā shāngdiàn hěn xiǎo， dōngxi bù duō。 — này cái cửa hàng rất nhỏ đồ không nhiều)",
     "image": "assets/hsk1/h1_204.jpg"
   },
   {
@@ -2740,7 +2740,7 @@ window.HSK1_CARDS = [
     "exampleCn": "这件衣服是谁的？",
     "examplePy": "Zhè jiàn yīfu shì shéi de?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我在外面买衣服呢，不在家。",
+    "note": "Ví dụ khác: 我在外面买衣服呢，不在家。 (wǒ zài wàimiàn mǎi yīfu ne， bù zài jiā。 — tôi đang bên ngoài mua quần áo đang... / nhấn mạnh ngữ khí không đang cái)",
     "image": "assets/hsk1/h1_205.jpg"
   },
   {
@@ -2753,7 +2753,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我昨天买了三件衣服。",
     "examplePy": "Wǒ zuótiān mǎi le sān jiàn yīfu.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 这件事妈妈不知道，你不要说。",
+    "note": "Ví dụ khác: 这件事妈妈不知道，你不要说。 (zhè jiàn shì māma bù zhīdào， nǐ búyào shuō。 — này chiếc việc mẹ không biết bạn đừng nói)",
     "image": "assets/hsk1/h1_206.jpg"
   },
   {
@@ -2766,7 +2766,7 @@ window.HSK1_CARDS = [
     "exampleCn": "这件衣服一百元。",
     "examplePy": "Zhè jiàn yīfu yī bǎi yuán.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我喜欢的那个杯子卖二十元。",
+    "note": "Ví dụ khác: 我喜欢的那个杯子卖二十元。 (wǒ xǐhuan de nàge bēizi mài èrshí yuán。 — tôi thích của (dùng sau định ngữ) đó cốc bán đồng (nhân dân tệ))",
     "image": "assets/hsk1/h1_207.jpg"
   },
   {
@@ -2779,7 +2779,7 @@ window.HSK1_CARDS = [
     "exampleCn": "这件衣服怎么样？",
     "examplePy": "Zhè jiàn yīfu zěnmeyàng?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你觉得昨天的电影怎么样？",
+    "note": "Ví dụ khác: 你觉得昨天的电影怎么样？ (nǐ juéde zuótiān de diànyǐng zěnmeyàng？ — bạn cảm thấy hôm qua của (dùng sau định ngữ) phim thế nào)",
     "image": "assets/hsk1/h1_208.jpg"
   },
   {
@@ -2792,7 +2792,7 @@ window.HSK1_CARDS = [
     "exampleCn": "这个手机太贵了！",
     "examplePy": "Zhège shǒujī tài guì le!",
     "exampleVi": "",
-    "note": "Ví dụ khác: 这件衣服我很喜欢，也不贵。",
+    "note": "Ví dụ khác: 这件衣服我很喜欢，也不贵。 (zhè jiàn yīfu wǒ hěn xǐhuan， yě bù guì。 — này chiếc quần áo tôi rất thích cũng không đắt)",
     "image": "assets/hsk1/h1_209.jpg"
   },
   {
@@ -2805,7 +2805,7 @@ window.HSK1_CARDS = [
     "exampleCn": "她今天穿的那件衣服很漂亮。",
     "examplePy": "Tā jīntiān chuān de nà jiàn yīfu hěn piàoliang.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 弟弟不想穿这件衣服，要穿那件。",
+    "note": "Ví dụ khác: 弟弟不想穿这件衣服，要穿那件。 (dìdi bù xiǎng chuān zhè jiàn yīfu， yào chuān nà jiàn。 — em trai không muốn mặc này chiếc quần áo cần mặc vậy chiếc)",
     "image": "assets/hsk1/h1_210.jpg"
   },
   {
@@ -2818,7 +2818,7 @@ window.HSK1_CARDS = [
     "exampleCn": "请女同学们来这边。",
     "examplePy": "Qǐng nǚ tóngxué men lái zhèbiān.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我不认识那个女老师。",
+    "note": "Ví dụ khác: 我不认识那个女老师。 (wǒ bù rènshi nàge nǚ lǎoshī。 — tôi không quen đó nữ thầy giáo)",
     "image": "assets/hsk1/h1_211.jpg"
   },
   {
@@ -2831,7 +2831,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我们医院有很多男医生。",
     "examplePy": "Wǒmen yīyuàn yǒu hěn duō nán yīshēng.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 那个男同学是谁？",
+    "note": "Ví dụ khác: 那个男同学是谁？ (nàge nán tóngxué shì shéi？ — đó nam bạn học là ai)",
     "image": "assets/hsk1/h1_212.jpg"
   },
   {
@@ -2844,7 +2844,7 @@ window.HSK1_CARDS = [
     "exampleCn": "看，那儿有很多学生。",
     "examplePy": "Kàn, nàr yǒu hěn duō xuésheng.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我们去那儿玩吧。",
+    "note": "Ví dụ khác: 我们去那儿玩吧。 (wǒmen qù nàr wán ba。 — chúng tôi đi ở kia chơi nhé (đề nghị)",
     "image": "assets/hsk1/h1_213.jpg"
   },
   {
@@ -2857,7 +2857,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你什么时候回家？",
     "examplePy": "Nǐ shénme shíhou huí jiā?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你什么时候下课？",
+    "note": "Ví dụ khác: 你什么时候下课？ (nǐ shénme shíhou xiàkè？ — bạn gì lúc tan học)",
     "image": "assets/hsk1/h1_214.jpg"
   },
   {
@@ -2870,7 +2870,7 @@ window.HSK1_CARDS = [
     "exampleCn": "那家饭店的菜不好吃。",
     "examplePy": "Nà jiā fàndiàn de cài bù hǎochī.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 学校外面有很多饭店。",
+    "note": "Ví dụ khác: 学校外面有很多饭店。 (xuéxiào wàimiàn yǒu hěn duō fàndiàn。 — trường học bên ngoài có rất nhiều nhà hàng)",
     "image": "assets/hsk1/h1_215.jpg"
   },
   {
@@ -2883,7 +2883,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我不知道你的衣服在哪儿。",
     "examplePy": "Wǒ bù zhīdào nǐ de yīfu zài nǎr.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你知不知道我要去北京？",
+    "note": "Ví dụ khác: 你知不知道我要去北京？ (nǐ zhī bù zhīdào wǒ yào qù Běijīng？ — bạn không biết tôi cần đi Bắc Kinh)",
     "image": "assets/hsk1/h1_216.jpg"
   },
   {
@@ -2896,7 +2896,7 @@ window.HSK1_CARDS = [
     "exampleCn": "弟弟正在睡觉呢。",
     "examplePy": "Dìdi zhèngzài shuìjiào ne.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我打电话的时候，她正在开车。",
+    "note": "Ví dụ khác: 我打电话的时候，她正在开车。 (wǒ dǎ diànhuà de shíhou， tā zhèngzài kāichē。 — tôi gọi điện thoại của (dùng sau định ngữ) lúc cô ấy đang (làm gì) lái xe (ô tô))",
     "image": "assets/hsk1/h1_217.jpg"
   },
   {
@@ -2909,7 +2909,7 @@ window.HSK1_CARDS = [
     "exampleCn": "老师有事找你。",
     "examplePy": "Lǎoshī yǒu shì zhǎo nǐ.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你再找找，我昨天还看见它在房间里呢。",
+    "note": "Ví dụ khác: 你再找找，我昨天还看见它在房间里呢。 (nǐ zài zhǎo zhǎo， wǒ zuótiān hái kànjiàn tā zài fángjiān li ne。 — bạn lại tìm tìm tôi hôm qua vẫn nhìn thấy nó đang căn phòng trong đang... / nhấn mạnh ngữ khí)",
     "image": "assets/hsk1/h1_218.jpg"
   },
   {
@@ -2922,7 +2922,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我不会开车。",
     "examplePy": "Wǒ bú huì kāichē.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你开车上班吗？",
+    "note": "Ví dụ khác: 你开车上班吗？ (nǐ kāichē shàngbān ma？ — bạn lái xe (ô tô) đi làm ... phải không? (cuối câu hỏi))",
     "image": "assets/hsk1/h1_219.jpg"
   },
   {
@@ -2935,7 +2935,7 @@ window.HSK1_CARDS = [
     "exampleCn": "今天我想坐车上学。",
     "examplePy": "Jīntiān wǒ xiǎng zuò chē shàngxué.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 爸爸想买新车。",
+    "note": "Ví dụ khác: 爸爸想买新车。 (bàba xiǎng mǎi xīn chē。 — bố muốn mua mới xe)",
     "image": "assets/hsk1/h1_220.jpg"
   },
   {
@@ -2948,7 +2948,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我和女朋友在看电影。",
     "examplePy": "Wǒ hé nǚpéngyou zài kàn diànyǐng.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 爸爸在开车，不能打电话。",
+    "note": "Ví dụ khác: 爸爸在开车，不能打电话。 (bàba zài kāichē， bù néng dǎ diànhuà。 — bố đang lái xe (ô tô) không có thể (có khả năng) gọi điện thoại)",
     "image": "assets/hsk1/h1_221.jpg"
   },
   {
@@ -2961,7 +2961,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我妹妹正在读小学。",
     "examplePy": "Wǒ mèimei zhèngzài dú xiǎoxué.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你现在读大学吗？",
+    "note": "Ví dụ khác: 你现在读大学吗？ (nǐ xiànzài dú dàxué ma？ — bạn bây giờ học đại học ... phải không? (cuối câu hỏi))",
     "image": "assets/hsk1/h1_222.jpg"
   },
   {
@@ -2974,7 +2974,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他是大学老师。",
     "examplePy": "Tā shì dàxué lǎoshī.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我在北京大学学中文。",
+    "note": "Ví dụ khác: 我在北京大学学中文。 (wǒ zài Běijīng Dàxué xué Zhōngwén。 — tôi đang Đại học Bắc Kinh học tiếng Trung Quốc)",
     "image": "assets/hsk1/h1_223.jpg"
   },
   {
@@ -2987,7 +2987,7 @@ window.HSK1_CARDS = [
     "exampleCn": "她哥哥是大学生。",
     "examplePy": "Tā gēge shì dàxuéshēng.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 大学生学习忙不忙？",
+    "note": "Ví dụ khác: 大学生学习忙不忙？ (dàxuéshēng xuéxí máng bù máng？ — sinh viên học bận không bận)",
     "image": "assets/hsk1/h1_224.jpg"
   },
   {
@@ -3000,7 +3000,7 @@ window.HSK1_CARDS = [
     "exampleCn": "妹妹在学写字。",
     "examplePy": "Mèimei zài xué xiě zì.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我想学中文，你呢？",
+    "note": "Ví dụ khác: 我想学中文，你呢？ (wǒ xiǎng xué Zhōngwén， nǐ ne？ — tôi muốn học tiếng Trung Quốc bạn đang... / nhấn mạnh ngữ khí)",
     "image": "assets/hsk1/h1_225.jpg"
   },
   {
@@ -3013,7 +3013,7 @@ window.HSK1_CARDS = [
     "exampleCn": "读大学的时候，他学医。",
     "examplePy": "Dú dàxué de shíhou, tā xué yī.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 学医的大学生非常忙。",
+    "note": "Ví dụ khác: 学医的大学生非常忙。 (xué yī de dàxuéshēng fēicháng máng。 — học y của (dùng sau định ngữ) sinh viên rất bận)",
     "image": "assets/hsk1/h1_226.jpg"
   },
   {
@@ -3026,7 +3026,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我弟弟今年十岁了。",
     "examplePy": "Wǒ dìdi jīnnián shí suì le.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 这是我弟弟的房间。",
+    "note": "Ví dụ khác: 这是我弟弟的房间。 (zhè shì wǒ dìdi de fángjiān。 — này là tôi em trai của (dùng sau định ngữ) căn phòng)",
     "image": "assets/hsk1/h1_227.jpg"
   },
   {
@@ -3039,7 +3039,7 @@ window.HSK1_CARDS = [
     "exampleCn": "起床吧，中午十二点了。",
     "examplePy": "Qǐchuáng ba, zhōngwǔ shí èr diǎn le.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 弟弟不想起床，还睡呢。",
+    "note": "Ví dụ khác: 弟弟不想起床，还睡呢。 (dìdi bù xiǎng qǐchuáng， hái shuì ne。 — em trai không muốn thức dậy vẫn ngủ đang... / nhấn mạnh ngữ khí)",
     "image": "assets/hsk1/h1_228.jpg"
   },
   {
@@ -3052,7 +3052,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我昨天晚上没睡觉。",
     "examplePy": "Wǒ zuótiān wǎnshang méi shuìjiào.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我在车上睡了一觉。",
+    "note": "Ví dụ khác: 我在车上睡了一觉。 (wǒ zài chē shàng shuì le yí jiào。 — tôi đang xe lên ngủ đã (sau động từ: hoàn thành))",
     "image": "assets/hsk1/h1_229.jpg"
   },
   {
@@ -3065,7 +3065,7 @@ window.HSK1_CARDS = [
     "exampleCn": "小孩子要早睡。",
     "examplePy": "Xiǎo háizi yào zǎo shuì.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 睡吧，很晚了。",
+    "note": "Ví dụ khác: 睡吧，很晚了。 (shuì ba， hěn wǎn le。 — ngủ nhé (đề nghị rất muộn đã (sau động từ: hoàn thành))",
     "image": "assets/hsk1/h1_230.jpg"
   },
   {
@@ -3078,7 +3078,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你去那里找他吧。",
     "examplePy": "Nǐ qù nàlǐ zhǎo tā ba.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 学校外面有一家超市，那里有很多东西。",
+    "note": "Ví dụ khác: 学校外面有一家超市，那里有很多东西。 (xuéxiào wàimiàn yǒu yī jiā chāoshì， nàlǐ yǒu hěn duō dōngxi。 — trường học bên ngoài có cái siêu thị ở kia có rất nhiều đồ)",
     "image": "assets/hsk1/h1_231.jpg"
   },
   {
@@ -3091,7 +3091,7 @@ window.HSK1_CARDS = [
     "exampleCn": "妈妈在哪里？",
     "examplePy": "Māma zài nǎlǐ?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你要去哪里？",
+    "note": "Ví dụ khác: 你要去哪里？ (nǐ yào qù nǎlǐ？ — bạn cần đi đâu)",
     "image": "assets/hsk1/h1_232.jpg"
   },
   {
@@ -3104,7 +3104,7 @@ window.HSK1_CARDS = [
     "exampleCn": "昨天我没看见你。",
     "examplePy": "Zuótiān wǒ méi kànjiàn nǐ.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 她昨天没来上课。",
+    "note": "Ví dụ khác: 她昨天没来上课。 (tā zuótiān méi lái shàngkè。 — cô ấy hôm qua không đến lên lớp)",
     "image": "assets/hsk1/h1_233.jpg"
   },
   {
@@ -3117,7 +3117,7 @@ window.HSK1_CARDS = [
     "exampleCn": "请问，校医院在哪里？",
     "examplePy": "Qǐngwèn, xiào yīyuàn zài nǎlǐ?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 您好，我想问一个问题。",
+    "note": "Ví dụ khác: 您好，我想问一个问题。 (nín hǎo， wǒ xiǎng wèn yí ge wèntí。 — ngài rất tôi muốn hỏi cái câu hỏi)",
     "image": "assets/hsk1/h1_234.jpg"
   },
   {
@@ -3130,7 +3130,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我有事对你说。",
     "examplePy": "Wǒ yǒu shì duì nǐ shuō.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我男朋友对我很好。",
+    "note": "Ví dụ khác: 我男朋友对我很好。 (wǒ nánpéngyou duì wǒ hěn hǎo。 — tôi bạn trai với tôi rất rất)",
     "image": ""
   },
   {
@@ -3143,7 +3143,7 @@ window.HSK1_CARDS = [
     "exampleCn": "她会说中文。",
     "examplePy": "Tā huì shuō Zhōngwén.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 听了她的话，我不知道说什么。",
+    "note": "Ví dụ khác: 听了她的话，我不知道说什么。 (tīng le tā de huà， wǒ bù zhīdào shuō shénme。 — nghe đã (sau động từ: hoàn thành) cô ấy của (dùng sau định ngữ) tôi không biết nói gì)",
     "image": "assets/hsk1/h1_236.jpg"
   },
   {
@@ -3156,7 +3156,7 @@ window.HSK1_CARDS = [
     "exampleCn": "晚上我要和朋友去唱歌。",
     "examplePy": "Wǎnshang wǒ yào hé péngyou qù chànggē.",
     "exampleVi": "",
-    "note": "Cấu trúc 要 + V. Vd: 我要去书店买一本书。",
+    "note": "Cấu trúc 要 (yào — cần) + V. Vd: 我要去书店买一本书。 (wǒ yào qù shūdiàn mǎi yì běn shū。 — tôi cần đi hiệu sách mua quyển sách)",
     "image": ""
   },
   {
@@ -3169,7 +3169,7 @@ window.HSK1_CARDS = [
     "exampleCn": "小朋友，请你不要说话。",
     "examplePy": "Xiǎopéngyǒu, qǐng nǐ búyào shuōhuà.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 小朋友们都喜欢来这里玩。",
+    "note": "Ví dụ khác: 小朋友们都喜欢来这里玩。 (xiǎopéngyǒu men dōu xǐhuan lái zhèlǐ wán。 — bạn nhỏ các đều thích đến ở đây chơi)",
     "image": "assets/hsk1/h1_238.jpg"
   },
   {
@@ -3195,7 +3195,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我们可以在这里买些水果。",
     "examplePy": "Wǒmen kěyǐ zài zhèlǐ mǎi xiē shuǐguǒ.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你喜欢这里吗？",
+    "note": "Ví dụ khác: 你喜欢这里吗？ (nǐ xǐhuan zhèlǐ ma？ — bạn thích ở đây ... phải không? (cuối câu hỏi))",
     "image": "assets/hsk1/h1_240.jpg"
   },
   {
@@ -3208,7 +3208,7 @@ window.HSK1_CARDS = [
     "exampleCn": "今天的天不好。",
     "examplePy": "Jīntiān de tiān bù hǎo.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 明天是好天吗？",
+    "note": "Ví dụ khác: 明天是好天吗？ (míngtiān shì hǎo tiān ma？ — ngày mai là rất ngày ... phải không? (cuối câu hỏi))",
     "image": "assets/hsk1/h1_241.jpg"
   },
   {
@@ -3221,7 +3221,7 @@ window.HSK1_CARDS = [
     "exampleCn": "下雨了，太冷了。",
     "examplePy": "Xià yǔ le, tài lěng le.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 这里很少下雨。",
+    "note": "Ví dụ khác: 这里很少下雨。 (zhèlǐ hěn shǎo xià yǔ。 — ở đây rất ít mưa)",
     "image": "assets/hsk1/h1_242.jpg"
   },
   {
@@ -3234,7 +3234,7 @@ window.HSK1_CARDS = [
     "exampleCn": "她去上海了。",
     "examplePy": "Tā qù Shànghǎi le.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我生病了，不能去北京了。",
+    "note": "Ví dụ khác: 我生病了，不能去北京了。 (wǒ shēngbìng le， bù néng qù Běijīng le。 — tôi ốm đã (sau động từ: hoàn thành) không có thể (có khả năng) đi Bắc Kinh đã (sau động từ: hoàn thành))",
     "image": ""
   },
   {
@@ -3247,7 +3247,7 @@ window.HSK1_CARDS = [
     "exampleCn": "外面下大雨呢。",
     "examplePy": "Wàimiàn xià dà yǔ ne.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 雨天你坐出租车去上班吧。",
+    "note": "Ví dụ khác: 雨天你坐出租车去上班吧。 (yǔtiān nǐ zuò chūzūchē qù shàngbān ba。 — mưa ngày bạn ngồi xe taxi đi đi làm nhé (đề nghị)",
     "image": "assets/hsk1/h1_244.jpg"
   },
   {
@@ -3260,7 +3260,7 @@ window.HSK1_CARDS = [
     "exampleCn": "今天的天有点儿不好。",
     "examplePy": "Jīntiān de tiān yǒudiǎnr bù hǎo.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我有点儿冷。",
+    "note": "Ví dụ khác: 我有点儿冷。 (wǒ yǒudiǎnr lěng。 — tôi hơi lạnh)",
     "image": "assets/hsk1/h1_245.jpg"
   },
   {
@@ -3273,7 +3273,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你觉得我做的菜怎么样？",
     "examplePy": "Nǐ juéde wǒ zuò de cài zěnmeyàng?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他觉得这儿的茶不好喝。",
+    "note": "Ví dụ khác: 他觉得这儿的茶不好喝。 (tā juéde zhèr de chá bù hǎo hē。 — anh ấy cảm thấy ở đây của (dùng sau định ngữ) trà không tốt uống)",
     "image": "assets/hsk1/h1_246.jpg"
   },
   {
@@ -3286,7 +3286,7 @@ window.HSK1_CARDS = [
     "exampleCn": "今天太冷了！",
     "examplePy": "Jīntiān tài lěng le!",
     "exampleVi": "",
-    "note": "Ví dụ khác: 昨天下雪了，非常冷。",
+    "note": "Ví dụ khác: 昨天下雪了，非常冷。 (zuótiān xià xuě le， fēicháng lěng。 — hôm qua (mưa tuyết đã (sau động từ: hoàn thành) rất lạnh)",
     "image": "assets/hsk1/h1_247.jpg"
   },
   {
@@ -3299,7 +3299,7 @@ window.HSK1_CARDS = [
     "exampleCn": "昨天下雨了。",
     "examplePy": "Zuótiān xià yǔ le.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 明天下雪，你多穿点儿。",
+    "note": "Ví dụ khác: 明天下雪，你多穿点儿。 (míngtiān xià xuě， nǐ duō chuān diǎn r。 — ngày mai (mưa tuyết bạn nhiều mặc gọi)",
     "image": "assets/hsk1/h1_248.jpg"
   },
   {
@@ -3312,7 +3312,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我喜欢下雪天。",
     "examplePy": "Wǒ xǐhuan xià xuě tiān.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 下大雪了，弟弟很高兴。",
+    "note": "Ví dụ khác: 下大雪了，弟弟很高兴。 (xià dà xuě le， dìdi hěn gāoxìng。 — (mưa lớn tuyết đã (sau động từ: hoàn thành) em trai rất vui)",
     "image": "assets/hsk1/h1_249.jpg"
   },
   {
@@ -3325,7 +3325,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他来中国一年了。",
     "examplePy": "Tā lái Zhōngguó yì nián le.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我朋友晚上来我家吃饭。",
+    "note": "Ví dụ khác: 我朋友晚上来我家吃饭。 (wǒ péngyou wǎnshang lái wǒ jiā chīfàn。 — tôi bạn buổi tối đến tôi cái ăn cơm)",
     "image": "assets/hsk1/h1_250.jpg"
   },
   {
@@ -3338,7 +3338,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我们公司不大。",
     "examplePy": "Wǒmen gōngsī bù dà.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我在这家公司工作五年了。",
+    "note": "Ví dụ khác: 我在这家公司工作五年了。 (wǒ zài zhè jiā gōngsī gōngzuò wǔ nián le。 — tôi đang này cái công ty làm việc năm đã (sau động từ: hoàn thành))",
     "image": "assets/hsk1/h1_251.jpg"
   },
   {
@@ -3351,7 +3351,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我生病了，不能和你去看电影了。",
     "examplePy": "Wǒ shēngbìng le, bù néng hé nǐ qù kàn diànyǐng le.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你昨天没来学校，生病了吗？",
+    "note": "Ví dụ khác: 你昨天没来学校，生病了吗？ (nǐ zuótiān méi lái xuéxiào， shēngbìng le ma？ — bạn hôm qua không đến trường học ốm đã (sau động từ: hoàn thành) ... phải không? (cuối câu hỏi))",
     "image": "assets/hsk1/h1_252.jpg"
   },
   {
@@ -3364,7 +3364,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我下午去医院看病。",
     "examplePy": "Wǒ xiàwǔ qù yīyuàn kànbìng.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 妈妈生病了，现在要去看病。",
+    "note": "Ví dụ khác: 妈妈生病了，现在要去看病。 (māma shēngbìng le， xiànzài yào qù kànbìng。 — mẹ ốm đã (sau động từ: hoàn thành) bây giờ cần đi khám bệnh)",
     "image": "assets/hsk1/h1_253.jpg"
   },
   {
@@ -3377,7 +3377,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你病了吗？",
     "examplePy": "Nǐ bìng le ma?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他今天病了，不能去上学了。",
+    "note": "Ví dụ khác: 他今天病了，不能去上学了。 (tā jīntiān bìng le， bù néng qù shàngxué le。 — anh ấy hôm nay ốm đã (sau động từ: hoàn thành) không có thể (có khả năng) đi đi học đã (sau động từ: hoàn thành))",
     "image": "assets/hsk1/h1_254.jpg"
   },
   {
@@ -3390,7 +3390,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你吃一点儿水果吧。",
     "examplePy": "Nǐ chī yìdiǎnr shuǐguǒ ba.",
     "exampleVi": "",
-    "note": "Có thể nói tắt là 点儿. Vd: 便宜一点儿吧。",
+    "note": "Có thể nói tắt là 点儿 (diǎn r — gọi). Vd: 便宜一点儿吧。 (piányi yìdiǎnr ba。 — rẻ một chút nhé (đề nghị)",
     "image": ""
   },
   {
@@ -3403,7 +3403,7 @@ window.HSK1_CARDS = [
     "exampleCn": "弟弟病了，我去买点儿药。",
     "examplePy": "Dìdi bìng le, wǒ qù mǎi diǎn r yào.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 医生说这个药要吃两个星期。",
+    "note": "Ví dụ khác: 医生说这个药要吃两个星期。 (yīshēng shuō zhège yào yào chī liǎng ge xīngqī。 — bác sĩ nói cái này thuốc cần ăn cái thứ)",
     "image": "assets/hsk1/h1_256.jpg"
   },
   {
@@ -3429,7 +3429,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他晚上不回学校了。",
     "examplePy": "Tā wǎnshang bù huí xuéxiào le.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他今年八月回国。",
+    "note": "Ví dụ khác: 他今年八月回国。 (tā jīnnián bā yuè huí guó。 — anh ấy năm nay tháng về quốc gia)",
     "image": "assets/hsk1/h1_258.jpg"
   },
   {
@@ -3442,7 +3442,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你们吃了饭再回家吧。",
     "examplePy": "Nǐmen chī le fàn zài huí jiā ba.",
     "exampleVi": "",
-    "note": "Làm việc 1 rồi mới làm việc 2. Vd: 你打电话问一下再去吧。",
+    "note": "Làm việc 1 rồi mới làm việc 2. Vd: 你打电话问一下再去吧。 (nǐ dǎ diànhuà wèn yíxià zài qù ba。 — bạn gọi điện thoại hỏi một chút lại đi nhé (đề nghị)",
     "image": ""
   },
   {
@@ -3455,7 +3455,7 @@ window.HSK1_CARDS = [
     "exampleCn": "她喜欢喝中国茶。",
     "examplePy": "Tā xǐhuan hē Zhōngguó chá.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 天气太热了，多喝点儿水吧。",
+    "note": "Ví dụ khác: 天气太热了，多喝点儿水吧。 (tiānqì tài rè le， duō hē diǎn r shuǐ ba。 — thời tiết quá nóng đã (sau động từ: hoàn thành) nhiều uống gọi nước nhé (đề nghị)",
     "image": "assets/hsk1/h1_260.jpg"
   },
   {
@@ -3468,7 +3468,7 @@ window.HSK1_CARDS = [
     "exampleCn": "今天天气不太热。",
     "examplePy": "Jīntiān tiānqì bú tài rè.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 昨天很热。",
+    "note": "Ví dụ khác: 昨天很热。 (zuótiān hěn rè。 — hôm qua rất nóng)",
     "image": "assets/hsk1/h1_261.jpg"
   },
   {
@@ -3481,7 +3481,7 @@ window.HSK1_CARDS = [
     "exampleCn": "请问，有热水吗？",
     "examplePy": "Qǐngwèn, yǒu rè shuǐ ma?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 正在喝水的那个人是谁？",
+    "note": "Ví dụ khác: 正在喝水的那个人是谁？ (zhèngzài hē shuǐ de nàge rén shì shéi？ — đang (làm gì) uống nước của (dùng sau định ngữ) đó người là ai)",
     "image": "assets/hsk1/h1_262.jpg"
   },
   {
@@ -3494,7 +3494,7 @@ window.HSK1_CARDS = [
     "exampleCn": "妈妈，我们现在可以吃饭了吗？",
     "examplePy": "Māma, wǒmen xiànzài kěyǐ chīfàn le ma?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我可以坐在这儿吗？",
+    "note": "Ví dụ khác: 我可以坐在这儿吗？ (wǒ kěyǐ zuò zài zhèr ma？ — tôi có thể ngồi đang ở đây ... phải không? (cuối câu hỏi))",
     "image": ""
   },
   {
@@ -3507,7 +3507,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我想再吃一个苹果。",
     "examplePy": "Wǒ xiǎng zài chī yí ge píngguǒ.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 妈妈，再给我读一本书吧。",
+    "note": "Ví dụ khác: 妈妈，再给我读一本书吧。 (māma， zài gěi wǒ dú yì běn shū ba。 — mẹ lại cho tôi học quyển sách nhé (đề nghị)",
     "image": ""
   },
   {
@@ -3520,7 +3520,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你有问题可以来问我。",
     "examplePy": "Nǐ yǒu wèntí kěyǐ lái wèn wǒ.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我有很多问题要问老师。",
+    "note": "Ví dụ khác: 我有很多问题要问老师。 (wǒ yǒu hěn duō wèntí yào wèn lǎoshī。 — tôi có rất nhiều câu hỏi cần hỏi thầy giáo)",
     "image": "assets/hsk1/h1_265.jpg"
   },
   {
@@ -3533,7 +3533,7 @@ window.HSK1_CARDS = [
     "exampleCn": "那边在卖什么东西？",
     "examplePy": "Nàbiān zài mài shénme dōngxi?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他在一家商店卖水果。",
+    "note": "Ví dụ khác: 他在一家商店卖水果。 (tā zài yī jiā shāngdiàn mài shuǐguǒ。 — anh ấy đang cái cửa hàng bán hoa quả)",
     "image": "assets/hsk1/h1_266.jpg"
   },
   {
@@ -3546,7 +3546,7 @@ window.HSK1_CARDS = [
     "exampleCn": "老师在打电话呢。",
     "examplePy": "Lǎoshī zài dǎ diànhuà ne.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 昨天我给妈妈打了一个电话。",
+    "note": "Ví dụ khác: 昨天我给妈妈打了一个电话。 (zuótiān wǒ gěi māma dǎ le yí ge diànhuà。 — hôm qua tôi cho mẹ đánh đã (sau động từ: hoàn thành) cái điện thoại (máy cố định))",
     "image": "assets/hsk1/h1_267.jpg"
   },
   {
@@ -3559,7 +3559,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你看一下时间，现在几点了？",
     "examplePy": "Nǐ kàn yíxià shíjiān, xiànzài jǐ diǎn le?",
     "exampleVi": "",
-    "note": "Đứng sau động từ. Vd: 我们休息一下吧。",
+    "note": "Đứng sau động từ. Vd: 我们休息一下吧。 (wǒmen xiūxi yíxià ba。 — chúng tôi nghỉ một chút nhé (đề nghị)",
     "image": ""
   },
   {
@@ -3572,7 +3572,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我是这个饭馆的服务员。",
     "examplePy": "Wǒ shì zhège fànguǎn de fúwùyuán.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我想找一下这里的服务员。",
+    "note": "Ví dụ khác: 我想找一下这里的服务员。 (wǒ xiǎng zhǎo yíxià zhèlǐ de fúwùyuán。 — tôi muốn tìm một chút ở đây của (dùng sau định ngữ) nhân viên phục vụ)",
     "image": "assets/hsk1/h1_269.jpg"
   },
   {
@@ -3585,7 +3585,7 @@ window.HSK1_CARDS = [
     "exampleCn": "王女士是我的大学同学。",
     "examplePy": "Wáng nǚshì shì wǒ de dàxué tóngxué.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 女士们、先生们，大家好！",
+    "note": "Ví dụ khác: 女士们、先生们，大家好！ (nǚshì men、 xiānsheng men， dàjiā hǎo！ — bà các anh các mọi người rất)",
     "image": "assets/hsk1/h1_270.jpg"
   },
   {
@@ -3598,7 +3598,7 @@ window.HSK1_CARDS = [
     "exampleCn": "您请坐，请喝茶。",
     "examplePy": "Nín qǐng zuò, qǐng hē chá.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 请给我一杯热水，谢谢。",
+    "note": "Ví dụ khác: 请给我一杯热水，谢谢。 (qǐng gěi wǒ yì bēi rè shuǐ， xièxie。 — mời cho tôi ly nóng nước cảm ơn)",
     "image": "assets/hsk1/h1_271.jpg"
   },
   {
@@ -3611,7 +3611,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我们坐在那边吧。",
     "examplePy": "Wǒmen zuò zài nàbiān ba.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 她坐在我前边。",
+    "note": "Ví dụ khác: 她坐在我前边。 (tā zuò zài wǒ qiánbian。 — cô ấy ngồi đang tôi phía trước)",
     "image": "assets/hsk1/h1_272.jpg"
   },
   {
@@ -3624,7 +3624,7 @@ window.HSK1_CARDS = [
     "exampleCn": "给你一个苹果。",
     "examplePy": "Gěi nǐ yí ge píngguǒ.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 哥哥给了我一个新电脑。",
+    "note": "Ví dụ khác: 哥哥给了我一个新电脑。 (gēge gěi le wǒ yí ge xīn diànnǎo。 — anh trai cho đã (sau động từ: hoàn thành) tôi cái mới máy tính)",
     "image": "assets/hsk1/h1_273.jpg"
   },
   {
@@ -3637,7 +3637,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我想要一杯茶。",
     "examplePy": "Wǒ xiǎng yào yì bēi chá.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 今天早上我喝了一杯牛奶。",
+    "note": "Ví dụ khác: 今天早上我喝了一杯牛奶。 (jīntiān zǎoshang wǒ hē le yì bēi niúnǎi。 — hôm nay buổi sáng tôi uống đã (sau động từ: hoàn thành) ly sữa (bò))",
     "image": "assets/hsk1/h1_274.jpg"
   },
   {
@@ -3650,7 +3650,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我要一杯热水，谢谢。",
     "examplePy": "Wǒ yào yì bēi rè shuǐ, xièxie.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 儿子想要一个新手机。",
+    "note": "Ví dụ khác: 儿子想要一个新手机。 (érzi xiǎng yào yí ge xīn shǒujī。 — con trai muốn cần cái mới điện thoại di động)",
     "image": "assets/hsk1/h1_275.jpg"
   },
   {
@@ -3663,7 +3663,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你吃早饭了吗？",
     "examplePy": "Nǐ chī zǎofàn le ma?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 今天学校的早饭很好吃。",
+    "note": "Ví dụ khác: 今天学校的早饭很好吃。 (jīntiān xuéxiào de zǎofàn hěn hǎo chī。 — hôm nay trường học của (dùng sau định ngữ) bữa sáng rất ngon)",
     "image": "assets/hsk1/h1_276.jpg"
   },
   {
@@ -3676,7 +3676,7 @@ window.HSK1_CARDS = [
     "exampleCn": "这个房间真大！",
     "examplePy": "Zhège fángjiān zhēn dà!",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我喜欢这个杯子。",
+    "note": "Ví dụ khác: 我喜欢这个杯子。 (wǒ xǐhuan zhège bēizi。 — tôi thích cái này cốc)",
     "image": "assets/hsk1/h1_277.jpg"
   },
   {
@@ -3689,7 +3689,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我想再吃一块面包。",
     "examplePy": "Wǒ xiǎng zài chī yí kuài miànbāo.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 您做的面包真好吃！",
+    "note": "Ví dụ khác: 您做的面包真好吃！ (nín zuò de miànbāo zhēn hǎochī！ — ngài làm của (dùng sau định ngữ) bánh mì thật ngon)",
     "image": "assets/hsk1/h1_278.jpg"
   },
   {
@@ -3702,7 +3702,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我昨天在超市买了三斤鸡蛋。",
     "examplePy": "Wǒ zuótiān zài chāoshì mǎi le sān jīn jīdàn.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我的早饭是两个鸡蛋、一杯牛奶、一块面包。",
+    "note": "Ví dụ khác: 我的早饭是两个鸡蛋、一杯牛奶、一块面包。 (wǒ de zǎofàn shì liǎng ge jīdàn、 yì bēi niúnǎi、 yí kuài miànbāo。 — tôi của (dùng sau định ngữ) bữa sáng là cái trứng gà ly sữa (bò) đồng (đơn vị tiền tệ) bánh mì)",
     "image": "assets/hsk1/h1_279.jpg"
   },
   {
@@ -3715,7 +3715,7 @@ window.HSK1_CARDS = [
     "exampleCn": "先生，请坐。",
     "examplePy": "Xiānsheng, qǐng zuò.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 李先生今天没上班，您明天再打电话吧。",
+    "note": "Ví dụ khác: 李先生今天没上班，您明天再打电话吧。 (Lǐ xiānsheng jīntiān méi shàngbān， nín míngtiān zài dǎ diànhuà ba。 — anh hôm nay không đi làm ngài ngày mai lại gọi điện thoại nhé (đề nghị)",
     "image": "assets/hsk1/h1_280.jpg"
   },
   {
@@ -3728,7 +3728,7 @@ window.HSK1_CARDS = [
     "exampleCn": "这个面包我吃了一半。",
     "examplePy": "Zhège miànbāo wǒ chī le yíbàn.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 这个苹果我们一人一半吧。",
+    "note": "Ví dụ khác: 这个苹果我们一人一半吧。 (zhège píngguǒ wǒmen yī rén yíbàn ba。 — cái này táo chúng tôi người một nửa nhé (đề nghị)",
     "image": "assets/hsk1/h1_281.jpg"
   },
   {
@@ -3741,7 +3741,7 @@ window.HSK1_CARDS = [
     "exampleCn": "很多中国人喜欢喝茶。",
     "examplePy": "Hěn duō Zhōngguó rén xǐhuan hē chá.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 桌子上有一杯热茶。",
+    "note": "Ví dụ khác: 桌子上有一杯热茶。 (zhuōzi shàng yǒu yì bēi rè chá。 — bàn lên có ly nóng trà)",
     "image": "assets/hsk1/h1_282.jpg"
   },
   {
@@ -3754,7 +3754,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我们什么时候上飞机？",
     "examplePy": "Wǒmen shénme shíhou shàng fēijī?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 上车后，我睡了一觉。",
+    "note": "Ví dụ khác: 上车后，我睡了一觉。 (shàng chē hòu， wǒ shuì le yí jiào。 — lên xe sau tôi ngủ đã (sau động từ: hoàn thành))",
     "image": "assets/hsk1/h1_283.jpg"
   },
   {
@@ -3767,7 +3767,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我们坐火车去北京吧。",
     "examplePy": "Wǒmen zuò huǒchē qù Běijīng ba.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你们的火车几点开？",
+    "note": "Ví dụ khác: 你们的火车几点开？ (nǐmen de huǒchē jǐ diǎn kāi？ — các bạn của (dùng sau định ngữ) tàu vài gọi lái)",
     "image": "assets/hsk1/h1_284.jpg"
   },
   {
@@ -3780,7 +3780,7 @@ window.HSK1_CARDS = [
     "exampleCn": "今天中午真热！",
     "examplePy": "Jīntiān zhōngwǔ zhēn rè!",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我们中午去北京饭店吃饭吧。",
+    "note": "Ví dụ khác: 我们中午去北京饭店吃饭吧。 (wǒmen zhōngwǔ qù Běijīng fàndiàn chīfàn ba。 — chúng tôi buổi trưa đi Bắc Kinh nhà hàng ăn cơm nhé (đề nghị)",
     "image": "assets/hsk1/h1_285.jpg"
   },
   {
@@ -3793,7 +3793,7 @@ window.HSK1_CARDS = [
     "exampleCn": "看，火车开了。",
     "examplePy": "Kàn, huǒchē kāi le.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 车什么时候开？",
+    "note": "Ví dụ khác: 车什么时候开？ (chē shénme shíhou kāi？ — xe gì lúc lái)",
     "image": "assets/hsk1/h1_286.jpg"
   },
   {
@@ -3806,7 +3806,7 @@ window.HSK1_CARDS = [
     "exampleCn": "有些学生在上课，有些在外面玩。",
     "examplePy": "Yǒuxiē xuésheng zài shàngkè, yǒuxiē zài wàimiàn wán.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 有些人不喜欢看书，喜欢看电影。",
+    "note": "Ví dụ khác: 有些人不喜欢看书，喜欢看电影。 (yǒuxiē rén bù xǐhuan kàn shū， xǐhuan kàn diànyǐng。 — có một số người không thích xem sách thích xem phim)",
     "image": ""
   },
   {
@@ -3819,7 +3819,7 @@ window.HSK1_CARDS = [
     "exampleCn": "有的人喜欢吃包子，有的人喜欢吃面条儿。",
     "examplePy": "Yǒude rén xǐhuan chī bāozi, yǒude rén xǐhuan chī miàntiáor.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 有的小朋友在玩，有的在看书。",
+    "note": "Ví dụ khác: 有的小朋友在玩，有的在看书。 (yǒude xiǎopéngyǒu zài wán， yǒude zài kàn shū。 — có người bạn nhỏ đang chơi có người đang xem sách)",
     "image": ""
   },
   {
@@ -3832,7 +3832,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我买了一只小狗。",
     "examplePy": "Wǒ mǎi le yì zhī xiǎo gǒu.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你们吃了饭再回家吧。",
+    "note": "Ví dụ khác: 你们吃了饭再回家吧。 (nǐmen chī le fàn zài huí jiā ba。 — các bạn ăn đã (sau động từ: hoàn thành) cơm lại về cái nhé (đề nghị)",
     "image": ""
   },
   {
@@ -3845,7 +3845,7 @@ window.HSK1_CARDS = [
     "exampleCn": "请在这里写你的名字。",
     "examplePy": "Qǐng zài zhèlǐ xiě nǐ de míngzi.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 她会写一些汉字。",
+    "note": "Ví dụ khác: 她会写一些汉字。 (tā huì xiě yìxiē Hànzì。 — cô ấy biết viết một số chữ Hán)",
     "image": "assets/hsk1/h1_290.jpg"
   },
   {
@@ -3858,7 +3858,7 @@ window.HSK1_CARDS = [
     "exampleCn": "这个电影大家都觉得很好。",
     "examplePy": "Zhège diànyǐng dàjiā dōu juéde hěn hǎo.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他们都是我的朋友。",
+    "note": "Ví dụ khác: 他们都是我的朋友。 (tāmen dōu shì wǒ de péngyou。 — họ đều là tôi của (dùng sau định ngữ) bạn)",
     "image": "assets/hsk1/h1_291.jpg"
   },
   {
@@ -3871,7 +3871,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我说的话你听见了吗？",
     "examplePy": "Wǒ shuō de huà nǐ tīngjiàn le ma?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 对不起，我没听见。",
+    "note": "Ví dụ khác: 对不起，我没听见。 (duìbuqǐ， wǒ méi tīngjiàn。 — xin lỗi tôi không nghe thấy)",
     "image": "assets/hsk1/h1_292.jpg"
   },
   {
@@ -3884,7 +3884,7 @@ window.HSK1_CARDS = [
     "exampleCn": "不要唱歌了，爸爸在工作呢。",
     "examplePy": "Búyào chànggē le, bàba zài gōngzuò ne.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你不要说了，我不想听。",
+    "note": "Ví dụ khác: 你不要说了，我不想听。 (nǐ búyào shuō le， wǒ bù xiǎng tīng。 — bạn đừng nói đã (sau động từ: hoàn thành) tôi không muốn nghe)",
     "image": "assets/hsk1/h1_293.jpg"
   },
   {
@@ -3897,7 +3897,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我女儿两岁了，还不会说话呢。",
     "examplePy": "Wǒ nǚ'ér liǎng suì le, hái bú huì shuōhuà ne.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 昨天他和我说了很多话。",
+    "note": "Ví dụ khác: 昨天他和我说了很多话。 (zuótiān tā hé wǒ shuō le hěn duō huà。 — hôm qua anh ấy với tôi nói đã (sau động từ: hoàn thành) rất nhiều)",
     "image": "assets/hsk1/h1_294.jpg"
   },
   {
@@ -3910,7 +3910,7 @@ window.HSK1_CARDS = [
     "exampleCn": "她很喜欢听中文歌。",
     "examplePy": "Tā hěn xǐhuan tīng Zhōngwén gē.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你听，火车来了。",
+    "note": "Ví dụ khác: 你听，火车来了。 (nǐ tīng， huǒchē lái le。 — bạn nghe tàu đến đã (sau động từ: hoàn thành))",
     "image": "assets/hsk1/h1_295.jpg"
   },
   {
@@ -3923,7 +3923,7 @@ window.HSK1_CARDS = [
     "exampleCn": "哪些书是你的？",
     "examplePy": "Nǎxiē shū shì nǐ de?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 今天我们要做哪些事？",
+    "note": "Ví dụ khác: 今天我们要做哪些事？ (jīntiān wǒmen yào zuò nǎxiē shì？ — hôm nay chúng tôi cần làm những... nào việc)",
     "image": "assets/hsk1/h1_296.jpg"
   },
   {
@@ -3936,7 +3936,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我弟弟还不会写字。",
     "examplePy": "Wǒ dìdi hái bú huì xiě zì.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他写了20个字，想休息一下。",
+    "note": "Ví dụ khác: 他写了 (tā xiě le — anh ấy viết đã (sau động từ: hoàn thành))20个字，想休息一下。 (gè zì， xiǎng xiūxi yíxià。 — cái chữ muốn nghỉ một chút)",
     "image": "assets/hsk1/h1_297.jpg"
   },
   {
@@ -3949,7 +3949,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我喜欢学汉语。",
     "examplePy": "Wǒ xǐhuan xué Hànyǔ.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他是我们的汉语老师。",
+    "note": "Ví dụ khác: 他是我们的汉语老师。 (tā shì wǒmen de Hànyǔ lǎoshī。 — anh ấy là chúng tôi của (dùng sau định ngữ) tiếng Trung Quốc thầy giáo)",
     "image": "assets/hsk1/h1_298.jpg"
   },
   {
@@ -3962,7 +3962,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我想学习写汉字。",
     "examplePy": "Wǒ xiǎng xuéxí xiě Hànzì.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他觉得写汉字非常好玩。",
+    "note": "Ví dụ khác: 他觉得写汉字非常好玩。 (tā juéde xiě Hànzì fēicháng hǎo wán。 — anh ấy cảm thấy viết chữ Hán rất vui / thú vị)",
     "image": "assets/hsk1/h1_299.jpg"
   },
   {
@@ -3975,7 +3975,7 @@ window.HSK1_CARDS = [
     "exampleCn": "明年哥哥上大学。",
     "examplePy": "Míngnián gēge shàng dàxué.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我们明年要去北京玩。",
+    "note": "Ví dụ khác: 我们明年要去北京玩。 (wǒmen míngnián yào qù Běijīng wán。 — chúng tôi sang năm cần đi Bắc Kinh chơi)",
     "image": "assets/hsk1/h1_300.jpg"
   },
   {
@@ -3988,7 +3988,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我八点上课。",
     "examplePy": "Wǒ bā diǎn shàngkè.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 弟弟明年上小学。",
+    "note": "Ví dụ khác: 弟弟明年上小学。 (dìdi míngnián shàng xiǎoxué。 — em trai sang năm lên trường tiểu học)",
     "image": "assets/hsk1/h1_301.jpg"
   },
   {
@@ -4001,7 +4001,7 @@ window.HSK1_CARDS = [
     "exampleCn": "这是我的中学。",
     "examplePy": "Zhè shì wǒ de zhōngxué.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 上中学后，姐姐中午不回家了。",
+    "note": "Ví dụ khác: 上中学后，姐姐中午不回家了。 (shàng zhōngxué hòu， jiějie zhōngwǔ bù huí jiā le。 — lên trường trung học sau chị gái buổi trưa không về cái đã (sau động từ: hoàn thành))",
     "image": "assets/hsk1/h1_302.jpg"
   },
   {
@@ -4014,7 +4014,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我爸爸是小学老师。",
     "examplePy": "Wǒ bàba shì xiǎoxué lǎoshī.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我的小学很大、很漂亮。",
+    "note": "Ví dụ khác: 我的小学很大、很漂亮。 (wǒ de xiǎoxué hěn dà、 hěn piàoliang。 — tôi của (dùng sau định ngữ) trường tiểu học rất lớn rất đẹp)",
     "image": "assets/hsk1/h1_303.jpg"
   },
   {
@@ -4027,7 +4027,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他儿子13岁，是中学生了。",
     "examplePy": "Tā érzi 13suì, shì zhōngxuéshēng le.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 那个中学生真高！",
+    "note": "Ví dụ khác: 那个中学生真高！ (nàge zhōngxuéshēng zhēn gāo！ — đó học sinh trung học thật cao)",
     "image": "assets/hsk1/h1_304.jpg"
   },
   {
@@ -4040,7 +4040,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他们都是小学生。",
     "examplePy": "Tāmen dōu shì xiǎoxuéshēng.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 小学生要多读书。",
+    "note": "Ví dụ khác: 小学生要多读书。 (xiǎoxuéshēng yào duō dúshū。 — học sinh tiểu học cần nhiều đọc sách)",
     "image": "assets/hsk1/h1_305.jpg"
   },
   {
@@ -4053,7 +4053,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我今天生病了，不去上学。",
     "examplePy": "Wǒ jīntiān shēngbìng le, bú qù shàngxué.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 妹妹上了一年学，学了很多东西。",
+    "note": "Ví dụ khác: 妹妹上了一年学，学了很多东西。 (mèimei shàng le yì nián xué， xué le hěn duō dōngxi。 — em gái lên đã (sau động từ: hoàn thành) năm học học đã (sau động từ: hoàn thành) rất nhiều đồ)",
     "image": "assets/hsk1/h1_306.jpg"
   },
   {
@@ -4066,7 +4066,7 @@ window.HSK1_CARDS = [
     "exampleCn": "他们都是爸爸的朋友。",
     "examplePy": "Tāmen dōu shì bàba de péngyou.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我昨天看见他们了。",
+    "note": "Ví dụ khác: 我昨天看见他们了。 (wǒ zuótiān kànjiàn tāmen le。 — tôi hôm qua nhìn thấy họ đã (sau động từ: hoàn thành))",
     "image": "assets/hsk1/h1_307.jpg"
   },
   {
@@ -4079,7 +4079,7 @@ window.HSK1_CARDS = [
     "exampleCn": "她们三个人是好朋友。",
     "examplePy": "Tāmen sān gè rén shì hǎo péngyou.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 她们都喜欢听歌、看电影。",
+    "note": "Ví dụ khác: 她们都喜欢听歌、看电影。 (tāmen dōu xǐhuan tīng gē、 kàn diànyǐng。 — họ đều thích nghe bài hát xem phim)",
     "image": "assets/hsk1/h1_308.jpg"
   },
   {
@@ -4092,7 +4092,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我家有一只猫和一只狗，我很喜欢它们。",
     "examplePy": "Wǒ jiā yǒu yì zhī māo hé yì zhī gǒu, wǒ hěn xǐhuan tāmen.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 它们都在椅子上睡觉呢。",
+    "note": "Ví dụ khác: 它们都在椅子上睡觉呢。 (tāmen dōu zài yǐzi shàng shuìjiào ne。 — chúng (chỉ vật) đều đang ghế lên ngủ đang... / nhấn mạnh ngữ khí)",
     "image": "assets/hsk1/h1_309.jpg"
   },
   {
@@ -4105,7 +4105,7 @@ window.HSK1_CARDS = [
     "exampleCn": "太晚了，我们回家吧。",
     "examplePy": "Tài wǎn le, wǒmen huí jiā ba.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 对不起，我今天来晚了。",
+    "note": "Ví dụ khác: 对不起，我今天来晚了。 (duìbuqǐ， wǒ jīntiān lái wǎn le。 — xin lỗi tôi hôm nay đến muộn đã (sau động từ: hoàn thành))",
     "image": "assets/hsk1/h1_310.jpg"
   },
   {
@@ -4118,7 +4118,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你爱看什么电影？",
     "examplePy": "Nǐ ài kàn shénme diànyǐng?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 姐姐很爱学习。",
+    "note": "Ví dụ khác: 姐姐很爱学习。 (jiějie hěn ài xuéxí。 — chị gái rất thích học)",
     "image": "assets/hsk1/h1_311.jpg"
   },
   {
@@ -4131,7 +4131,7 @@ window.HSK1_CARDS = [
     "exampleCn": "这两个手机，你想买哪个？",
     "examplePy": "Zhè liǎng ge shǒujī, nǐ xiǎng mǎi nǎge?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 哪件衣服是你的？",
+    "note": "Ví dụ khác: 哪件衣服是你的？ (nǎ jiàn yīfu shì nǐ de？ — nào chiếc quần áo là bạn của (dùng sau định ngữ))",
     "image": "assets/hsk1/h1_312.jpg"
   },
   {
@@ -4144,7 +4144,7 @@ window.HSK1_CARDS = [
     "exampleCn": "去年我还在上中学。",
     "examplePy": "Qùnián wǒ hái zài shàng zhōngxué.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 那是去年的事了。",
+    "note": "Ví dụ khác: 那是去年的事了。 (nà shì qùnián de shì le。 — vậy là năm ngoái của (dùng sau định ngữ) việc đã (sau động từ: hoàn thành))",
     "image": "assets/hsk1/h1_313.jpg"
   },
   {
@@ -4157,7 +4157,7 @@ window.HSK1_CARDS = [
     "exampleCn": "她的男朋友是医生。",
     "examplePy": "Tā de nánpéngyou shì yīshēng.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我和我男朋友是中学同学。",
+    "note": "Ví dụ khác: 我和我男朋友是中学同学。 (wǒ hé wǒ nánpéngyou shì zhōngxué tóngxué。 — tôi với tôi bạn trai là trường trung học bạn học)",
     "image": "assets/hsk1/h1_314.jpg"
   },
   {
@@ -4170,7 +4170,7 @@ window.HSK1_CARDS = [
     "exampleCn": "几天前我看见他了。",
     "examplePy": "Jǐ tiān qián wǒ kànjiàn tā le.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我想去书店买几本书。",
+    "note": "Ví dụ khác: 我想去书店买几本书。 (wǒ xiǎng qù shūdiàn mǎi jǐ běn shū。 — tôi muốn đi hiệu sách mua vài quyển sách)",
     "image": "assets/hsk1/h1_315.jpg"
   },
   {
@@ -4183,7 +4183,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你来中国几年了？",
     "examplePy": "Nǐ lái Zhōngguó jǐ nián le?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 他学习中文两年了。",
+    "note": "Ví dụ khác: 他学习中文两年了。 (tā xuéxí Zhōngwén liǎng nián le。 — anh ấy học tiếng Trung Quốc năm đã (sau động từ: hoàn thành))",
     "image": "assets/hsk1/h1_316.jpg"
   },
   {
@@ -4196,7 +4196,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我觉得这里不太好玩儿。",
     "examplePy": "Wǒ juéde zhèlǐ bú tài hǎowánr.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 北京好玩儿吗？",
+    "note": "Ví dụ khác: 北京好玩儿吗？ (Běijīng hǎowánr ma？ — Bắc Kinh vui ... phải không? (cuối câu hỏi))",
     "image": "assets/hsk1/h1_317.jpg"
   },
   {
@@ -4235,7 +4235,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我们坐飞机去北京吧。",
     "examplePy": "Wǒmen zuò fēijī qù Běijīng ba.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 在飞机上，我认识了一个中国朋友。",
+    "note": "Ví dụ khác: 在飞机上，我认识了一个中国朋友。 (zài fēijī shàng， wǒ rènshi le yí ge Zhōngguó péngyou。 — đang máy bay lên tôi quen đã (sau động từ: hoàn thành) cái Trung Quốc bạn)",
     "image": "assets/hsk1/h1_320.jpg"
   },
   {
@@ -4248,7 +4248,7 @@ window.HSK1_CARDS = [
     "exampleCn": "你做饭要几个鸡蛋？",
     "examplePy": "Nǐ zuò fàn yào jǐ ge jīdàn?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你买电脑要多少钱？",
+    "note": "Ví dụ khác: 你买电脑要多少钱？ (nǐ mǎi diànnǎo yào duōshao qián？ — bạn mua máy tính cần bao nhiêu tiền)",
     "image": ""
   },
   {
@@ -4261,7 +4261,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我们两个小时后在学校书店见。",
     "examplePy": "Wǒmen liǎng ge xiǎoshí hòu zài xuéxiào shūdiàn jiàn.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 我今天上了四个小时的课。",
+    "note": "Ví dụ khác: 我今天上了四个小时的课。 (wǒ jīntiān shàng le sì gè xiǎoshí de kè。 — tôi hôm nay lên đã (sau động từ: hoàn thành) cái tiếng đồng hồ của (dùng sau định ngữ) tiết học)",
     "image": "assets/hsk1/h1_322.jpg"
   },
   {
@@ -4274,7 +4274,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我爱我的家人。",
     "examplePy": "Wǒ ài wǒ de jiā rén.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 星期天我想和家人去外边玩。",
+    "note": "Ví dụ khác: 星期天我想和家人去外边玩。 (Xīngqītiān wǒ xiǎng hé jiārén qù wàibian wán。 — Chủ nhật (khẩu ngữ) tôi muốn với người nhà đi phía ngoài chơi)",
     "image": "assets/hsk1/h1_323.jpg"
   },
   {
@@ -4287,7 +4287,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我现在很忙，没有时间。",
     "examplePy": "Wǒ xiànzài hěn máng, méiyǒu shíjiān.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你在这家公司工作多长时间了？",
+    "note": "Ví dụ khác: 你在这家公司工作多长时间了？ (nǐ zài zhè jiā gōngsī gōngzuò duō cháng shíjiān le？ — bạn đang này cái công ty làm việc nhiều dài thời gian đã (sau động từ: hoàn thành))",
     "image": "assets/hsk1/h1_324.jpg"
   },
   {
@@ -4300,7 +4300,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我们去机场要多长时间？",
     "examplePy": "Wǒmen qù jīchǎng yào duō cháng shíjiān?",
     "exampleVi": "",
-    "note": "Ví dụ khác: 明天早上我要去机场接朋友。",
+    "note": "Ví dụ khác: 明天早上我要去机场接朋友。 (míngtiān zǎoshang wǒ yào qù jīchǎng jiē péngyou。 — ngày mai buổi sáng tôi cần đi sân bay đón bạn)",
     "image": "assets/hsk1/h1_325.jpg"
   },
   {
@@ -4313,7 +4313,7 @@ window.HSK1_CARDS = [
     "exampleCn": "妈妈来学校接我回家。",
     "examplePy": "Māma lái xuéxiào jiē wǒ huí jiā.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 下午四点，你可以去接一下王先生吗？",
+    "note": "Ví dụ khác: 下午四点，你可以去接一下王先生吗？ (xiàwǔ sì diǎn， nǐ kěyǐ qù jiē yíxià Wáng xiānsheng ma？ — buổi chiều gọi bạn có thể đi đón một chút anh ... phải không? (cuối câu hỏi))",
     "image": "assets/hsk1/h1_326.jpg"
   },
   {
@@ -4326,7 +4326,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我们要在这里住三天。",
     "examplePy": "Wǒmen yào zài zhèlǐ zhù sān tiān.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 你现在住在哪儿？",
+    "note": "Ví dụ khác: 你现在住在哪儿？ (nǐ xiànzài zhù zài nǎr？ — bạn bây giờ ở đang đâu)",
     "image": "assets/hsk1/h1_327.jpg"
   },
   {
@@ -4339,7 +4339,7 @@ window.HSK1_CARDS = [
     "exampleCn": "我们早点儿去机场吧。",
     "examplePy": "Wǒmen zǎo diǎn r qù jīchǎng ba.",
     "exampleVi": "",
-    "note": "Ví dụ khác: 时间还早呢，我们再睡半个小时吧。",
+    "note": "Ví dụ khác: 时间还早呢，我们再睡半个小时吧。 (shíjiān hái zǎo ne， wǒmen zài shuì bàn gè xiǎoshí ba。 — thời gian vẫn sớm đang... / nhấn mạnh ngữ khí chúng tôi lại ngủ một nửa cái tiếng đồng hồ nhé (đề nghị)",
     "image": "assets/hsk1/h1_328.jpg"
   },
   {
@@ -4365,7 +4365,7 @@ window.HSK1_CARDS = [
     "exampleCn": "大兴机场见！",
     "examplePy": "Dàxīng Jīchǎng jiàn!",
     "exampleVi": "",
-    "note": "Ví dụ khác: 大兴机场在哪儿？",
+    "note": "Ví dụ khác: 大兴机场在哪儿？ (Dàxīng Jīchǎng zài nǎr？ — sân bay Đại Hưng đang đâu)",
     "image": "assets/hsk1/h1_330.jpg"
   }
 ];

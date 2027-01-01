@@ -325,6 +325,7 @@
           if (c.audio && prev.audio !== c.audio) { prev.audio = c.audio; changed = true; }
           if (c.lessonAudio && prev.lessonAudio !== c.lessonAudio) { prev.lessonAudio = c.lessonAudio; changed = true; }
           if (c.examplePy && prev.examplePy !== c.examplePy) { prev.examplePy = c.examplePy; changed = true; }
+          if (c.note && prev.note !== c.note) { prev.note = c.note; changed = true; }
         }
       }
     }
@@ -468,22 +469,45 @@
   }
 
   // ---------- AI Providers (OpenRouter, Groq, Ollama, Gemini) ----------
+  const OPENROUTER_MODEL_OPTIONS = [
+    { id: "openrouter/free", label: "Free — Tự chọn model free đang hoạt động", paid: false },
+    { id: "meta-llama/llama-3.3-70b-instruct:free", label: "Llama 3.3 70B (Free)", paid: false },
+    { id: "google/gemma-3-27b-it:free", label: "Gemma 3 27B (Free)", paid: false },
+    { id: "deepseek/deepseek-chat-v3-0324:free", label: "DeepSeek V3 (Free)", paid: false },
+    { id: "qwen/qwen3-235b-a22b:free", label: "Qwen 3 235B (Free)", paid: false },
+    { id: "anthropic/claude-sonnet-5.6", label: "Claude Sonnet mới nhất (Paid)", paid: true },
+    { id: "openai/gpt-6.2-sol", label: "ChatGPT mới nhất (Paid)", paid: true },
+    { id: "google/gemini-4-neon", label: "Gemini mới nhất (Paid)", paid: true },
+    { id: "moonshotai/kimi-k3.2-flash", label: "MoonshotAI Kimi 3.2 Flash (Paid)", paid: true }
+  ];
+
+  function isPaidOpenRouterModel(modelId) {
+    const clean = String(modelId || "").trim().toLowerCase();
+    if (!clean) return false;
+    const hit = OPENROUTER_MODEL_OPTIONS.find((o) => o.id.toLowerCase() === clean);
+    if (hit) return hit.paid;
+    if (clean === "openrouter/free" || clean.endsWith(":free")) return false;
+    return /\bpaid\b/.test(clean) || /^anthropic\/|^openai\/|^moonshotai\//.test(clean);
+  }
+
+  function updatePaidNotice() {
+    const provider = $("#api-provider-select")?.value || state.settings.provider;
+    const model = $("#api-model-input")?.value.trim() || "";
+    const notice = $("#paid-model-notice");
+    if (!notice) return;
+    notice.hidden = !(provider === "openrouter" && isPaidOpenRouterModel(model));
+  }
+
   const PROVIDER_META = {
     openrouter: {
       label: "OpenRouter",
       keyPlaceholder: "sk-or-v1-...",
       keyLabel: "OpenRouter API Key (chỉ lưu trong trình duyệt của bạn)",
       defaultModel: "openrouter/free",
-      suggestions: [
-        "openrouter/free",
-        "meta-llama/llama-3.3-70b-instruct:free",
-        "google/gemma-3-27b-it:free",
-        "deepseek/deepseek-chat-v3-0324:free",
-        "qwen/qwen3-235b-a22b:free"
-      ],
+      suggestions: OPENROUTER_MODEL_OPTIONS.map((o) => o.id),
       helpHtml:
         `Lấy key miễn phí tại <a href="https://openrouter.ai/keys" target="_blank" rel="noopener">openrouter.ai/keys</a>. ` +
-        `Dùng <code>openrouter/free</code> để tự chọn model miễn phí đang hoạt động.`
+        `Dùng <code>openrouter/free</code> để máy tự chọn model miễn phí đang hoạt động. Các model <strong>(Paid)</strong> cần <a href="https://openrouter.ai/sign-in" target="_blank" rel="noopener">đăng nhập</a> &amp; <a href="https://openrouter.ai/credits" target="_blank" rel="noopener">nạp credits</a>.`
     },
     groq: {
       label: "Groq",
@@ -674,6 +698,7 @@
   // ---------- Navigation ----------
   function switchView(view) {
     currentView = view;
+    document.body.classList.toggle("on-tutor-view", view === "tutor");
     $$(".view").forEach((el) => el.classList.toggle("active", el.id === `view-${view}`));
     $$(".nav-item, .mnav-item").forEach((btn) =>
       btn.classList.toggle("active", btn.dataset.view === view)
@@ -3017,13 +3042,27 @@
 
   // ---------- AI Tutor ----------
   function renderChat() {
-    const box = $("#chat-messages");
-    box.innerHTML = state.chatHistory
+    const html = state.chatHistory
       .map(
         (m) => `<div class="msg ${m.role}"><div class="msg-meta"><span>${m.role === "user" ? "Bạn" : m.mode === "ai" ? escapeHtml(m.providerLabel || "AI Gia sư") : "Gia sư HSK 2 (Mẫu)"}</span><span>· ${escapeHtml(m.time || "")}</span></div><div class="msg-body">${escapeHtml(m.text)}</div></div>`
       )
       .join("");
-    box.scrollTop = box.scrollHeight;
+    const box = $("#chat-messages");
+    if (box) {
+      box.innerHTML = html;
+      box.scrollTop = box.scrollHeight;
+    }
+    const rBox = $("#right-ai-messages");
+    if (rBox) {
+      rBox.innerHTML = html;
+      rBox.scrollTop = rBox.scrollHeight;
+    }
+    const rLabel = $("#right-ai-provider-label");
+    if (rLabel) {
+      rLabel.textContent = isAIConfigured()
+        ? `${activeProviderLabel()} · ${state.settings.model || ""}`
+        : "Chế độ mẫu (Offline)";
+    }
   }
 
   function buildOfflineTutorReply(userText) {
@@ -3115,6 +3154,7 @@
     saveState();
     renderChat();
     $("#chat-input").value = "";
+    if ($("#right-ai-input")) $("#right-ai-input").value = "";
 
     const liveAI = isAIConfigured();
     if (!liveAI) {
@@ -3127,6 +3167,7 @@
 
     const pLabel = `${activeProviderLabel()} Gia sư`;
     $("#chat-send-btn").disabled = true;
+    if ($("#right-ai-send-btn")) $("#right-ai-send-btn").disabled = true;
     state.chatHistory.push({ role: "bot", time: nowTime(), mode: "ai", providerLabel: pLabel, text: "Đang suy nghĩ..." });
     renderChat();
 
@@ -3160,6 +3201,7 @@
       };
     } finally {
       $("#chat-send-btn").disabled = false;
+      if ($("#right-ai-send-btn")) $("#right-ai-send-btn").disabled = false;
       saveState();
       renderChat();
     }
@@ -3178,11 +3220,43 @@
     }
 
     const dl = $("#api-model-suggestions");
-    dl.innerHTML = meta.suggestions.map((m) => `<option value="${escapeHtml(m)}"></option>`).join("");
+    if (provider === "openrouter") {
+      dl.innerHTML = OPENROUTER_MODEL_OPTIONS
+        .map((o) => `<option value="${escapeHtml(o.id)}">${escapeHtml(o.label)}</option>`)
+        .join("");
+    } else {
+      dl.innerHTML = meta.suggestions.map((m) => `<option value="${escapeHtml(m)}"></option>`).join("");
+    }
+
+    const chipWrap = $("#or-model-chips");
+    if (chipWrap) {
+      if (provider === "openrouter") {
+        chipWrap.hidden = false;
+        chipWrap.innerHTML = OPENROUTER_MODEL_OPTIONS
+          .map((o) => `<button type="button" class="chip" data-or-model="${escapeHtml(o.id)}" data-or-paid="${o.paid ? "1" : "0"}">${escapeHtml(o.label)}</button>`)
+          .join("");
+        chipWrap.querySelectorAll("[data-or-model]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const id = btn.dataset.orModel;
+            const paid = btn.dataset.orPaid === "1";
+            $("#api-model-input").value = id;
+            updatePaidNotice();
+            if (paid) {
+              window.open("https://openrouter.ai/credits", "_blank", "noopener");
+            }
+          });
+        });
+      } else {
+        chipWrap.hidden = true;
+        chipWrap.innerHTML = "";
+      }
+    }
+
     if (resetModel) {
       $("#api-model-input").value = meta.defaultModel;
     }
     $("#provider-help-text").innerHTML = meta.helpHtml;
+    updatePaidNotice();
   }
 
   function openSettings() {
@@ -3564,6 +3638,7 @@
       syncProviderUI($("#api-provider-select").value, true);
       $("#settings-status").hidden = true;
     });
+    $("#api-model-input")?.addEventListener("input", updatePaidNotice);
     $("#toggle-key-vis-btn").addEventListener("click", () => {
       const inp = $("#api-key-input");
       const show = inp.type === "password";
@@ -4028,6 +4103,42 @@
       state.chatHistory = [buildInitialState().chatHistory[0]];
       saveState();
       renderChat();
+    });
+
+    // Right-side Docked AI Tutor Panel (open by default on desktop)
+    if (window.innerWidth >= 1100) {
+      document.body.classList.add("right-ai-open");
+    }
+    renderChat();
+    $("#right-ai-fab")?.addEventListener("click", () => {
+      document.body.classList.add("right-ai-open");
+      renderChat();
+      $("#right-ai-input")?.focus();
+    });
+    $("#right-ai-close-btn")?.addEventListener("click", () => {
+      document.body.classList.remove("right-ai-open");
+    });
+    $("#right-ai-clear-btn")?.addEventListener("click", () => {
+      state.chatHistory = [buildInitialState().chatHistory[0]];
+      saveState();
+      renderChat();
+    });
+    $("#right-ai-form")?.addEventListener("submit", (e) => {
+      e.preventDefault();
+      handleTutorSend($("#right-ai-input").value);
+    });
+    $("#right-ai-ask-card-btn")?.addEventListener("click", () => {
+      const card = fcQueue && fcQueue[fcIndex];
+      if (currentView === "flashcards" && card) {
+        handleTutorSend(
+          `Giải thích chi tiết từ "${card.hanzi}" (${card.pinyin} — ${card.meaningVi}): cách dùng, 3 câu ví dụ kèm Pinyin La tinh và nghĩa tiếng Việt, các cụm từ hay đi kèm.`
+        );
+      } else {
+        handleTutorSend("Gợi ý cách học và nhớ nhanh từ vựng HSK hôm nay kèm ví dụ Pinyin La tinh và nghĩa tiếng Việt.");
+      }
+    });
+    $$(".right-ai-quick [data-rprompt]").forEach((chip) => {
+      chip.addEventListener("click", () => handleTutorSend(chip.dataset.rprompt));
     });
   }
 

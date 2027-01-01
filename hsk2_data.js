@@ -118,7 +118,7 @@ window.HSK2_CARDS = [
     "exampleCn": "她就是我的姐姐。",
     "examplePy": "Tā jiù shì wǒ de jiějie.",
     "exampleVi": "Chị ấy chính là chị gái của tôi.",
-    "note": "Ví dụ khác: 他就是你的老师吧？",
+    "note": "Ví dụ khác: 他就是你的老师吧？ (tā jiù shì nǐ de lǎoshī ba？ — anh ấy chính (là) là bạn của (dùng sau định ngữ) thầy giáo nhé (đề nghị)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai01_1-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_01_Tu_Vung.mp3"
   },
@@ -132,7 +132,7 @@ window.HSK2_CARDS = [
     "exampleCn": "老师给我们上课。",
     "examplePy": "Lǎoshī gěi wǒmen shàngkè.",
     "exampleVi": "Thầy giáo dạy học cho chúng tôi.",
-    "note": "Ví dụ khác: 妈妈给孩子们做饭。",
+    "note": "Ví dụ khác: 妈妈给孩子们做饭。 (māma gěi háizi men zuò fàn。 — mẹ cho con các nấu ăn)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai01_1-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_01_Tu_Vung.mp3"
   },
@@ -146,7 +146,7 @@ window.HSK2_CARDS = [
     "exampleCn": "你让他进来吧，外面太冷了。",
     "examplePy": "Nǐ ràng tā jìnlái ba, wàimiàn tài lěng le.",
     "exampleVi": "Cậu bảo anh ấy vào đây đi, bên ngoài lạnh quá.",
-    "note": "Ví dụ khác: 医生让我多休息。",
+    "note": "Ví dụ khác: 医生让我多休息。 (yīshēng ràng wǒ duō xiūxi。 — bác sĩ bảo tôi nhiều nghỉ)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai01_1-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_01_Tu_Vung.mp3"
   },
@@ -160,7 +160,7 @@ window.HSK2_CARDS = [
     "exampleCn": "你开车来接我吧。",
     "examplePy": "Nǐ kāichē lái jiē wǒ ba.",
     "exampleVi": "Bạn lái xe đến đón mình nhé.",
-    "note": "Cụm từ: 接人 · 接孩子",
+    "note": "Cụm từ: 接人 (jiē rén — đón người) · 接孩子 (jiē háizi — đón con)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai01_1-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_01_Tu_Vung.mp3"
   },
@@ -174,7 +174,7 @@ window.HSK2_CARDS = [
     "exampleCn": "这是我第一次来中国。",
     "examplePy": "Zhè shì wǒ dì yī cì lái Zhōngguó.",
     "exampleVi": "Đây là lần đầu tiên tôi đến Trung Quốc.",
-    "note": "Cụm từ: 第一次 · 每次 · 几次",
+    "note": "Cụm từ: 第一次 (dì yī cì — lần đầu tiên) · 每次 (měi cì — mỗi lần) · 几次 (jǐ cì — mấy lần)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai01_1-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_01_Tu_Vung.mp3"
   },
@@ -188,7 +188,7 @@ window.HSK2_CARDS = [
     "exampleCn": "你想去哪儿旅游？",
     "examplePy": "Nǐ xiǎng qù nǎr lǚyóu?",
     "exampleVi": "Bạn muốn đi đâu du lịch?",
-    "note": "Cụm từ: 喜欢旅游 · 去旅游",
+    "note": "Cụm từ: 喜欢旅游 (xǐhuan lǚyóu — thích đi du lịch) · 去旅游 (qù lǚyóu — đi du lịch)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai01_1-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_01_Tu_Vung.mp3"
   },
@@ -202,7 +202,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我想请你帮个忙。",
     "examplePy": "Wǒ xiǎng qǐng nǐ bāng gè máng.",
     "exampleVi": "Tôi muốn nhờ bạn giúp một việc.",
-    "note": "Cụm từ: 帮个忙 · 帮他的忙",
+    "note": "Cụm từ: 帮个忙 (bāng gè máng — giúp một tay) · 帮他的忙 (bāng tā de máng — giúp anh ấy một tay)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai01_1-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_01_Tu_Vung.mp3"
   },
@@ -216,7 +216,7 @@ window.HSK2_CARDS = [
     "exampleCn": "不好意思，请让一下。",
     "examplePy": "Bù hǎoyìsi, qǐng ràng yíxià.",
     "exampleVi": "Xin lỗi, làm phiền nhường đường một chút.",
-    "note": "Ví dụ khác: 不好意思，我今天没时间帮忙。",
+    "note": "Ví dụ khác: 不好意思，我今天没时间帮忙。 (bù hǎoyìsi， wǒ jīntiān méi shíjiān bāngmáng。 — xin lỗi tôi hôm nay không có thời gian giúp đỡ)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai01_1-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_01_Tu_Vung.mp3"
   },
@@ -230,7 +230,7 @@ window.HSK2_CARDS = [
     "exampleCn": "他已经去学校了。",
     "examplePy": "Tā yǐjīng qù xuéxiào le.",
     "exampleVi": "Cậu ấy đã đến trường rồi.",
-    "note": "Ví dụ khác: 妈妈已经睡觉了。",
+    "note": "Ví dụ khác: 妈妈已经睡觉了。 (māma yǐjīng shuìjiào le。 — mẹ đã ngủ đã (sau động từ: hoàn thành))",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai01_1-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_01_Tu_Vung.mp3"
   },
@@ -244,7 +244,7 @@ window.HSK2_CARDS = [
     "exampleCn": "那我们明天再去吧。",
     "examplePy": "Nà wǒmen míngtiān zài qù ba.",
     "exampleVi": "Vậy thì ngày mai chúng ta lại đi nhé.",
-    "note": "A：明天下雨。 / B：那我们不出去了。",
+    "note": "A：明天下雨。 (míngtiān xià yǔ。 — ngày mai mưa) / B：那我们不出去了。 (nà wǒmen bù chūqù le。 — vậy chúng tôi không đi ra đã (sau động từ: hoàn thành))",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai01_1-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_01_Tu_Vung.mp3"
   },
@@ -258,7 +258,7 @@ window.HSK2_CARDS = [
     "exampleCn": "她给我介绍了很多朋友。",
     "examplePy": "Tā gěi wǒ jièshào le hěn duō péngyou.",
     "exampleVi": "Cô ấy đã giới thiệu cho tôi rất nhiều bạn bè.",
-    "note": "Cụm từ: 介绍朋友 · 介绍一下",
+    "note": "Cụm từ: 介绍朋友 (jièshào péngyou — giới thiệu bạn bè) · 介绍一下 (jièshào yíxià — giới thiệu một chút)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai01_1-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_01_Tu_Vung.mp3"
   },
@@ -272,7 +272,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我有时开车上班，有时坐出租车上班。",
     "examplePy": "Wǒ yǒushí kāichē shàngbān, yǒushí zuò chūzūchē shàngbān.",
     "exampleVi": "Tôi có lúc lái xe đi làm, có lúc đi taxi đi làm.",
-    "note": "Ví dụ khác: 她有时7点起床，有时8点起床。",
+    "note": "Ví dụ khác: 她有时 (tā yǒushí — cô ấy có lúc)7点起床，有时 (diǎn qǐchuáng， yǒushí — gọi thức dậy có lúc)8点起床。 (diǎn qǐchuáng。 — gọi thức dậy)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai01_1-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_01_Tu_Vung.mp3"
   },
@@ -286,7 +286,7 @@ window.HSK2_CARDS = [
     "exampleCn": "你懂了吗？",
     "examplePy": "Nǐ dǒng le ma?",
     "exampleVi": "Bạn đã hiểu chưa?",
-    "note": "Cụm từ: 听懂 · 不懂",
+    "note": "Cụm từ: 听懂 (tīng dǒng — nghe hiểu) · 不懂 (bù dǒng — không hiểu)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai01_1-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_01_Tu_Vung.mp3"
   },
@@ -300,7 +300,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我不懂你的意思。",
     "examplePy": "Wǒ bù dǒng nǐ de yìsi.",
     "exampleVi": "Tôi không hiểu ý của bạn.",
-    "note": "Ví dụ khác: 这个词什么意思？",
+    "note": "Ví dụ khác: 这个词什么意思？ (zhège cí shénme yìsi？ — cái này từ nghĩa là gì)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai01_1-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_01_Tu_Vung.mp3"
   },
@@ -314,7 +314,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我想去北京吃北京烤鸭。",
     "examplePy": "Wǒ xiǎng qù Běijīng chī Běijīng Kǎoyā.",
     "exampleVi": "Tôi muốn đi Bắc Kinh ăn vịt quay Bắc Kinh.",
-    "note": "Ví dụ khác: 我喜欢吃北京烤鸭。",
+    "note": "Ví dụ khác: 我喜欢吃北京烤鸭。 (wǒ xǐhuan chī Běijīng Kǎoyā。 — tôi thích ăn vịt quay Bắc Kinh)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai01_1-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_01_Tu_Vung.mp3"
   },
@@ -328,7 +328,7 @@ window.HSK2_CARDS = [
     "exampleCn": "他每天坐公交车上班。",
     "examplePy": "Tā měitiān zuò gōngjiāochē shàngbān.",
     "exampleVi": "Anh ấy mỗi ngày đều đi xe buýt đi làm.",
-    "note": "Cụm từ: 坐公交车 · 等公交车",
+    "note": "Cụm từ: 坐公交车 (zuò gōngjiāochē — ngồi xe buýt) · 等公交车 (děng gōngjiāochē — đợi xe buýt)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai02_2-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_02_Tu_Vung.mp3"
   },
@@ -342,7 +342,7 @@ window.HSK2_CARDS = [
     "exampleCn": "今天下雨了，但不太冷。",
     "examplePy": "Jīntiān xià yǔ le, dàn bú tài lěng.",
     "exampleVi": "Hôm nay trời mưa, nhưng không lạnh lắm.",
-    "note": "Ví dụ khác: 我会说中文，但我的中文不太好。",
+    "note": "Ví dụ khác: 我会说中文，但我的中文不太好。 (wǒ huì shuō Zhōngwén， dàn wǒ de Zhōngwén bú tài hǎo。 — tôi biết nói tiếng Trung Quốc nhưng tôi của (dùng sau định ngữ) tiếng Trung Quốc không quá rất)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai02_2-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_02_Tu_Vung.mp3"
   },
@@ -356,7 +356,7 @@ window.HSK2_CARDS = [
     "exampleCn": "到北京大学的车站有点儿远。",
     "examplePy": "Dào Běijīng Dàxué de chēzhàn yǒudiǎnr yuǎn.",
     "exampleVi": "Bến xe buýt đến Đại học Bắc Kinh hơi xa một chút.",
-    "note": "Ví dụ khác: 我走路到车站坐公交车。",
+    "note": "Ví dụ khác: 我走路到车站坐公交车。 (wǒ zǒulù dào chēzhàn zuò gōngjiāochē。 — tôi đi bộ đến bến xe buýt ngồi xe buýt)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai02_2-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_02_Tu_Vung.mp3"
   },
@@ -370,7 +370,7 @@ window.HSK2_CARDS = [
     "exampleCn": "学校离我家很远。",
     "examplePy": "Xuéxiào lí wǒ jiā hěn yuǎn.",
     "exampleVi": "Trường học cách nhà tôi rất xa.",
-    "note": "Cụm từ: 很远 · 不远 · 有点儿远",
+    "note": "Cụm từ: 很远 (hěn yuǎn — rất xa) · 不远 (bù yuǎn — không xa) · 有点儿远 (yǒudiǎnr yuǎn — hơi xa)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai02_2-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_02_Tu_Vung.mp3"
   },
@@ -384,7 +384,7 @@ window.HSK2_CARDS = [
     "exampleCn": "车站太远了，我们打车去吧。",
     "examplePy": "Chēzhàn tài yuǎn le, wǒmen dǎchē qù ba.",
     "exampleVi": "Bến xe xa quá, chúng ta bắt taxi đi nhé.",
-    "note": "Ví dụ khác: 我们一起打车去学校。",
+    "note": "Ví dụ khác: 我们一起打车去学校。 (wǒmen yìqǐ dǎchē qù xuéxiào。 — chúng tôi cùng gọi xe đi trường học)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai02_2-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_02_Tu_Vung.mp3"
   },
@@ -398,7 +398,7 @@ window.HSK2_CARDS = [
     "exampleCn": "今天下雨了，还是明天去跑步吧。",
     "examplePy": "Jīntiān xià yǔ le, háishi míngtiān qù pǎobù ba.",
     "exampleVi": "Hôm nay trời mưa rồi, hay là ngày mai đi chạy bộ nhé.",
-    "note": "Ví dụ khác: 太晚了，还是别喝咖啡了。",
+    "note": "Ví dụ khác: 太晚了，还是别喝咖啡了。 (tài wǎn le， háishi bié hē kāfēi le。 — quá muộn đã (sau động từ: hoàn thành) hay đừng uống cà phê đã (sau động từ: hoàn thành))",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai02_2-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_02_Tu_Vung.mp3"
   },
@@ -426,7 +426,7 @@ window.HSK2_CARDS = [
     "exampleCn": "今天真冷啊！",
     "examplePy": "Jīntiān zhēn lěng a!",
     "exampleVi": "Hôm nay lạnh thật đấy!",
-    "note": "Ví dụ khác: 这件衣服真漂亮啊！",
+    "note": "Ví dụ khác: 这件衣服真漂亮啊！ (zhè jiàn yīfu zhēn piàoliang a！ — này chiếc quần áo thật đẹp trợ từ ngữ khí)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai02_2-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_02_Tu_Vung.mp3"
   },
@@ -440,7 +440,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我们学校有一万人。",
     "examplePy": "Wǒmen xuéxiào yǒu yī wàn rén.",
     "exampleVi": "Trường chúng tôi có mười nghìn người.",
-    "note": "Ví dụ khác: 你们公司有几万人？",
+    "note": "Ví dụ khác: 你们公司有几万人？ (nǐmen gōngsī yǒu jǐ wàn rén？ — các bạn công ty có vài vạn người)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai02_2-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_02_Tu_Vung.mp3"
   },
@@ -454,7 +454,7 @@ window.HSK2_CARDS = [
     "exampleCn": "她现在还是一名学生。",
     "examplePy": "Tā xiànzài háishi yī míng xuésheng.",
     "exampleVi": "Cô ấy hiện giờ vẫn là một học sinh.",
-    "note": "Cụm từ: 一名 · 人名 · 书名",
+    "note": "Cụm từ: 一名 (yī míng — lượng từ chỉ người) · 人名 (rén míng — người lượng từ chỉ người) · 书名 (shū míng — sách lượng từ chỉ người)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai02_2-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_02_Tu_Vung.mp3"
   },
@@ -468,7 +468,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我在网上学习。",
     "examplePy": "Wǒ zài wǎngshang xuéxí.",
     "exampleVi": "Tôi học tập trên mạng.",
-    "note": "Ví dụ khác: 妈妈喜欢在网上买东西。",
+    "note": "Ví dụ khác: 妈妈喜欢在网上买东西。 (māma xǐhuan zài wǎngshang mǎi dōngxi。 — mẹ thích đang trên mạng mua đồ)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai02_2-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_02_Tu_Vung.mp3"
   },
@@ -482,7 +482,7 @@ window.HSK2_CARDS = [
     "exampleCn": "白家月是外国人。",
     "examplePy": "Bái Jiāyuè shì wàiguó rén.",
     "exampleVi": "Bạch Gia Nguyệt là người nước ngoài.",
-    "note": "Cụm từ: 外国人 · 外国学生",
+    "note": "Cụm từ: 外国人 (wàiguó rén — nước ngoài người) · 外国学生 (wàiguó xuésheng — nước ngoài học sinh)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai02_2-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_02_Tu_Vung.mp3"
   },
@@ -496,7 +496,7 @@ window.HSK2_CARDS = [
     "exampleCn": "这间房间很小。",
     "examplePy": "Zhè jiān fángjiān hěn xiǎo.",
     "exampleVi": "Căn phòng này rất nhỏ.",
-    "note": "Ví dụ khác: 这间教室里有三个人。",
+    "note": "Ví dụ khác: 这间教室里有三个人。 (zhè jiān jiàoshì li yǒu sān gè rén。 — này gian phòng học trong có cái người)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai02_2-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_02_Tu_Vung.mp3"
   },
@@ -510,7 +510,7 @@ window.HSK2_CARDS = [
     "exampleCn": "他在教室里看书。",
     "examplePy": "Tā zài jiàoshì li kàn shū.",
     "exampleVi": "Anh ấy đang đọc sách trong phòng học.",
-    "note": "Cụm từ: 教室里 · 一间教室",
+    "note": "Cụm từ: 教室里 (jiàoshì li — phòng học trong) · 一间教室 (yī jiān jiàoshì — gian phòng học)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai02_2-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_02_Tu_Vung.mp3"
   },
@@ -524,7 +524,7 @@ window.HSK2_CARDS = [
     "exampleCn": "最近飞北京的机票很贵。",
     "examplePy": "Zuì jìn fēi Běijīng de jīpiào hěn guì.",
     "exampleVi": "Gần đây vé máy bay đi Bắc Kinh rất đắt.",
-    "note": "Cụm từ: 车票 · 机票 · 电影票",
+    "note": "Cụm từ: 车票 (chē piào — xe vé) · 机票 (jīpiào — vé máy bay) · 电影票 (diànyǐng piào — phim vé)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai02_2-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_02_Tu_Vung.mp3"
   },
@@ -538,7 +538,7 @@ window.HSK2_CARDS = [
     "exampleCn": "别走，等等我！",
     "examplePy": "Bié zǒu, děng děng wǒ!",
     "exampleVi": "Đừng đi, đợi tôi với!",
-    "note": "Ví dụ khác: 下雨了，别去打篮球了。",
+    "note": "Ví dụ khác: 下雨了，别去打篮球了。 (xià yǔ le， bié qù dǎ lánqiú le。 — mưa đã (sau động từ: hoàn thành) đừng đi đánh bóng rổ đã (sau động từ: hoàn thành))",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai02_2-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_02_Tu_Vung.mp3"
   },
@@ -552,7 +552,7 @@ window.HSK2_CARDS = [
     "exampleCn": "你可以过来接我一下吗？",
     "examplePy": "Nǐ kěyǐ guòlái jiē wǒ yíxià ma?",
     "exampleVi": "Bạn có thể qua đây đón tôi một chút không?",
-    "note": "Ví dụ khác: 朋友过来找我。",
+    "note": "Ví dụ khác: 朋友过来找我。 (péngyou guòlái zhǎo wǒ。 — bạn đến tìm tôi)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai02_2-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_02_Tu_Vung.mp3"
   },
@@ -566,7 +566,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我明天回来。",
     "examplePy": "Wǒ míngtiān huílái.",
     "exampleVi": "Ngày mai tôi sẽ quay về.",
-    "note": "Ví dụ khác: 我晚上不回来吃饭。",
+    "note": "Ví dụ khác: 我晚上不回来吃饭。 (wǒ wǎnshang bù huílái chīfàn。 — tôi buổi tối không quay về ăn cơm)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai03_3-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_03_Tu_Vung.mp3"
   },
@@ -580,7 +580,7 @@ window.HSK2_CARDS = [
     "exampleCn": "今天这么热！",
     "examplePy": "Jīntiān zhème rè!",
     "exampleVi": "Hôm nay nóng như vậy!",
-    "note": "Ví dụ khác: 这里人这么多！",
+    "note": "Ví dụ khác: 这里人这么多！ (zhèlǐ rén zhème duō！ — ở đây người như vậy nhiều)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai03_3-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_03_Tu_Vung.mp3"
   },
@@ -594,7 +594,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我学完了，可以去运动了。",
     "examplePy": "Wǒ xué wán le, kěyǐ qù yùndòng le.",
     "exampleVi": "Tôi học xong rồi, có thể đi tập thể dục rồi.",
-    "note": "Ví dụ khác: 我们看完电影了。",
+    "note": "Ví dụ khác: 我们看完电影了。 (wǒmen kàn wán diànyǐng le。 — chúng tôi xem xong phim đã (sau động từ: hoàn thành))",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai03_3-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_03_Tu_Vung.mp3"
   },
@@ -608,7 +608,7 @@ window.HSK2_CARDS = [
     "exampleCn": "他们一起打篮球了。",
     "examplePy": "Tāmen yìqǐ dǎ lánqiú le.",
     "exampleVi": "Họ đã cùng nhau chơi bóng rổ.",
-    "note": "Ví dụ khác: 明天我们一起吃饭吧。",
+    "note": "Ví dụ khác: 明天我们一起吃饭吧。 (míngtiān wǒmen yìqǐ chīfàn ba。 — ngày mai chúng tôi cùng ăn cơm nhé (đề nghị)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai03_3-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_03_Tu_Vung.mp3"
   },
@@ -622,7 +622,7 @@ window.HSK2_CARDS = [
     "exampleCn": "今天天气很好，一起出去走走吧。",
     "examplePy": "Jīntiān tiānqì hěn hǎo, yìqǐ chūqù zǒu zǒu ba.",
     "exampleVi": "Hôm nay thời tiết rất đẹp, cùng ra ngoài đi dạo nhé.",
-    "note": "Ví dụ khác: 我想出去旅游。",
+    "note": "Ví dụ khác: 我想出去旅游。 (wǒ xiǎng chūqù lǚyóu。 — tôi muốn đi ra du lịch)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai03_3-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_03_Tu_Vung.mp3"
   },
@@ -636,7 +636,7 @@ window.HSK2_CARDS = [
     "exampleCn": "洗洗手再吃东西。",
     "examplePy": "Xǐ xǐ shǒu zài chī dōngxi.",
     "exampleVi": "Rửa tay đi rồi hãy ăn.",
-    "note": "Cụm từ: 洗手 · 洗水果",
+    "note": "Cụm từ: 洗手 (xǐ shǒu — rửa tay) · 洗水果 (xǐ shuǐguǒ — rửa hoa quả)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai03_3-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_03_Tu_Vung.mp3"
   },
@@ -650,7 +650,7 @@ window.HSK2_CARDS = [
     "exampleCn": "他每天自己走路上学。",
     "examplePy": "Tā měitiān zìjǐ zǒulù shàngxué.",
     "exampleVi": "Cậu ấy mỗi ngày đều tự đi bộ đến trường.",
-    "note": "Cụm từ: 我自己 · 他自己",
+    "note": "Cụm từ: 我自己 (wǒ zìjǐ — tôi tự) · 他自己 (tā zìjǐ — anh ấy tự)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai03_3-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_03_Tu_Vung.mp3"
   },
@@ -664,7 +664,7 @@ window.HSK2_CARDS = [
     "exampleCn": "老师拿来一本书。",
     "examplePy": "Lǎoshī ná lái yì běn shū.",
     "exampleVi": "Thầy giáo cầm tới một cuốn sách.",
-    "note": "Cụm từ: 拿来 · 拿出来",
+    "note": "Cụm từ: 拿来 (ná lái — cầm đến) · 拿出来 (ná chū lái — cầm đến)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai03_3-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_03_Tu_Vung.mp3"
   },
@@ -678,7 +678,7 @@ window.HSK2_CARDS = [
     "exampleCn": "弟弟的手很小。",
     "examplePy": "Dìdi de shǒu hěn xiǎo.",
     "exampleVi": "Tay của em trai rất nhỏ.",
-    "note": "Ví dụ khác: 小明，去洗洗手。",
+    "note": "Ví dụ khác: 小明，去洗洗手。 (xiǎo míng， qù xǐ xǐ shǒu。 — nhỏ đi rửa rửa tay)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai03_3-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_03_Tu_Vung.mp3"
   },
@@ -692,7 +692,7 @@ window.HSK2_CARDS = [
     "exampleCn": "她昨天为什么没来？",
     "examplePy": "Tā zuótiān wèi shénme méi lái?",
     "exampleVi": "Hôm qua tại sao cô ấy không đến?",
-    "note": "Ví dụ khác: 你为什么不出去走走？",
+    "note": "Ví dụ khác: 你为什么不出去走走？ (nǐ wèi shénme bù chūqù zǒu zǒu？ — bạn tại sao không đi ra đi bộ đi bộ)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai03_3-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_03_Tu_Vung.mp3"
   },
@@ -706,7 +706,7 @@ window.HSK2_CARDS = [
     "exampleCn": "这件衣服很不错，你喜欢吗？",
     "examplePy": "Zhè jiàn yīfu hěn búcuò, nǐ xǐhuan ma?",
     "exampleVi": "Chiếc áo này rất ổn, bạn có thích không?",
-    "note": "Ví dụ khác: 今天天气不错，出去玩玩吧。",
+    "note": "Ví dụ khác: 今天天气不错，出去玩玩吧。 (jīntiān tiānqì búcuò， chūqù wán wán ba。 — hôm nay thời tiết không tồi đi ra chơi chơi nhé (đề nghị)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai03_3-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_03_Tu_Vung.mp3"
   },
@@ -720,7 +720,7 @@ window.HSK2_CARDS = [
     "exampleCn": "明天我开车送你去车站。",
     "examplePy": "Míngtiān wǒ kāichē sòng nǐ qù chēzhàn.",
     "exampleVi": "Ngày mai tôi lái xe đưa bạn ra bến xe.",
-    "note": "Cụm từ: 送人 · 送东西",
+    "note": "Cụm từ: 送人 (sòng rén — đưa người) · 送东西 (sòng dōngxi — đưa đồ)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai03_3-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_03_Tu_Vung.mp3"
   },
@@ -734,7 +734,7 @@ window.HSK2_CARDS = [
     "exampleCn": "下雨了，我们回去吧。",
     "examplePy": "Xià yǔ le, wǒmen huíqù ba.",
     "exampleVi": "Trời mưa rồi, chúng ta về thôi.",
-    "note": "Ví dụ khác: 很晚了，你怎么还不回去？",
+    "note": "Ví dụ khác: 很晚了，你怎么还不回去？ (hěn wǎn le， nǐ zěnme hái bù huíqù？ — rất muộn đã (sau động từ: hoàn thành) bạn thế nào vẫn không quay về)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai03_3-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_03_Tu_Vung.mp3"
   },
@@ -748,7 +748,7 @@ window.HSK2_CARDS = [
     "exampleCn": "他每天都去游泳。",
     "examplePy": "Tā měitiān dōu qù yóuyǒng.",
     "exampleVi": "Anh ấy mỗi ngày đều đi bơi.",
-    "note": "Cụm từ: 每天 · 每人",
+    "note": "Cụm từ: 每天 (měitiān — mỗi ngày) · 每人 (měi rén — mỗi người)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai03_3-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_03_Tu_Vung.mp3"
   },
@@ -762,7 +762,7 @@ window.HSK2_CARDS = [
     "exampleCn": "累不累？休息一下吧。",
     "examplePy": "Lèi bù lèi?xiūxi yíxià ba.",
     "exampleVi": "Có mệt không? Nghỉ ngơi một lát đi.",
-    "note": "Cụm từ: 太累了 · 很累",
+    "note": "Cụm từ: 太累了 (tài lèi le — quá mệt đã (sau động từ: hoàn thành)) · 很累 (hěn lèi — rất mệt)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai03_3-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_03_Tu_Vung.mp3"
   },
@@ -776,7 +776,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我去过北京。",
     "examplePy": "Wǒ qù guò Běijīng.",
     "exampleVi": "Tôi đã từng đến Bắc Kinh.",
-    "note": "Ví dụ khác: 我给王老师打过电话了。",
+    "note": "Ví dụ khác: 我给王老师打过电话了。 (wǒ gěi Wáng lǎoshī dǎ guò diànhuà le。 — tôi cho Cô Vương đánh trải qua điện thoại (máy cố định) đã (sau động từ: hoàn thành))",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai04_4-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_04_Tu_Vung.mp3"
   },
@@ -790,7 +790,7 @@ window.HSK2_CARDS = [
     "exampleCn": "妈妈去商场买了衣服。",
     "examplePy": "Māma qù shāngchǎng mǎi le yīfu.",
     "exampleVi": "Mẹ đã đi trung tâm thương mại mua quần áo.",
-    "note": "Ví dụ khác: 这个商场很大，东西很多。",
+    "note": "Ví dụ khác: 这个商场很大，东西很多。 (zhège shāngchǎng hěn dà， dōngxi hěn duō。 — cái này trung tâm thương mại rất lớn đồ rất nhiều)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai04_4-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_04_Tu_Vung.mp3"
   },
@@ -804,7 +804,7 @@ window.HSK2_CARDS = [
     "exampleCn": "他走进去了。",
     "examplePy": "Tā zǒu jìnqù le.",
     "exampleVi": "Anh ấy đi vào trong rồi.",
-    "note": "Ví dụ khác: 我们进去吧。",
+    "note": "Ví dụ khác: 我们进去吧。 (wǒmen jìnqù ba。 — chúng tôi đi vào nhé (đề nghị)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai04_4-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_04_Tu_Vung.mp3"
   },
@@ -818,7 +818,7 @@ window.HSK2_CARDS = [
     "exampleCn": "这条裤子多少钱？",
     "examplePy": "Zhè tiáo kùzi duōshao qián?",
     "exampleVi": "Chiếc quần này bao nhiêu tiền?",
-    "note": "Cụm từ: 一条裤子 · 两条鱼",
+    "note": "Cụm từ: 一条裤子 (yì tiáo kùzi — cái quần) · 两条鱼 (liǎng tiáo yú — cái cá)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai04_4-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_04_Tu_Vung.mp3"
   },
@@ -832,7 +832,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我和妈妈去商场买了裤子。",
     "examplePy": "Wǒ hé māma qù shāngchǎng mǎi le kùzi.",
     "exampleVi": "Tôi và mẹ đi trung tâm thương mại mua quần.",
-    "note": "Cụm từ: 穿裤子 · 一条裤子",
+    "note": "Cụm từ: 穿裤子 (chuān kùzi — mặc quần) · 一条裤子 (yì tiáo kùzi — cái quần)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai04_4-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_04_Tu_Vung.mp3"
   },
@@ -846,7 +846,7 @@ window.HSK2_CARDS = [
     "exampleCn": "你喜欢白色吗？",
     "examplePy": "Nǐ xǐhuan báisè ma?",
     "exampleVi": "Bạn có thích màu trắng không?",
-    "note": "Ví dụ khác: 我不喜欢白色的书包。",
+    "note": "Ví dụ khác: 我不喜欢白色的书包。 (wǒ bù xǐhuan báisè de shūbāo。 — tôi không thích màu trắng của (dùng sau định ngữ) cặp sách)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai04_4-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_04_Tu_Vung.mp3"
   },
@@ -860,7 +860,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我不去游泳，因为我很累。",
     "examplePy": "Wǒ bú qù yóuyǒng, yīnwèi wǒ hěn lèi.",
     "exampleVi": "Tôi không đi bơi vì tôi rất mệt.",
-    "note": "Ví dụ khác: 她没去学校，因为她生病了。",
+    "note": "Ví dụ khác: 她没去学校，因为她生病了。 (tā méi qù xuéxiào， yīnwèi tā shēngbìng le。 — cô ấy không đi trường học bởi vì cô ấy ốm đã (sau động từ: hoàn thành))",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai04_4-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_04_Tu_Vung.mp3"
   },
@@ -874,7 +874,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我想试试这条红色的裤子。",
     "examplePy": "Wǒ xiǎng shì shì zhè tiáo hóngsè de kùzi.",
     "exampleVi": "Tôi muốn mặc thử chiếc quần màu đỏ này.",
-    "note": "Cụm từ: 试试 · 试衣服",
+    "note": "Cụm từ: 试试 (shì shì — thử thử) · 试衣服 (shì yīfu — thử quần áo)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai04_4-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_04_Tu_Vung.mp3"
   },
@@ -888,7 +888,7 @@ window.HSK2_CARDS = [
     "exampleCn": "这件红色的衣服很漂亮。",
     "examplePy": "Zhè jiàn hóngsè de yīfu hěn piàoliang.",
     "exampleVi": "Chiếc áo màu đỏ này rất đẹp.",
-    "note": "Ví dụ khác: 我不喜欢红色的书包。",
+    "note": "Ví dụ khác: 我不喜欢红色的书包。 (wǒ bù xǐhuan hóngsè de shūbāo。 — tôi không thích màu đỏ của (dùng sau định ngữ) cặp sách)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai04_4-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_04_Tu_Vung.mp3"
   },
@@ -902,7 +902,7 @@ window.HSK2_CARDS = [
     "exampleCn": "今天下雨，所以我不去运动。",
     "examplePy": "Jīntiān xià yǔ, suǒyǐ wǒ bú qù yùndòng.",
     "exampleVi": "Hôm nay trời mưa, cho nên tôi không đi tập thể dục.",
-    "note": "Ví dụ khác: 因为她生病了，所以没去上学。",
+    "note": "Ví dụ khác: 因为她生病了，所以没去上学。 (yīnwèi tā shēngbìng le， suǒyǐ méi qù shàngxué。 — bởi vì cô ấy ốm đã (sau động từ: hoàn thành) cho nên không đi đi học)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai04_4-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_04_Tu_Vung.mp3"
   },
@@ -916,7 +916,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我想买个新书包。",
     "examplePy": "Wǒ xiǎng mǎi gè xīn shūbāo.",
     "exampleVi": "Tôi muốn mua một chiếc cặp sách mới.",
-    "note": "Ví dụ khác: 书包里有很多书。",
+    "note": "Ví dụ khác: 书包里有很多书。 (shūbāo li yǒu hěn duō shū。 — cặp sách trong có rất nhiều sách)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai04_4-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_04_Tu_Vung.mp3"
   },
@@ -930,7 +930,7 @@ window.HSK2_CARDS = [
     "exampleCn": "那里很漂亮，过去看看吧。",
     "examplePy": "Nàlǐ hěn piàoliang, guòqù kàn kàn ba.",
     "exampleVi": "Ở đó đẹp lắm, sang xem thử đi.",
-    "note": "Ví dụ khác: 那家商场是新开的，我们过去看看吧。",
+    "note": "Ví dụ khác: 那家商场是新开的，我们过去看看吧。 (nà jiā shāngchǎng shì xīn kāi de， wǒmen guòqù kàn kàn ba。 — vậy cái trung tâm thương mại là mới lái của (dùng sau định ngữ) chúng tôi sang xem xem nhé (đề nghị)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai04_4-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_04_Tu_Vung.mp3"
   },
@@ -944,7 +944,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我最喜欢绿色。",
     "examplePy": "Wǒ zuì xǐhuan lǜsè.",
     "exampleVi": "Tôi thích màu xanh lá cây nhất.",
-    "note": "Ví dụ khác: 那个绿色的书包很好看。",
+    "note": "Ví dụ khác: 那个绿色的书包很好看。 (nàge lǜsè de shūbāo hěn hǎo kàn。 — đó màu xanh lá cây của (dùng sau định ngữ) cặp sách rất đẹp)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai04_4-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_04_Tu_Vung.mp3"
   },
@@ -958,7 +958,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我不喜欢白色的，有黑色的吗？",
     "examplePy": "Wǒ bù xǐhuan báisè de, yǒu hēisè de ma?",
     "exampleVi": "Tôi không thích màu trắng, có màu đen không?",
-    "note": "Ví dụ khác: 我喜欢这条黑色的裤子。",
+    "note": "Ví dụ khác: 我喜欢这条黑色的裤子。 (wǒ xǐhuan zhè tiáo hēisè de kùzi。 — tôi thích này cái màu đen của (dùng sau định ngữ) quần)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai04_4-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_04_Tu_Vung.mp3"
   },
@@ -972,7 +972,7 @@ window.HSK2_CARDS = [
     "exampleCn": "你觉得哪个更好看？",
     "examplePy": "Nǐ juéde nǎge gèng hǎokàn?",
     "exampleVi": "Bạn thấy cái nào đẹp hơn?",
-    "note": "Ví dụ khác: 我更喜欢北京。",
+    "note": "Ví dụ khác: 我更喜欢北京。 (wǒ gèng xǐhuan Běijīng。 — tôi càng thích Bắc Kinh)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai04_4-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_04_Tu_Vung.mp3"
   },
@@ -986,7 +986,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我不喜欢这个颜色。",
     "examplePy": "Wǒ bù xǐhuan zhège yánsè.",
     "exampleVi": "Tôi không thích màu sắc này.",
-    "note": "Ví dụ khác: 每个颜色的笔我都喜欢。",
+    "note": "Ví dụ khác: 每个颜色的笔我都喜欢。 (měi gè yánsè de bǐ wǒ dōu xǐhuan。 — mỗi cái màu sắc của (dùng sau định ngữ) nét tôi đều thích)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai04_4-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_04_Tu_Vung.mp3"
   },
@@ -1000,7 +1000,7 @@ window.HSK2_CARDS = [
     "exampleCn": "不早了，快起床吧。",
     "examplePy": "Bù zǎo le, kuài qǐchuáng ba.",
     "exampleVi": "Không còn sớm nữa, mau thức dậy đi.",
-    "note": "Cụm từ: 很快 · 不快",
+    "note": "Cụm từ: 很快 (hěn kuài — rất mau) · 不快 (bù kuài — không mau)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai05_5-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_05_Tu_Vung.mp3"
   },
@@ -1014,7 +1014,7 @@ window.HSK2_CARDS = [
     "exampleCn": "她已经下来了。",
     "examplePy": "Tā yǐjīng xiàlái le.",
     "exampleVi": "Cô ấy đã xuống đây rồi.",
-    "note": "Ví dụ khác: 不早了，快下来吧。",
+    "note": "Ví dụ khác: 不早了，快下来吧。 (bù zǎo le， kuài xiàlái ba。 — không sớm đã (sau động từ: hoàn thành) mau xuống nhé (đề nghị)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai05_5-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_05_Tu_Vung.mp3"
   },
@@ -1028,7 +1028,7 @@ window.HSK2_CARDS = [
     "exampleCn": "请你上来一下。",
     "examplePy": "Qǐng nǐ shànglái yíxià.",
     "exampleVi": "Mời bạn lên đây một lát.",
-    "note": "Ví dụ khác: 你可以上来帮个忙吗？",
+    "note": "Ví dụ khác: 你可以上来帮个忙吗？ (nǐ kěyǐ shànglái bāng gè máng ma？ — bạn có thể lên giúp một tay ... phải không? (cuối câu hỏi))",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai05_5-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_05_Tu_Vung.mp3"
   },
@@ -1042,7 +1042,7 @@ window.HSK2_CARDS = [
     "exampleCn": "他马上上去了。",
     "examplePy": "Tā mǎ shàng shàngqù le.",
     "exampleVi": "Anh ấy lên ngay bây giờ rồi.",
-    "note": "Ví dụ khác: 你快上去找他。",
+    "note": "Ví dụ khác: 你快上去找他。 (nǐ kuài shàngqù zhǎo tā。 — bạn mau lên tìm anh ấy)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai05_5-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_05_Tu_Vung.mp3"
   },
@@ -1056,7 +1056,7 @@ window.HSK2_CARDS = [
     "exampleCn": "桌子下面有只小猫。",
     "examplePy": "Zhuōzi xiàmiàn yǒu zhī xiǎo māo.",
     "exampleVi": "Phía dưới cái bàn có một con mèo con.",
-    "note": "Ví dụ khác: 我就在下面等你。",
+    "note": "Ví dụ khác: 我就在下面等你。 (wǒ jiù zài xiàmiàn děng nǐ。 — tôi chính (là) đang dưới đợi bạn)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai05_5-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_05_Tu_Vung.mp3"
   },
@@ -1070,7 +1070,7 @@ window.HSK2_CARDS = [
     "exampleCn": "桌子上面有什么？",
     "examplePy": "Zhuōzi shàngmiàn yǒu shénme?",
     "exampleVi": "Phía trên bàn có cái gì vậy?",
-    "note": "Cụm từ: 上面 · 下面",
+    "note": "Cụm từ: 上面 (shàngmiàn — phía trên) · 下面 (xiàmiàn — dưới)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai05_5-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_05_Tu_Vung.mp3"
   },
@@ -1084,7 +1084,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我们在这儿等等她吧。",
     "examplePy": "Wǒmen zài zhèr děng děng tā ba.",
     "exampleVi": "Chúng ta đợi cô ấy một lát ở đây nhé.",
-    "note": "Cụm từ: 等人 · 等车",
+    "note": "Cụm từ: 等人 (děng rén — đợi người) · 等车 (děng chē — đợi xe)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai05_5-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_05_Tu_Vung.mp3"
   },
@@ -1098,7 +1098,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我一会儿就回来。",
     "examplePy": "Wǒ yíhuìr jiù huílái.",
     "exampleVi": "Một lát nữa tôi sẽ quay lại ngay.",
-    "note": "Ví dụ khác: 我们一会儿再走吧。",
+    "note": "Ví dụ khác: 我们一会儿再走吧。 (wǒmen yíhuìr zài zǒu ba。 — chúng tôi một lát lại đi bộ nhé (đề nghị)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai05_5-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_05_Tu_Vung.mp3"
   },
@@ -1112,7 +1112,7 @@ window.HSK2_CARDS = [
     "exampleCn": "你先下去，我马上就来。",
     "examplePy": "Nǐ xiān xiàqù, wǒ mǎ shàng jiù lái.",
     "exampleVi": "Bạn xuống trước đi, tôi đến ngay đây.",
-    "note": "Ví dụ khác: 请从这儿走下去。",
+    "note": "Ví dụ khác: 请从这儿走下去。 (qǐng cóng zhèr zǒu xiàqù。 — mời từ ở đây đi bộ xuống)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai05_5-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_05_Tu_Vung.mp3"
   },
@@ -1126,7 +1126,7 @@ window.HSK2_CARDS = [
     "exampleCn": "不早了，快进来吧。",
     "examplePy": "Bù zǎo le, kuài jìnlái ba.",
     "exampleVi": "Không còn sớm nữa, mau vào đây đi.",
-    "note": "Ví dụ khác: 请进来坐坐。",
+    "note": "Ví dụ khác: 请进来坐坐。 (qǐng jìnlái zuò zuò。 — mời vào ngồi ngồi)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai05_5-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_05_Tu_Vung.mp3"
   },
@@ -1168,7 +1168,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我很喜欢你送我的礼物。",
     "examplePy": "Wǒ hěn xǐhuan nǐ sòng wǒ de lǐwù.",
     "exampleVi": "Tôi rất thích món quà bạn tặng tôi.",
-    "note": "Cụm từ: 送礼物 · 准备礼物 · 生日礼物",
+    "note": "Cụm từ: 送礼物 (sòng lǐwù — đưa quà) · 准备礼物 (zhǔnbèi lǐwù — chuẩn bị quà) · 生日礼物 (shēngrì lǐwù — sinh nhật quà)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai05_5-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_05_Tu_Vung.mp3"
   },
@@ -1182,7 +1182,7 @@ window.HSK2_CARDS = [
     "exampleCn": "白家月在准备考试。",
     "examplePy": "Bái Jiāyuè zài zhǔnbèi kǎoshì.",
     "exampleVi": "Bạch Gia Nguyệt đang chuẩn bị thi.",
-    "note": "Cụm từ: 准备考试 · 准备礼物",
+    "note": "Cụm từ: 准备考试 (zhǔnbèi kǎoshì — chuẩn bị thi) · 准备礼物 (zhǔnbèi lǐwù — chuẩn bị quà)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai05_5-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_05_Tu_Vung.mp3"
   },
@@ -1196,7 +1196,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我喜欢喝奶茶。",
     "examplePy": "Wǒ xǐhuan hē nǎichá.",
     "exampleVi": "Tôi thích uống trà sữa.",
-    "note": "Cụm từ: 喝奶茶 · 一杯奶茶",
+    "note": "Cụm từ: 喝奶茶 (hē nǎichá — uống trà sữa) · 一杯奶茶 (yì bēi nǎichá — ly trà sữa)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai05_5-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_05_Tu_Vung.mp3"
   },
@@ -1210,7 +1210,7 @@ window.HSK2_CARDS = [
     "exampleCn": "你跟她坐一起吧。",
     "examplePy": "Nǐ gēn tā zuò yìqǐ ba.",
     "exampleVi": "Bạn ngồi cùng với cô ấy đi.",
-    "note": "Ví dụ khác: 明天你跟我一起去接白家月吗？",
+    "note": "Ví dụ khác: 明天你跟我一起去接白家月吗？ (míngtiān nǐ gēn wǒ yìqǐ qù jiē Bái Jiāyuè ma？ — ngày mai bạn với tôi cùng đi đón cái tháng ... phải không? (cuối câu hỏi))",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai05_5-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_05_Tu_Vung.mp3"
   },
@@ -1224,7 +1224,7 @@ window.HSK2_CARDS = [
     "exampleCn": "酒店很近，我们走回去吧。",
     "examplePy": "Jiǔdiàn hěn jìn, wǒmen zǒu huíqù ba.",
     "exampleVi": "Khách sạn rất gần, chúng ta đi bộ về nhé.",
-    "note": "Cụm từ: 走回去 · 快走",
+    "note": "Cụm từ: 走回去 (zǒu huíqù — đi bộ quay về) · 快走 (kuài zǒu — mau đi bộ)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai05_5-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_05_Tu_Vung.mp3"
   },
@@ -1238,7 +1238,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我们打车去酒店吧。",
     "examplePy": "Wǒmen dǎchē qù jiǔdiàn ba.",
     "exampleVi": "Chúng ta bắt taxi đến khách sạn đi.",
-    "note": "Ví dụ khác: 他住在酒店还是朋友家？",
+    "note": "Ví dụ khác: 他住在酒店还是朋友家？ (tā zhù zài jiǔdiàn háishi péngyou jiā？ — anh ấy ở đang khách sạn hay bạn cái)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai05_5-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_05_Tu_Vung.mp3"
   },
@@ -1252,7 +1252,7 @@ window.HSK2_CARDS = [
     "exampleCn": "爸爸给小雪买了个生日蛋糕。",
     "examplePy": "Bàba gěi xiǎo xuě mǎi le gè shēngrì dàngāo.",
     "exampleVi": "Bố đã mua cho Tiểu Tuyết một chiếc bánh sinh nhật.",
-    "note": "Cụm từ: 生日蛋糕 · 生日快乐",
+    "note": "Cụm từ: 生日蛋糕 (shēngrì dàngāo — sinh nhật bánh kem) · 生日快乐 (shēngrì kuàilè — sinh nhật vui vẻ)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai06_6-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_06_Tu_Vung.mp3"
   },
@@ -1266,7 +1266,7 @@ window.HSK2_CARDS = [
     "exampleCn": "小明的生日是什么时候？我忘了。",
     "examplePy": "Xiǎo míng de shēngrì shì shénme shíhou?wǒ wàng le.",
     "exampleVi": "Sinh nhật của Tiểu Minh là khi nào? Tôi quên mất rồi.",
-    "note": "Ví dụ khác: 妈妈每年都不忘给我买生日礼物。",
+    "note": "Ví dụ khác: 妈妈每年都不忘给我买生日礼物。 (māma měi nián dōu bù wàng gěi wǒ mǎi shēngrì lǐwù。 — mẹ mỗi năm đều không quên cho tôi mua sinh nhật quà)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai06_6-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_06_Tu_Vung.mp3"
   },
@@ -1280,7 +1280,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我喜欢画画。",
     "examplePy": "Wǒ xǐhuan huàhuà.",
     "exampleVi": "Tôi thích vẽ tranh.",
-    "note": "Ví dụ khác: 你画的是什么？",
+    "note": "Ví dụ khác: 你画的是什么？ (nǐ huà de shì shénme？ — bạn vẽ của (dùng sau định ngữ) là gì)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai06_6-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_06_Tu_Vung.mp3"
   },
@@ -1294,7 +1294,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我有很多画笔。",
     "examplePy": "Wǒ yǒu hěn duō huàbǐ.",
     "exampleVi": "Tôi có rất nhiều bút màu.",
-    "note": "Ví dụ khác: 谢谢你送我画笔。",
+    "note": "Ví dụ khác: 谢谢你送我画笔。 (xièxie nǐ sòng wǒ huàbǐ。 — cảm ơn bạn đưa tôi bút màu)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai06_6-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_06_Tu_Vung.mp3"
   },
@@ -1308,7 +1308,7 @@ window.HSK2_CARDS = [
     "exampleCn": "朋友给我买了一块蛋糕。",
     "examplePy": "Péngyou gěi wǒ mǎi le yí kuài dàngāo.",
     "exampleVi": "Bạn đã mua cho tôi một miếng bánh kem.",
-    "note": "Ví dụ khác: 我喜欢吃蛋糕。",
+    "note": "Ví dụ khác: 我喜欢吃蛋糕。 (wǒ xǐhuan chī dàngāo。 — tôi thích ăn bánh kem)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai06_6-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_06_Tu_Vung.mp3"
   },
@@ -1322,7 +1322,7 @@ window.HSK2_CARDS = [
     "exampleCn": "他每天都很快乐。",
     "examplePy": "Tā měitiān dōu hěn kuàilè.",
     "exampleVi": "Anh ấy ngày nào cũng rất vui vẻ.",
-    "note": "Cụm từ: 很快乐 · 不快乐",
+    "note": "Cụm từ: 很快乐 (hěn kuàilè — rất vui vẻ) · 不快乐 (bù kuàilè — không vui vẻ)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai06_6-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_06_Tu_Vung.mp3"
   },
@@ -1336,7 +1336,7 @@ window.HSK2_CARDS = [
     "exampleCn": "打开看看，你喜欢这个礼物吗？",
     "examplePy": "Dǎkāi kàn kàn, nǐ xǐhuan zhège lǐwù ma?",
     "exampleVi": "Mở ra xem đi, bạn có thích món quà này không?",
-    "note": "Ví dụ khác: 请帮我打开。",
+    "note": "Ví dụ khác: 请帮我打开。 (qǐng bāng wǒ dǎkāi。 — mời giúp tôi mở ra)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai06_6-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_06_Tu_Vung.mp3"
   },
@@ -1350,7 +1350,7 @@ window.HSK2_CARDS = [
     "exampleCn": "这条裤子太长了，他不能穿。",
     "examplePy": "Zhè tiáo kùzi tài cháng le, tā bù néng chuān.",
     "exampleVi": "Chiếc quần này dài quá, anh ấy không mặc được.",
-    "note": "Cụm từ: 很长 · 时间长",
+    "note": "Cụm từ: 很长 (hěn cháng — rất dài) · 时间长 (shíjiān cháng — thời gian dài)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai06_6-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_06_Tu_Vung.mp3"
   },
@@ -1364,7 +1364,7 @@ window.HSK2_CARDS = [
     "exampleCn": "这条鱼真好看。",
     "examplePy": "Zhè tiáo yú zhēn hǎokàn.",
     "exampleVi": "Con cá này đẹp thật đấy.",
-    "note": "Ví dụ khác: 哥哥非常喜欢吃鱼。",
+    "note": "Ví dụ khác: 哥哥非常喜欢吃鱼。 (gēge fēicháng xǐhuan chī yú。 — anh trai rất thích ăn cá)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai06_6-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_06_Tu_Vung.mp3"
   },
@@ -1378,7 +1378,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我喜欢吃肉。",
     "examplePy": "Wǒ xǐhuan chī ròu.",
     "exampleVi": "Tôi thích ăn thịt.",
-    "note": "Ví dụ khác: 今天妈妈买了很多肉。",
+    "note": "Ví dụ khác: 今天妈妈买了很多肉。 (jīntiān māma mǎi le hěn duō ròu。 — hôm nay mẹ mua đã (sau động từ: hoàn thành) rất nhiều thịt)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai06_6-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_06_Tu_Vung.mp3"
   },
@@ -1392,7 +1392,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我很喜欢过生日。",
     "examplePy": "Wǒ hěn xǐhuan guò shēngrì.",
     "exampleVi": "Tôi rất thích đón sinh nhật.",
-    "note": "Ví dụ khác: 爸爸、妈妈和弟弟一起和我过生日。",
+    "note": "Ví dụ khác: 爸爸、妈妈和弟弟一起和我过生日。 (bàba、 māma hé dìdi yìqǐ hé wǒ guò shēngrì。 — bố mẹ với em trai cùng với tôi trải qua sinh nhật)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai06_6-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_06_Tu_Vung.mp3"
   },
@@ -1406,7 +1406,7 @@ window.HSK2_CARDS = [
     "exampleCn": "小朋友高兴地笑了。",
     "examplePy": "Xiǎopéngyǒu gāoxìng de xiào le.",
     "exampleVi": "Các bạn nhỏ cười một cách vui vẻ.",
-    "note": "Ví dụ khác: 他舒舒服服地睡了。",
+    "note": "Ví dụ khác: 他舒舒服服地睡了。 (tā shūshufúfú de shuì le。 — anh ấy thoải mái dùng để nối trạng ngữ với động từ ngủ đã (sau động từ: hoàn thành))",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai06_6-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_06_Tu_Vung.mp3"
   },
@@ -1420,7 +1420,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我家的床很大。",
     "examplePy": "Wǒ jiā de chuáng hěn dà.",
     "exampleVi": "Giường ở nhà tôi rất lớn.",
-    "note": "Ví dụ khác: 妈妈正在床上睡觉。",
+    "note": "Ví dụ khác: 妈妈正在床上睡觉。 (māma zhèngzài chuáng shàng shuìjiào。 — mẹ đang (làm gì) giường lên ngủ)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai06_6-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_06_Tu_Vung.mp3"
   },
@@ -1434,7 +1434,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我太累了，想舒舒服服睡一觉。",
     "examplePy": "Wǒ tài lèi le, xiǎng shūshufúfú shuì yí jiào.",
     "exampleVi": "Tôi mệt quá rồi, muốn ngủ một giấc thật thoải mái.",
-    "note": "Cụm từ: 舒舒服服 · 很舒服",
+    "note": "Cụm từ: 舒舒服服 (shūshufúfú — thoải mái) · 很舒服 (hěn shūfu — rất thoải mái)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai06_6-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_06_Tu_Vung.mp3"
   },
@@ -1448,7 +1448,7 @@ window.HSK2_CARDS = [
     "exampleCn": "从我家到学校很近。",
     "examplePy": "Cóng wǒ jiā dào xuéxiào hěn jìn.",
     "exampleVi": "Từ nhà tôi đến trường rất gần.",
-    "note": "Ví dụ khác: 他昨天从北京回来了。",
+    "note": "Ví dụ khác: 他昨天从北京回来了。 (tā zuótiān cóng Běijīng huílái le。 — anh ấy hôm qua từ Bắc Kinh quay về đã (sau động từ: hoàn thành))",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai07_7-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_07_Tu_Vung.mp3"
   },
@@ -1462,7 +1462,7 @@ window.HSK2_CARDS = [
     "exampleCn": "往前走，学校就在前面。",
     "examplePy": "Wǎng qián zǒu, xuéxiào jiù zài qiánmiàn.",
     "exampleVi": "Đi về phía trước, trường học ở ngay đằng trước.",
-    "note": "Cụm từ: 往前 · 往外",
+    "note": "Cụm từ: 往前 (wǎng qián — hướng tới phía trước) · 往外 (wǎng wài — hướng tới ngoài)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai07_7-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_07_Tu_Vung.mp3"
   },
@@ -1476,7 +1476,7 @@ window.HSK2_CARDS = [
     "exampleCn": "他每天早上六点起床跑步。",
     "examplePy": "Tā měitiān zǎoshang liù diǎn qǐchuáng pǎobù.",
     "exampleVi": "Anh ấy mỗi sáng sáu giờ thức dậy chạy bộ.",
-    "note": "Ví dụ khác: 别往外跑了，今天天气不好。",
+    "note": "Ví dụ khác: 别往外跑了，今天天气不好。 (bié wǎng wài pǎo le， jīntiān tiānqì bù hǎo。 — đừng hướng tới ngoài chạy đã (sau động từ: hoàn thành) hôm nay thời tiết không tốt)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai07_7-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_07_Tu_Vung.mp3"
   },
@@ -1490,7 +1490,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我很喜欢打篮球。",
     "examplePy": "Wǒ hěn xǐhuan dǎ lánqiú.",
     "exampleVi": "Tôi rất thích chơi bóng rổ.",
-    "note": "Ví dụ khác: 你想和我一起打球吗？",
+    "note": "Ví dụ khác: 你想和我一起打球吗？ (nǐ xiǎng hé wǒ yìqǐ dǎ qiú ma？ — bạn muốn với tôi cùng đánh quả bóng ... phải không? (cuối câu hỏi))",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai07_7-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_07_Tu_Vung.mp3"
   },
@@ -1504,7 +1504,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我喜欢打篮球。",
     "examplePy": "Wǒ xǐhuan dǎ lánqiú.",
     "exampleVi": "Tôi thích chơi bóng rổ.",
-    "note": "Ví dụ khác: 走，一起去打篮球吧！",
+    "note": "Ví dụ khác: 走，一起去打篮球吧！ (zǒu， yìqǐ qù dǎ lánqiú ba！ — đi bộ cùng đi đánh bóng rổ nhé (đề nghị)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai07_7-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_07_Tu_Vung.mp3"
   },
@@ -1518,7 +1518,7 @@ window.HSK2_CARDS = [
     "exampleCn": "运动对身体很好。",
     "examplePy": "Yùndòng duì shēntǐ hěn hǎo.",
     "exampleVi": "Vận động rất tốt cho sức khỏe.",
-    "note": "Ví dụ khác: 你每天运动多长时间？",
+    "note": "Ví dụ khác: 你每天运动多长时间？ (nǐ měitiān yùndòng duō cháng shíjiān？ — bạn mỗi ngày thể thao nhiều dài thời gian)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai07_7-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_07_Tu_Vung.mp3"
   },
@@ -1532,7 +1532,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我喜欢踢足球。",
     "examplePy": "Wǒ xǐhuan tī zúqiú.",
     "exampleVi": "Tôi thích đá bóng.",
-    "note": "Cụm từ: 踢球 · 踢足球",
+    "note": "Cụm từ: 踢球 (tī qiú — đá quả bóng) · 踢足球 (tī zúqiú — đá bóng đá)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai07_7-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_07_Tu_Vung.mp3"
   },
@@ -1546,7 +1546,7 @@ window.HSK2_CARDS = [
     "exampleCn": "你喜欢踢足球吗？",
     "examplePy": "Nǐ xǐhuan tī zúqiú ma?",
     "exampleVi": "Bạn có thích đá bóng không?",
-    "note": "Ví dụ khác: 弟弟每个星期天都踢足球。",
+    "note": "Ví dụ khác: 弟弟每个星期天都踢足球。 (dìdi měi gè Xīngqītiān dōu tī zúqiú。 — em trai mỗi cái Chủ nhật (khẩu ngữ) đều đá bóng đá)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai07_7-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_07_Tu_Vung.mp3"
   },
@@ -1560,7 +1560,7 @@ window.HSK2_CARDS = [
     "exampleCn": "爸爸喜欢踢足球。",
     "examplePy": "Bàba xǐhuan tī zúqiú.",
     "exampleVi": "Bố thích đá bóng.",
-    "note": "Cụm từ: 踢足球 · 打篮球",
+    "note": "Cụm từ: 踢足球 (tī zúqiú — đá bóng đá) · 打篮球 (dǎ lánqiú — đánh bóng rổ)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai07_7-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_07_Tu_Vung.mp3"
   },
@@ -1574,7 +1574,7 @@ window.HSK2_CARDS = [
     "exampleCn": "哥哥跑得很快。",
     "examplePy": "Gēge pǎo de hěn kuài.",
     "exampleVi": "Anh trai chạy rất nhanh.",
-    "note": "Ví dụ khác: 天中篮球打得很好。",
+    "note": "Ví dụ khác: 天中篮球打得很好。 (tiān zhōng lánqiú dǎ de hěn hǎo。 — ngày bóng rổ đánh trợ từ nối bổ ngữ trình độ/kết quả rất rất)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai07_7-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_07_Tu_Vung.mp3"
   },
@@ -1588,7 +1588,7 @@ window.HSK2_CARDS = [
     "exampleCn": "姐姐喜欢跑步。",
     "examplePy": "Jiějie xǐhuan pǎobù.",
     "exampleVi": "Chị gái thích chạy bộ.",
-    "note": "Ví dụ khác: 我每天早上都在学校跑步。",
+    "note": "Ví dụ khác: 我每天早上都在学校跑步。 (wǒ měitiān zǎoshang dōu zài xuéxiào pǎobù。 — tôi mỗi ngày buổi sáng đều đang trường học chạy bộ)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai07_7-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_07_Tu_Vung.mp3"
   },
@@ -1602,7 +1602,7 @@ window.HSK2_CARDS = [
     "exampleCn": "今天很热，我想去游泳。",
     "examplePy": "Jīntiān hěn rè, wǒ xiǎng qù yóuyǒng.",
     "exampleVi": "Hôm nay nóng quá, tôi muốn đi bơi.",
-    "note": "Ví dụ khác: 你喜欢游泳吗？",
+    "note": "Ví dụ khác: 你喜欢游泳吗？ (nǐ xǐhuan yóuyǒng ma？ — bạn thích bơi ... phải không? (cuối câu hỏi))",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai07_7-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_07_Tu_Vung.mp3"
   },
@@ -1616,7 +1616,7 @@ window.HSK2_CARDS = [
     "exampleCn": "哥哥喜欢游泳，他游得很快。",
     "examplePy": "Gēge xǐhuan yóuyǒng, tā yóu de hěn kuài.",
     "exampleVi": "Anh trai thích bơi lội, anh ấy bơi rất nhanh.",
-    "note": "Ví dụ khác: 小鱼在水里游。",
+    "note": "Ví dụ khác: 小鱼在水里游。 (xiǎo yú zài shuǐ li yóu。 — nhỏ cá đang nước trong bơi)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai07_7-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_07_Tu_Vung.mp3"
   },
@@ -1630,7 +1630,7 @@ window.HSK2_CARDS = [
     "exampleCn": "你的爱好是什么？",
     "examplePy": "Nǐ de àihào shì shénme?",
     "exampleVi": "Sở thích của bạn là gì?",
-    "note": "Ví dụ khác: 我的爱好是踢足球。",
+    "note": "Ví dụ khác: 我的爱好是踢足球。 (wǒ de àihào shì tī zúqiú。 — tôi của (dùng sau định ngữ) sở thích là đá bóng đá)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai07_7-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_07_Tu_Vung.mp3"
   },
@@ -1644,7 +1644,7 @@ window.HSK2_CARDS = [
     "exampleCn": "他每天九点开始工作。",
     "examplePy": "Tā měitiān jiǔ diǎn kāishǐ gōngzuò.",
     "exampleVi": "Anh ấy mỗi ngày chín giờ bắt đầu làm việc.",
-    "note": "Ví dụ khác: 从今天开始，我要学游泳。",
+    "note": "Ví dụ khác: 从今天开始，我要学游泳。 (cóng jīntiān kāishǐ， wǒ yào xué yóuyǒng。 — từ hôm nay bắt đầu tôi cần học bơi)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai07_7-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_07_Tu_Vung.mp3"
   },
@@ -1658,7 +1658,7 @@ window.HSK2_CARDS = [
     "exampleCn": "这是我从北京买的手表。",
     "examplePy": "Zhè shì wǒ cóng Běijīng mǎi de shǒubiǎo.",
     "exampleVi": "Đây là chiếc đồng hồ đeo tay tôi mua từ Bắc Kinh.",
-    "note": "Cụm từ: 买手表 · 一块手表",
+    "note": "Cụm từ: 买手表 (mǎi shǒubiǎo — mua đồng hồ đeo tay) · 一块手表 (yí kuài shǒubiǎo — đồng (đơn vị tiền tệ) đồng hồ đeo tay)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai08_8-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_08_Tu_Vung.mp3"
   },
@@ -1672,7 +1672,7 @@ window.HSK2_CARDS = [
     "exampleCn": "坐在你左边的人是谁？",
     "examplePy": "Zuò zài nǐ zuǒbian de rén shì shéi?",
     "exampleVi": "Người ngồi bên trái bạn là ai vậy?",
-    "note": "Ví dụ khác: 我觉得左边的手表更好看。",
+    "note": "Ví dụ khác: 我觉得左边的手表更好看。 (wǒ juéde zuǒbian de shǒubiǎo gèng hǎokàn。 — tôi cảm thấy trái của (dùng sau định ngữ) đồng hồ đeo tay càng đẹp)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai08_8-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_08_Tu_Vung.mp3"
   },
@@ -1686,7 +1686,7 @@ window.HSK2_CARDS = [
     "exampleCn": "出门往左走就到学校了。",
     "examplePy": "Chūmén wǎng zuǒ zǒu jiù dào xuéxiào le.",
     "exampleVi": "Ra khỏi cửa rẽ trái đi thẳng là đến trường.",
-    "note": "Cụm từ: 往左 · 左手",
+    "note": "Cụm từ: 往左 (wǎng zuǒ — hướng tới bên trái) · 左手 (zuǒ shǒu — bên trái tay)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai08_8-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_08_Tu_Vung.mp3"
   },
@@ -1700,7 +1700,7 @@ window.HSK2_CARDS = [
     "exampleCn": "左边的笔比右边的笔长。",
     "examplePy": "Zuǒbian de bǐ bǐ yòubian de bǐ cháng.",
     "exampleVi": "Cây bút bên trái dài hơn cây bút bên phải.",
-    "note": "Ví dụ khác: 姐姐比妹妹高。",
+    "note": "Ví dụ khác: 姐姐比妹妹高。 (jiějie bǐ mèimei gāo。 — chị gái so em gái cao)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai08_8-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_08_Tu_Vung.mp3"
   },
@@ -1714,7 +1714,7 @@ window.HSK2_CARDS = [
     "exampleCn": "坐在右边的是我姐姐。",
     "examplePy": "Zuò zài yòubian de shì wǒ jiějie.",
     "exampleVi": "Người ngồi bên phải là chị gái tôi.",
-    "note": "Ví dụ khác: 床的右边是桌子。",
+    "note": "Ví dụ khác: 床的右边是桌子。 (chuáng de yòubian shì zhuōzi。 — giường của (dùng sau định ngữ) bên phải là bàn)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai08_8-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_08_Tu_Vung.mp3"
   },
@@ -1728,7 +1728,7 @@ window.HSK2_CARDS = [
     "exampleCn": "往左走还是往右走？",
     "examplePy": "Wǎng zuǒ zǒu háishi wǎng yòu zǒu?",
     "exampleVi": "Đi về bên trái hay đi về bên phải?",
-    "note": "Cụm từ: 往右 · 右手",
+    "note": "Cụm từ: 往右 (wǎng yòu — hướng tới phải) · 右手 (yòu shǒu — phải tay)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai08_8-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_08_Tu_Vung.mp3"
   },
@@ -1742,7 +1742,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我记得你的名字。",
     "examplePy": "Wǒ jìde nǐ de míngzi.",
     "exampleVi": "Tôi nhớ tên của bạn.",
-    "note": "Ví dụ khác: 我记得星期天是妈妈的生日。",
+    "note": "Ví dụ khác: 我记得星期天是妈妈的生日。 (wǒ jìde Xīngqītiān shì māma de shēngrì。 — tôi nhớ Chủ nhật (khẩu ngữ) là mẹ của (dùng sau định ngữ) sinh nhật)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai08_8-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_08_Tu_Vung.mp3"
   },
@@ -1756,7 +1756,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我喜欢看爱情片。",
     "examplePy": "Wǒ xǐhuan kàn àiqíngpiàn.",
     "exampleVi": "Tôi thích xem phim tình cảm.",
-    "note": "Ví dụ khác: 我们看爱情片吧。",
+    "note": "Ví dụ khác: 我们看爱情片吧。 (wǒmen kàn àiqíngpiàn ba。 — chúng tôi xem phim tình cảm nhé (đề nghị)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai08_8-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_08_Tu_Vung.mp3"
   },
@@ -1770,7 +1770,7 @@ window.HSK2_CARDS = [
     "exampleCn": "这本书很有意思。",
     "examplePy": "Zhè běn shū hěn yǒu yìsi.",
     "exampleVi": "Cuốn sách này rất thú vị.",
-    "note": "Ví dụ khác: 中文课很有意思。",
+    "note": "Ví dụ khác: 中文课很有意思。 (Zhōngwén kè hěn yǒu yìsi。 — tiếng Trung Quốc tiết học rất hay)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai08_8-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_08_Tu_Vung.mp3"
   },
@@ -1784,7 +1784,7 @@ window.HSK2_CARDS = [
     "exampleCn": "您好，现在点菜吗？",
     "examplePy": "Nín hǎo, xiànzài diǎn cài ma?",
     "exampleVi": "Xin chào, quý khách gọi món bây giờ không ạ?",
-    "note": "Ví dụ khác: 我们点这几个菜，谢谢。",
+    "note": "Ví dụ khác: 我们点这几个菜，谢谢。 (wǒmen diǎn zhè jǐ ge cài， xièxie。 — chúng tôi gọi này vài cái thức ăn cảm ơn)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai08_8-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_08_Tu_Vung.mp3"
   },
@@ -1798,7 +1798,7 @@ window.HSK2_CARDS = [
     "exampleCn": "虽然下雨了，但是不太冷。",
     "examplePy": "Suīrán xià yǔ le, dànshì bú tài lěng.",
     "exampleVi": "Mặc dù trời mưa rồi nhưng không lạnh lắm.",
-    "note": "Ví dụ khác: 虽然我喜欢踢足球，但是踢得不太好。",
+    "note": "Ví dụ khác: 虽然我喜欢踢足球，但是踢得不太好。 (suīrán wǒ xǐhuan tī zúqiú， dànshì tī de bú tài hǎo。 — mặc dù tôi thích đá bóng đá nhưng đá trợ từ nối bổ ngữ trình độ/kết quả không quá rất)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai08_8-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_08_Tu_Vung.mp3"
   },
@@ -1812,7 +1812,7 @@ window.HSK2_CARDS = [
     "exampleCn": "虽然很晚了，但是爸爸还没回来。",
     "examplePy": "Suīrán hěn wǎn le, dànshì bàba hái méi huílái.",
     "exampleVi": "Mặc dù đã muộn lắm rồi nhưng bố vẫn chưa về.",
-    "note": "Ví dụ khác: 虽然有点儿累，但是我很喜欢游泳。",
+    "note": "Ví dụ khác: 虽然有点儿累，但是我很喜欢游泳。 (suīrán yǒudiǎnr lèi， dànshì wǒ hěn xǐhuan yóuyǒng。 — mặc dù hơi mệt nhưng tôi rất thích bơi)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai08_8-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_08_Tu_Vung.mp3"
   },
@@ -1826,7 +1826,7 @@ window.HSK2_CARDS = [
     "exampleCn": "妈妈买了很多东西，花了不少钱。",
     "examplePy": "Māma mǎi le hěn duō dōngxi, huā le bù shǎo qián.",
     "exampleVi": "Mẹ mua rất nhiều đồ, tiêu tốn không ít tiền.",
-    "note": "Cụm từ: 花钱 · 花时间",
+    "note": "Cụm từ: 花钱 (huā qián — hoa tiền) · 花时间 (huā shíjiān — hoa thời gian)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai08_8-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_08_Tu_Vung.mp3"
   },
@@ -1840,7 +1840,7 @@ window.HSK2_CARDS = [
     "exampleCn": "这是我的妻子。",
     "examplePy": "Zhè shì wǒ de qīzi.",
     "exampleVi": "Đây là vợ của tôi.",
-    "note": "Ví dụ khác: 这块手表是送给我妻子的。",
+    "note": "Ví dụ khác: 这块手表是送给我妻子的。 (zhè kuài shǒubiǎo shì sòng gěi wǒ qīzi de。 — này đồng (đơn vị tiền tệ) đồng hồ đeo tay là đưa cho tôi vợ của (dùng sau định ngữ))",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai08_8-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_08_Tu_Vung.mp3"
   },
@@ -1854,7 +1854,7 @@ window.HSK2_CARDS = [
     "exampleCn": "这是我丈夫。",
     "examplePy": "Zhè shì wǒ zhàngfu.",
     "exampleVi": "Đây là chồng của tôi.",
-    "note": "Ví dụ khác: 星期天，我和丈夫去看电影。",
+    "note": "Ví dụ khác: 星期天，我和丈夫去看电影。 (Xīngqītiān， wǒ hé zhàngfu qù kàn diànyǐng。 — Chủ nhật (khẩu ngữ) tôi với chồng đi xem phim)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai08_8-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_08_Tu_Vung.mp3"
   },
@@ -1868,7 +1868,7 @@ window.HSK2_CARDS = [
     "exampleCn": "明天我们要去饭馆吃饭。",
     "examplePy": "Míngtiān wǒmen yào qù fànguǎn chīfàn.",
     "exampleVi": "Ngày mai chúng tôi sẽ đi ăn cơm ở nhà hàng.",
-    "note": "Ví dụ khác: 饭馆的烤鸭很好吃。",
+    "note": "Ví dụ khác: 饭馆的烤鸭很好吃。 (fànguǎn de kǎo yā hěn hǎo chī。 — nhà hàng của (dùng sau định ngữ) rất ngon)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai08_8-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_08_Tu_Vung.mp3"
   },
@@ -1882,7 +1882,7 @@ window.HSK2_CARDS = [
     "exampleCn": "他不是一个坏人。",
     "examplePy": "Tā bú shì yí ge huài rén.",
     "exampleVi": "Anh ấy không phải là người xấu.",
-    "note": "Cụm từ: 很坏 · 坏人",
+    "note": "Cụm từ: 很坏 (hěn huài — rất xấu) · 坏人 (huài rén — xấu người)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai09_9-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_09_Tu_Vung.mp3"
   },
@@ -1896,7 +1896,7 @@ window.HSK2_CARDS = [
     "exampleCn": "医院旁边有家超市。",
     "examplePy": "Yīyuàn pángbiān yǒu jiā chāoshì.",
     "exampleVi": "Bên cạnh bệnh viện có một siêu thị.",
-    "note": "Cụm từ: 桌子旁边 · 他旁边",
+    "note": "Cụm từ: 桌子旁边 (zhuōzi pángbiān — bàn bên cạnh) · 他旁边 (tā pángbiān — anh ấy bên cạnh)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai09_9-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_09_Tu_Vung.mp3"
   },
@@ -1910,7 +1910,7 @@ window.HSK2_CARDS = [
     "exampleCn": "他是一个聪明的男孩儿。",
     "examplePy": "Tā shì yí ge cōngming de nánháir.",
     "exampleVi": "Cậu ấy là một cậu bé thông minh.",
-    "note": "Ví dụ khác: 这个男孩儿喜欢踢球。",
+    "note": "Ví dụ khác: 这个男孩儿喜欢踢球。 (zhège nánháir xǐhuan tī qiú。 — cái này con trai thích đá quả bóng)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai09_9-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_09_Tu_Vung.mp3"
   },
@@ -1924,7 +1924,7 @@ window.HSK2_CARDS = [
     "exampleCn": "你这样做不对。",
     "examplePy": "Nǐ zhèyàng zuò bù duì.",
     "exampleVi": "Bạn làm như thế này là không đúng.",
-    "note": "Ví dụ khác: 我喜欢这样的天气。",
+    "note": "Ví dụ khác: 我喜欢这样的天气。 (wǒ xǐhuan zhèyàng de tiānqì。 — tôi thích như thế này của (dùng sau định ngữ) thời tiết)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai09_9-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_09_Tu_Vung.mp3"
   },
@@ -1938,7 +1938,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我的个子很高。",
     "examplePy": "Wǒ de gèzi hěn gāo.",
     "exampleVi": "Chiều cao của tôi rất cao (Tôi rất cao).",
-    "note": "Ví dụ khác: 爸爸的个子很高。",
+    "note": "Ví dụ khác: 爸爸的个子很高。 (bàba de gèzi hěn gāo。 — bố của (dùng sau định ngữ) chiều cao rất cao)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai09_9-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_09_Tu_Vung.mp3"
   },
@@ -1952,7 +1952,7 @@ window.HSK2_CARDS = [
     "exampleCn": "他那么高。",
     "examplePy": "Tā nàme gāo.",
     "exampleVi": "Anh ấy cao như thế cơ mà.",
-    "note": "Ví dụ khác: 今天没有昨天那么热。",
+    "note": "Ví dụ khác: 今天没有昨天那么热。 (jīntiān méiyǒu zuótiān nàme rè。 — hôm nay không có hôm qua như thế nóng)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai09_9-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_09_Tu_Vung.mp3"
   },
@@ -1966,7 +1966,7 @@ window.HSK2_CARDS = [
     "exampleCn": "他个子高，跑得也快。",
     "examplePy": "Tā gèzi gāo, pǎo de yě kuài.",
     "exampleVi": "Cậu ấy dáng cao, chạy cũng nhanh.",
-    "note": "Ví dụ khác: 爸爸比我高很多。",
+    "note": "Ví dụ khác: 爸爸比我高很多。 (bàba bǐ wǒ gāo hěn duō。 — bố so tôi cao rất nhiều)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai09_9-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_09_Tu_Vung.mp3"
   },
@@ -1980,7 +1980,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我们在门口见面吧。",
     "examplePy": "Wǒmen zài ménkǒu jiàn miàn ba.",
     "exampleVi": "Chúng ta gặp nhau ở cổng nhé.",
-    "note": "Ví dụ khác: 学校门口有一棵树。",
+    "note": "Ví dụ khác: 学校门口有一棵树。 (xuéxiào ménkǒu yǒu yī kē shù。 — trường học cửa ra vào có)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai09_9-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_09_Tu_Vung.mp3"
   },
@@ -1994,7 +1994,7 @@ window.HSK2_CARDS = [
     "exampleCn": "他喜欢每天早上喝一杯咖啡。",
     "examplePy": "Tā xǐhuan měitiān zǎoshang hē yì bēi kāfēi.",
     "exampleVi": "Anh ấy thích mỗi sáng uống một cốc cà phê.",
-    "note": "Cụm từ: 喝咖啡 · 一杯咖啡",
+    "note": "Cụm từ: 喝咖啡 (hē kāfēi — uống cà phê) · 一杯咖啡 (yì bēi kāfēi — ly cà phê)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai09_9-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_09_Tu_Vung.mp3"
   },
@@ -2008,7 +2008,7 @@ window.HSK2_CARDS = [
     "exampleCn": "请问，学校离这儿远吗？",
     "examplePy": "Qǐngwèn, xuéxiào lí zhèr yuǎn ma?",
     "exampleVi": "Xin hỏi, trường học cách đây có xa không?",
-    "note": "Ví dụ khác: 我们的教室离图书馆很近。",
+    "note": "Ví dụ khác: 我们的教室离图书馆很近。 (wǒmen de jiàoshì lí túshūguǎn hěn jìn。 — chúng tôi của (dùng sau định ngữ) phòng học cách sách rất gần)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai09_9-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_09_Tu_Vung.mp3"
   },
@@ -2022,7 +2022,7 @@ window.HSK2_CARDS = [
     "exampleCn": "公司离我家很近。",
     "examplePy": "Gōngsī lí wǒ jiā hěn jìn.",
     "exampleVi": "Công ty cách nhà tôi rất gần.",
-    "note": "Cụm từ: 很近 · 不太近",
+    "note": "Cụm từ: 很近 (hěn jìn — rất gần) · 不太近 (bú tài jìn — không quá gần)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai09_9-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_09_Tu_Vung.mp3"
   },
@@ -2036,7 +2036,7 @@ window.HSK2_CARDS = [
     "exampleCn": "走路要半个小时，你坐车去吧。",
     "examplePy": "Zǒulù yào bàn gè xiǎoshí, nǐ zuò chē qù ba.",
     "exampleVi": "Đi bộ mất nửa tiếng đồng hồ, bạn đi xe đi nhé.",
-    "note": "Ví dụ khác: 咱们一起走路上学吧。",
+    "note": "Ví dụ khác: 咱们一起走路上学吧。 (咱 men yìqǐ zǒulù shàngxué ba。 — chúng ta cùng đi bộ đi học nhé (đề nghị)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai09_9-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_09_Tu_Vung.mp3"
   },
@@ -2050,7 +2050,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我一周上五天课。",
     "examplePy": "Wǒ yī zhōu shàng wǔ tiān kè.",
     "exampleVi": "Một tuần tôi học năm ngày.",
-    "note": "Cụm từ: 每周 · 周一 · 周末",
+    "note": "Cụm từ: 每周 (měi zhōu — mỗi tuần) · 周一 (zhōu yī — tuần) · 周末 (zhōumò — tuần)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai09_9-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_09_Tu_Vung.mp3"
   },
@@ -2064,7 +2064,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我明天开学。",
     "examplePy": "Wǒ míngtiān kāixué.",
     "exampleVi": "Ngày mai tôi khai giảng.",
-    "note": "Ví dụ khác: 开学时间是9月1日。",
+    "note": "Ví dụ khác: 开学时间是 (kāixué shíjiān shì — khai giảng thời gian là)9月 (yuè — tháng)1日。 (rì。 — ngày)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai10_10-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_10_Tu_Vung.mp3"
   },
@@ -2078,7 +2078,7 @@ window.HSK2_CARDS = [
     "exampleCn": "让我来开门吧！",
     "examplePy": "Ràng wǒ lái kāimén ba!",
     "exampleVi": "Để tôi ra mở cửa cho!",
-    "note": "Cụm từ: 车门 · 开门 · 门外 · 出门",
+    "note": "Cụm từ: 车门 (chē mén — xe cửa) · 开门 (kāimén — lái cửa) · 门外 (mén wài — cửa ngoài) · 出门 (chūmén — ra ngoài)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai10_10-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_10_Tu_Vung.mp3"
   },
@@ -2092,7 +2092,7 @@ window.HSK2_CARDS = [
     "exampleCn": "上课的时候，他坐在我后面。",
     "examplePy": "Shàngkè de shíhou, tā zuò zài wǒ hòumiàn.",
     "exampleVi": "Lúc lên lớp, cậu ấy ngồi phía sau tôi.",
-    "note": "Cụm từ: 他（的）后面 · 教室后面",
+    "note": "Cụm từ: 他 (tā — anh ấy)（的 (de — của (dùng sau định ngữ))）后面 (hòumiàn — phía sau) · 教室后面 (jiàoshì hòumiàn — phòng học phía sau)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai10_10-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_10_Tu_Vung.mp3"
   },
@@ -2106,7 +2106,7 @@ window.HSK2_CARDS = [
     "exampleCn": "桌子下面有支笔。",
     "examplePy": "Zhuōzi xiàmiàn yǒu zhī bǐ.",
     "exampleVi": "Phía dưới bàn có một cây bút.",
-    "note": "Ví dụ khác: 他送给我一支笔。",
+    "note": "Ví dụ khác: 他送给我一支笔。 (tā sòng gěi wǒ yī zhī bǐ。 — anh ấy đưa cho tôi nét)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai10_10-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_10_Tu_Vung.mp3"
   },
@@ -2120,7 +2120,7 @@ window.HSK2_CARDS = [
     "exampleCn": "你能帮我拿一下书包吗？",
     "examplePy": "Nǐ néng bāng wǒ ná yíxià shūbāo ma?",
     "exampleVi": "Bạn có thể cầm hộ tôi cái cặp sách một lát không?",
-    "note": "Ví dụ khác: 爸爸帮弟弟准备书包。",
+    "note": "Ví dụ khác: 爸爸帮弟弟准备书包。 (bàba bāng dìdi zhǔnbèi shūbāo。 — bố giúp em trai chuẩn bị cặp sách)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai10_10-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_10_Tu_Vung.mp3"
   },
@@ -2134,7 +2134,7 @@ window.HSK2_CARDS = [
     "exampleCn": "星期一要考试。",
     "examplePy": "Xīngqīyī yào kǎoshì.",
     "exampleVi": "Thứ Hai có bài kiểm tra (phải thi).",
-    "note": "Cụm từ: 中文考试 · 考试题",
+    "note": "Cụm từ: 中文考试 (Zhōngwén kǎoshì — tiếng Trung Quốc thi) · 考试题 (kǎoshì tí — thi câu hỏi)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai10_10-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_10_Tu_Vung.mp3"
   },
@@ -2148,7 +2148,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我今天学了十个词。",
     "examplePy": "Wǒ jīntiān xué le shí gè cí.",
     "exampleVi": "Hôm nay tôi đã học được mười từ mới.",
-    "note": "Cụm từ: 词语 · 词汇",
+    "note": "Cụm từ: 词语 (cíyǔ — từ) · 词汇 (cíhuì — từ vựng)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai10_10-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_10_Tu_Vung.mp3"
   },
@@ -2162,7 +2162,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我有一个本子。",
     "examplePy": "Wǒ yǒu yí ge běnzi.",
     "exampleVi": "Tôi có một quyển vở.",
-    "note": "Ví dụ khác: 这是我的本子。",
+    "note": "Ví dụ khác: 这是我的本子。 (zhè shì wǒ de běnzi。 — này là tôi của (dùng sau định ngữ) vở)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai10_10-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_10_Tu_Vung.mp3"
   },
@@ -2176,7 +2176,7 @@ window.HSK2_CARDS = [
     "exampleCn": "这个字写错了，你再看看书。",
     "examplePy": "Zhège zì xiě cuò le, nǐ zài kàn kàn shū.",
     "exampleVi": "Chữ này viết sai rồi, bạn xem lại sách đi.",
-    "note": "Cụm từ: 写错 · 看错 · 错题",
+    "note": "Cụm từ: 写错 (xiě cuò — viết sai) · 看错 (kàn cuò — xem sai) · 错题 (cuò tí — sai câu hỏi)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai10_10-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_10_Tu_Vung.mp3"
   },
@@ -2190,7 +2190,7 @@ window.HSK2_CARDS = [
     "exampleCn": "这道题我做错了。",
     "examplePy": "Zhè dào tí wǒ zuò cuò le.",
     "exampleVi": "Câu bài tập này tôi làm sai rồi.",
-    "note": "Cụm từ: 一道题 · 第三题",
+    "note": "Cụm từ: 一道题 (yī dào tí — câu hỏi) · 第三题 (dì sān tí — thứ (chỉ số thứ tự) câu hỏi)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai10_10-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_10_Tu_Vung.mp3"
   },
@@ -2204,7 +2204,7 @@ window.HSK2_CARDS = [
     "exampleCn": "你喝茶还是咖啡？",
     "examplePy": "Nǐ hē chá háishi kāfēi?",
     "exampleVi": "Bạn uống trà hay cà phê?",
-    "note": "Ví dụ khác: 今天去还是明天去？",
+    "note": "Ví dụ khác: 今天去还是明天去？ (jīntiān qù háishi míngtiān qù？ — hôm nay đi hay ngày mai đi)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai10_10-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_10_Tu_Vung.mp3"
   },
@@ -2218,7 +2218,7 @@ window.HSK2_CARDS = [
     "exampleCn": "今天我们考中文。",
     "examplePy": "Jīntiān wǒmen kǎo Zhōngwén.",
     "exampleVi": "Hôm nay chúng tôi thi tiếng Trung.",
-    "note": "Cụm từ: 考试 · 考中文",
+    "note": "Cụm từ: 考试 (kǎoshì — thi) · 考中文 (kǎo Zhōngwén — thi tiếng Trung Quốc)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai10_10-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_10_Tu_Vung.mp3"
   },
@@ -2232,7 +2232,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我快要放假了。",
     "examplePy": "Wǒ kuàiyào fàng jià le.",
     "exampleVi": "Tôi sắp được nghỉ lễ/nghỉ hè rồi.",
-    "note": "Ví dụ khác: 电影快要开始了。",
+    "note": "Ví dụ khác: 电影快要开始了。 (diànyǐng kuàiyào kāishǐ le。 — phim sắp bắt đầu đã (sau động từ: hoàn thành))",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai10_10-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_10_Tu_Vung.mp3"
   },
@@ -2246,7 +2246,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我是一个爱笑的男生。",
     "examplePy": "Wǒ shì yí ge ài xiào de nán shēng.",
     "exampleVi": "Tôi là một chàng trai hay cười.",
-    "note": "Ví dụ khác: 他笑了笑，没说什么就走了。",
+    "note": "Ví dụ khác: 他笑了笑，没说什么就走了。 (tā xiào le xiào， méi shuō shénme jiù zǒu le。 — anh ấy cười đã (sau động từ: hoàn thành) cười không nói gì chính (là) đi bộ đã (sau động từ: hoàn thành))",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai10_10-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_10_Tu_Vung.mp3"
   },
@@ -2260,7 +2260,7 @@ window.HSK2_CARDS = [
     "exampleCn": "他头疼，所以没来上课。",
     "examplePy": "Tā tóu téng, suǒyǐ méi lái shàngkè.",
     "exampleVi": "Anh ấy bị đau đầu nên không đến lớp.",
-    "note": "Ví dụ khác: 请不要低头看手机。",
+    "note": "Ví dụ khác: 请不要低头看手机。 (qǐng búyào dī tóu kàn shǒujī。 — mời đừng đầu xem điện thoại di động)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai11_11-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_11_Tu_Vung.mp3"
   },
@@ -2274,7 +2274,7 @@ window.HSK2_CARDS = [
     "exampleCn": "你怎么了？是不是肚子疼？",
     "examplePy": "Nǐ zěnme le?shì bú shì dù zi téng?",
     "exampleVi": "Bạn làm sao thế? Có phải bị đau bụng không?",
-    "note": "Cụm từ: 不疼 · 很疼",
+    "note": "Cụm từ: 不疼 (bù téng — không đau) · 很疼 (hěn téng — rất đau)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai11_11-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_11_Tu_Vung.mp3"
   },
@@ -2288,7 +2288,7 @@ window.HSK2_CARDS = [
     "exampleCn": "北京的夏天经常下雨。",
     "examplePy": "Běijīng de xià tiān jīngcháng xià yǔ.",
     "exampleVi": "Mùa hè ở Bắc Kinh thường xuyên mưa.",
-    "note": "Ví dụ khác: 我们经常一起去公园玩。",
+    "note": "Ví dụ khác: 我们经常一起去公园玩。 (wǒmen jīngcháng yìqǐ qù gōngyuán wán。 — chúng tôi thường xuyên cùng đi chơi)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai11_11-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_11_Tu_Vung.mp3"
   },
@@ -2302,7 +2302,7 @@ window.HSK2_CARDS = [
     "exampleCn": "他站在那里，一动不动。",
     "examplePy": "Tā zhàn zài nàlǐ, yī dòng bù dòng.",
     "exampleVi": "Anh ấy đứng ở đó, không nhúc nhích chút nào.",
-    "note": "Ví dụ khác: 你不要动，我帮你拍照。",
+    "note": "Ví dụ khác: 你不要动，我帮你拍照。 (nǐ búyào dòng， wǒ bāng nǐ pāi zhào。 — bạn đừng di chuyển tôi giúp bạn)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai11_11-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_11_Tu_Vung.mp3"
   },
@@ -2316,7 +2316,7 @@ window.HSK2_CARDS = [
     "exampleCn": "妹妹笑着对我说：“再见！”",
     "examplePy": "Mèimei xiào zhe duì wǒ shuō:\"zàijiàn!\"",
     "exampleVi": "Em gái vừa cười vừa nói với tôi: \"Tạm biệt!\"",
-    "note": "Ví dụ khác: 他唱着歌走进教室。",
+    "note": "Ví dụ khác: 他唱着歌走进教室。 (tā chàng zhe gē zǒu jìn jiàoshì。 — anh ấy hát trợ từ chỉ duy trì trạng thái bài hát đi bộ vào phòng học)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai11_11-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_11_Tu_Vung.mp3"
   },
@@ -2330,7 +2330,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我现在在路上，有事回家再说吧。",
     "examplePy": "Wǒ xiànzài zài lùshang, yǒu shì huí jiā zài shuō ba.",
     "exampleVi": "Tôi hiện đang ở trên đường, có việc gì về nhà nói tiếp nhé.",
-    "note": "Ví dụ khác: 去学校的路上，我看到一只猫。",
+    "note": "Ví dụ khác: 去学校的路上，我看到一只猫。 (qù xuéxiào de lùshang， wǒ kàn dào yì zhī māo。 — đi trường học của (dùng sau định ngữ) trên đường tôi xem đến con (chim mèo)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai11_11-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_11_Tu_Vung.mp3"
   },
@@ -2344,7 +2344,7 @@ window.HSK2_CARDS = [
     "exampleCn": "你走得真慢，火车要开了。",
     "examplePy": "Nǐ zǒu de zhēn màn, huǒchē yào kāi le.",
     "exampleVi": "Bạn đi chậm quá, tàu hỏa sắp chạy rồi.",
-    "note": "Ví dụ khác: 他开车很慢。",
+    "note": "Ví dụ khác: 他开车很慢。 (tā kāichē hěn màn。 — anh ấy lái xe (ô tô) rất chậm)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai11_11-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_11_Tu_Vung.mp3"
   },
@@ -2358,7 +2358,7 @@ window.HSK2_CARDS = [
     "exampleCn": "进来吧，门没关。",
     "examplePy": "Jìnlái ba, mén méi guān.",
     "exampleVi": "Vào đi, cửa không khóa đâu.",
-    "note": "Cụm từ: 进来 · 进去",
+    "note": "Cụm từ: 进来 (jìnlái — vào) · 进去 (jìnqù — đi vào)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai11_11-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_11_Tu_Vung.mp3"
   },
@@ -2372,7 +2372,7 @@ window.HSK2_CARDS = [
     "exampleCn": "你今天吃过药了吗？",
     "examplePy": "Nǐ jīntiān chī guò yào le ma?",
     "exampleVi": "Hôm nay bạn đã uống thuốc chưa?",
-    "note": "Cụm từ: 吃药 · 中药",
+    "note": "Cụm từ: 吃药 (chī yào — ăn thuốc) · 中药 (zhōng yào — thuốc)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai11_11-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_11_Tu_Vung.mp3"
   },
@@ -2386,7 +2386,7 @@ window.HSK2_CARDS = [
     "exampleCn": "你妈妈身体怎么样了？",
     "examplePy": "Nǐ māma shēntǐ zěnmeyàng le?",
     "exampleVi": "Sức khỏe của mẹ bạn dạo này thế nào rồi?",
-    "note": "Ví dụ khác: 我经常跑步，身体很好。",
+    "note": "Ví dụ khác: 我经常跑步，身体很好。 (wǒ jīngcháng pǎobù， shēntǐ hěn hǎo。 — tôi thường xuyên chạy bộ cơ thể rất rất)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai11_11-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_11_Tu_Vung.mp3"
   },
@@ -2400,7 +2400,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我有时坐地铁去学校。",
     "examplePy": "Wǒ yǒushí zuò dìtiě qù xuéxiào.",
     "exampleVi": "Tôi có lúc đi tàu điện ngầm đến trường.",
-    "note": "Cụm từ: 有时 · 同时",
+    "note": "Cụm từ: 有时 (yǒushí — có lúc) · 同时 (tóng shí — khi)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai11_11-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_11_Tu_Vung.mp3"
   },
@@ -2414,7 +2414,7 @@ window.HSK2_CARDS = [
     "exampleCn": "今天是今年最热的一天。",
     "examplePy": "Jīntiān shì jīnnián zuì rè de yī tiān.",
     "exampleVi": "Hôm nay là ngày nóng nhất trong năm nay.",
-    "note": "Cụm từ: 最好 · 最后 · 最高",
+    "note": "Cụm từ: 最好 (zuì hǎo — nhất rất) · 最后 (zuì hòu — nhất sau) · 最高 (zuì gāo — nhất cao)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai11_11-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_11_Tu_Vung.mp3"
   },
@@ -2428,7 +2428,7 @@ window.HSK2_CARDS = [
     "exampleCn": "妈妈让我去药店买药。",
     "examplePy": "Māma ràng wǒ qù yàodiàn mǎi yào.",
     "exampleVi": "Mẹ bảo tôi ra hiệu thuốc mua thuốc.",
-    "note": "Ví dụ khác: 药店在医院的左边。",
+    "note": "Ví dụ khác: 药店在医院的左边。 (yàodiàn zài yīyuàn de zuǒbian。 — hiệu thuốc đang bệnh viện của (dùng sau định ngữ) trái)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai11_11-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_11_Tu_Vung.mp3"
   },
@@ -2442,7 +2442,7 @@ window.HSK2_CARDS = [
     "exampleCn": "你有什么事情要告诉我吗？",
     "examplePy": "Nǐ yǒu shénme shìqing yào gàosu wǒ ma?",
     "exampleVi": "Bạn có chuyện gì muốn nói với tôi không?",
-    "note": "Cụm từ: 一件事情 · 有事情",
+    "note": "Cụm từ: 一件事情 (yí jiàn shìqing — chiếc sự việc) · 有事情 (yǒu shìqing — có sự việc)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai12_12-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_12_Tu_Vung.mp3"
   },
@@ -2456,7 +2456,7 @@ window.HSK2_CARDS = [
     "exampleCn": "天晴了，我们出去玩吧。",
     "examplePy": "Tiān qíng le, wǒmen chūqù wán ba.",
     "exampleVi": "Trời tạnh nắng rồi, chúng ta ra ngoài chơi đi.",
-    "note": "Ví dụ khác: 明天就是晴天了。",
+    "note": "Ví dụ khác: 明天就是晴天了。 (míngtiān jiù shì qíngtiān le。 — ngày mai chính (là) là nắng ngày đã (sau động từ: hoàn thành))",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai12_12-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_12_Tu_Vung.mp3"
   },
@@ -2470,7 +2470,7 @@ window.HSK2_CARDS = [
     "exampleCn": "爸爸正在睡觉，你们出去玩吧。",
     "examplePy": "Bàba zhèngzài shuìjiào, nǐmen chūqù wán ba.",
     "exampleVi": "Bố đang ngủ, các con ra ngoài chơi đi.",
-    "note": "Ví dụ khác: 我正给他打电话呢。",
+    "note": "Ví dụ khác: 我正给他打电话呢。 (wǒ zhèng gěi tā dǎ diànhuà ne。 — tôi đang (hành động đang diễn ra) cho anh ấy gọi điện thoại đang... / nhấn mạnh ngữ khí)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai12_12-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_12_Tu_Vung.mp3"
   },
@@ -2484,7 +2484,7 @@ window.HSK2_CARDS = [
     "exampleCn": "外面有个人找你。",
     "examplePy": "Wàimiàn yǒu gè rén zhǎo nǐ.",
     "exampleVi": "Bên ngoài có một người tìm bạn.",
-    "note": "Ví dụ khác: 外面下雨了，不要出去。",
+    "note": "Ví dụ khác: 外面下雨了，不要出去。 (wàimiàn xià yǔ le， búyào chūqù。 — bên ngoài mưa đã (sau động từ: hoàn thành) đừng đi ra)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai12_12-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_12_Tu_Vung.mp3"
   },
@@ -2498,7 +2498,7 @@ window.HSK2_CARDS = [
     "exampleCn": "外面很阴，没有太阳。",
     "examplePy": "Wàimiàn hěn yīn, méiyǒu tài yáng.",
     "exampleVi": "Bên ngoài trời âm u lắm, không có mặt trời.",
-    "note": "Ví dụ khác: 我喜欢阴天。",
+    "note": "Ví dụ khác: 我喜欢阴天。 (wǒ xǐhuan yīntiān。 — tôi thích âm u ngày)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai12_12-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_12_Tu_Vung.mp3"
   },
@@ -2512,7 +2512,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我从小就喜欢唱歌。",
     "examplePy": "Wǒ cóngxiǎo jiù xǐhuan chànggē.",
     "exampleVi": "Tôi từ nhỏ đã thích ca hát.",
-    "note": "Ví dụ khác: 他从小就很聪明。",
+    "note": "Ví dụ khác: 他从小就很聪明。 (tā cóngxiǎo jiù hěn cōngming。 — anh ấy từ nhỏ chính (là) rất)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai12_12-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_12_Tu_Vung.mp3"
   },
@@ -2526,7 +2526,7 @@ window.HSK2_CARDS = [
     "exampleCn": "从这儿去天安门，坐地铁要二十分钟。",
     "examplePy": "Cóng zhèr qù Tiān'ānmén, zuò dìtiě yào èrshí fēnzhōng.",
     "exampleVi": "Từ đây đến Thiên An Môn đi tàu điện ngầm mất hai mươi phút.",
-    "note": "Cụm từ: 坐地铁 · 地铁站",
+    "note": "Cụm từ: 坐地铁 (zuò dìtiě — ngồi tàu điện ngầm) · 地铁站 (dìtiězhàn — tàu điện ngầm đứng)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai12_12-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_12_Tu_Vung.mp3"
   },
@@ -2540,7 +2540,7 @@ window.HSK2_CARDS = [
     "exampleCn": "北京有很多高楼。",
     "examplePy": "Běijīng yǒu hěn duō gāo lóu.",
     "exampleVi": "Bắc Kinh có rất nhiều tòa nhà cao tầng.",
-    "note": "Cụm từ: 高楼 · 楼下 · 下楼",
+    "note": "Cụm từ: 高楼 (gāo lóu — cao toà nhà) · 楼下 (lóu xià — toà nhà (mưa) · 下楼 (xià lóu — (mưa toà nhà)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai12_12-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_12_Tu_Vung.mp3"
   },
@@ -2554,7 +2554,7 @@ window.HSK2_CARDS = [
     "exampleCn": "请在公交站等我。",
     "examplePy": "Qǐng zài gōng jiāo zhàn děng wǒ.",
     "exampleVi": "Hãy đợi tôi ở trạm xe buýt nhé.",
-    "note": "Cụm từ: 公交站 · 地铁站",
+    "note": "Cụm từ: 公交站 (gōng jiāo zhàn — đứng) · 地铁站 (dìtiězhàn — tàu điện ngầm đứng)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai12_12-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_12_Tu_Vung.mp3"
   },
@@ -2568,7 +2568,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我小时候很喜欢画画。",
     "examplePy": "Wǒ xiǎoshíhou hěn xǐhuan huàhuà.",
     "exampleVi": "Hồi nhỏ tôi rất thích vẽ tranh.",
-    "note": "Ví dụ khác: 他小时候住在北京。",
+    "note": "Ví dụ khác: 他小时候住在北京。 (tā xiǎoshíhou zhù zài Běijīng。 — anh ấy lúc nhỏ ở đang Bắc Kinh)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai12_12-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_12_Tu_Vung.mp3"
   },
@@ -2582,7 +2582,7 @@ window.HSK2_CARDS = [
     "exampleCn": "这个苹果好甜。",
     "examplePy": "Zhège píngguǒ hǎo tián.",
     "exampleVi": "Quả táo này ngọt thật đấy.",
-    "note": "Ví dụ khác: 我好喜欢中国菜。",
+    "note": "Ví dụ khác: 我好喜欢中国菜。 (wǒ hǎo xǐhuan Zhōngguó cài。 — tôi rất thích Trung Quốc thức ăn)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai12_12-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_12_Tu_Vung.mp3"
   },
@@ -2596,7 +2596,7 @@ window.HSK2_CARDS = [
     "exampleCn": "新年到了，我很开心。",
     "examplePy": "Xīnnián dào le, wǒ hěn kāi xīn.",
     "exampleVi": "Năm mới đến rồi, tôi rất vui.",
-    "note": "Cụm từ: 新年快乐 · 新年礼物",
+    "note": "Cụm từ: 新年快乐 (xīnnián kuàilè — năm mới vui vẻ) · 新年礼物 (xīnnián lǐwù — năm mới quà)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai13_13-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_13_Tu_Vung.mp3"
   },
@@ -2610,7 +2610,7 @@ window.HSK2_CARDS = [
     "exampleCn": "老师教我们写汉字。",
     "examplePy": "Lǎoshī jiāo wǒmen xiě Hànzì.",
     "exampleVi": "Thầy giáo dạy chúng tôi viết chữ Hán.",
-    "note": "Ví dụ khác: 妈妈教我做饭。",
+    "note": "Ví dụ khác: 妈妈教我做饭。 (māma jiāo wǒ zuò fàn。 — mẹ dạy tôi nấu ăn)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai13_13-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_13_Tu_Vung.mp3"
   },
@@ -2624,7 +2624,7 @@ window.HSK2_CARDS = [
     "exampleCn": "花园里的花真漂亮啊！",
     "examplePy": "Huā yuán li de huā zhēn piàoliang a!",
     "exampleVi": "Hoa trong vườn đẹp thật đấy!",
-    "note": "Cụm từ: 一朵花 · 开花 · 花园",
+    "note": "Cụm từ: 一朵花 (yī duǒ huā — hoa) · 开花 (kāi huā — lái hoa) · 花园 (huā yuán — hoa)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai13_13-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_13_Tu_Vung.mp3"
   },
@@ -2638,7 +2638,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我希望明天是个晴天。",
     "examplePy": "Wǒ xīwàng míngtiān shì gè qíngtiān.",
     "exampleVi": "Tôi hy vọng ngày mai sẽ là một ngày nắng đẹp.",
-    "note": "Ví dụ khác: 希望每个人都快乐。",
+    "note": "Ví dụ khác: 希望每个人都快乐。 (xīwàng měi gè rén dōu kuàilè。 — hy vọng mỗi cái người đều vui vẻ)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai13_13-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_13_Tu_Vung.mp3"
   },
@@ -2652,7 +2652,7 @@ window.HSK2_CARDS = [
     "exampleCn": "桌子上面有一些苹果。",
     "examplePy": "Zhuōzi shàngmiàn yǒu yìxiē píngguǒ.",
     "exampleVi": "Trên mặt bàn có một ít táo.",
-    "note": "Cụm từ: 桌子上面 · 椅子上面",
+    "note": "Cụm từ: 桌子上面 (zhuōzi shàngmiàn — bàn phía trên) · 椅子上面 (yǐzi shàngmiàn — ghế phía trên)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai13_13-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_13_Tu_Vung.mp3"
   },
@@ -2666,7 +2666,7 @@ window.HSK2_CARDS = [
     "exampleCn": "请问洗手间在哪儿？",
     "examplePy": "Qǐngwèn xǐshǒujiān zài nǎr?",
     "exampleVi": "Xin hỏi nhà vệ sinh ở đâu ạ?",
-    "note": "Ví dụ khác: 我去一下洗手间。",
+    "note": "Ví dụ khác: 我去一下洗手间。 (wǒ qù yíxià xǐshǒujiān。 — tôi đi một chút nhà vệ sinh)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai13_13-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_13_Tu_Vung.mp3"
   },
@@ -2680,7 +2680,7 @@ window.HSK2_CARDS = [
     "exampleCn": "教室里面有桌子和椅子。",
     "examplePy": "Jiàoshì lǐmiàn yǒu zhuōzi hé yǐzi.",
     "exampleVi": "Bên trong phòng học có bàn và ghế.",
-    "note": "Cụm từ: 教室里面 · 书包里面",
+    "note": "Cụm từ: 教室里面 (jiàoshì lǐmiàn — phòng học bên trong) · 书包里面 (shūbāo lǐmiàn — cặp sách bên trong)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai13_13-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_13_Tu_Vung.mp3"
   },
@@ -2694,7 +2694,7 @@ window.HSK2_CARDS = [
     "exampleCn": "你要慢慢写每一笔。",
     "examplePy": "Nǐ yào màn màn xiě měi yī bǐ.",
     "exampleVi": "Bạn phải viết thật chậm từng nét một.",
-    "note": "Ví dụ khác: “大”比“人”多一笔。",
+    "note": "Ví dụ khác: “大 (dà — lớn)”比 (bǐ — so)“人 (rén — người)”多一笔。 (duō yī bǐ。 — nhiều nét)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai13_13-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_13_Tu_Vung.mp3"
   },
@@ -2708,7 +2708,7 @@ window.HSK2_CARDS = [
     "exampleCn": "现在十一点多了，他可能在睡觉。",
     "examplePy": "Xiànzài shíyī diǎn duō le, tā kěnéng zài shuìjiào.",
     "exampleVi": "Bây giờ hơn mười một giờ rồi, có thể anh ấy đang ngủ.",
-    "note": "Ví dụ khác: A：你认识那个穿红衣服的人吗？ B：可能认识。",
+    "note": "Ví dụ khác: A：你认识那个穿红衣服的人吗？ (nǐ rènshi nàge chuān hóng yīfu de rén ma？ — bạn quen đó mặc quần áo của (dùng sau định ngữ) người ... phải không? (cuối câu hỏi)) B：可能认识。 (kěnéng rènshi。 — có thể quen)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai13_13-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_13_Tu_Vung.mp3"
   },
@@ -2722,7 +2722,7 @@ window.HSK2_CARDS = [
     "exampleCn": "上网买东西很方便。",
     "examplePy": "Shàngwǎng mǎi dōngxi hěn fāngbiàn.",
     "exampleVi": "Mua đồ trên mạng rất tiện lợi.",
-    "note": "Ví dụ khác: 弟弟很喜欢上网玩游戏。",
+    "note": "Ví dụ khác: 弟弟很喜欢上网玩游戏。 (dìdi hěn xǐhuan shàngwǎng wán yóu xì。 — em trai rất thích lên mạng chơi bơi)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai13_13-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_13_Tu_Vung.mp3"
   },
@@ -2736,7 +2736,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我知道那样不对，对不起。",
     "examplePy": "Wǒ zhīdào nàyàng bù duì, duìbuqǐ.",
     "exampleVi": "Tôi biết làm như vậy là không đúng, xin lỗi.",
-    "note": "Ví dụ khác: 我也想要一个那样的本子。",
+    "note": "Ví dụ khác: 我也想要一个那样的本子。 (wǒ yě xiǎng yào yí ge nàyàng de běnzi。 — tôi cũng muốn cần cái như vậy của (dùng sau định ngữ) vở)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai13_13-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_13_Tu_Vung.mp3"
   },
@@ -2750,7 +2750,7 @@ window.HSK2_CARDS = [
     "exampleCn": "不要问了，我不会告诉你的。",
     "examplePy": "Búyào wèn le, wǒ bú huì gàosu nǐ de.",
     "exampleVi": "Đừng hỏi nữa, tôi sẽ không nói cho bạn biết đâu.",
-    "note": "Ví dụ khác: 你告诉他我在公园门口等他。",
+    "note": "Ví dụ khác: 你告诉他我在公园门口等他。 (nǐ gàosu tā wǒ zài gōngyuán ménkǒu děng tā。 — bạn nói cho biết anh ấy tôi đang cửa ra vào đợi anh ấy)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai13_13-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_13_Tu_Vung.mp3"
   },
@@ -2764,7 +2764,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我在一班，我的好朋友在二班。",
     "examplePy": "Wǒ zài yī bān, wǒ de hǎo péngyou zài èr bān.",
     "exampleVi": "Tôi học lớp 1, bạn thân của tôi học lớp 2.",
-    "note": "Cụm từ: 一班 · 三个班",
+    "note": "Cụm từ: 一班 (yī bān — lớp) · 三个班 (sān gè bān — cái lớp)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai13_13-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_13_Tu_Vung.mp3"
   },
@@ -2778,7 +2778,7 @@ window.HSK2_CARDS = [
     "exampleCn": "别站着了，快请坐。",
     "examplePy": "Bié zhàn zhe le, kuài qǐng zuò.",
     "exampleVi": "Đừng đứng nữa, mau ngồi xuống đi.",
-    "note": "Ví dụ khác: 你站在这儿等我一会儿。",
+    "note": "Ví dụ khác: 你站在这儿等我一会儿。 (nǐ zhàn zài zhèr děng wǒ yíhuìr。 — bạn đứng đang ở đây đợi tôi một lát)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai14_14-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_14_Tu_Vung.mp3"
   },
@@ -2792,7 +2792,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我把包放在桌子上了。",
     "examplePy": "Wǒ bǎ bāo fàng zài zhuōzi shàng le.",
     "exampleVi": "Tôi đã đặt túi lên trên bàn rồi.",
-    "note": "Cụm từ: 书包 · 钱包",
+    "note": "Cụm từ: 书包 (shūbāo — cặp sách) · 钱包 (qián bāo — tiền túi)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai14_14-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_14_Tu_Vung.mp3"
   },
@@ -2806,7 +2806,7 @@ window.HSK2_CARDS = [
     "exampleCn": "过年的时候，我要回北京。",
     "examplePy": "Guònián de shíhou, wǒ yào huí Běijīng.",
     "exampleVi": "Dịp Tết tôi sẽ về Bắc Kinh.",
-    "note": "Ví dụ khác: 孩子们最喜欢过年了。",
+    "note": "Ví dụ khác: 孩子们最喜欢过年了。 (háizi men zuì xǐhuan guònián le。 — con các nhất thích đón Tết đã (sau động từ: hoàn thành))",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai14_14-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_14_Tu_Vung.mp3"
   },
@@ -2820,7 +2820,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我觉得看电视没意思。",
     "examplePy": "Wǒ juéde kàn diànshì méi yìsi.",
     "exampleVi": "Tôi thấy xem ti vi thật vô vị.",
-    "note": "Ví dụ khác: 一个人在家真没意思。",
+    "note": "Ví dụ khác: 一个人在家真没意思。 (yí ge rén zài jiā zhēn méi yìsi。 — cái người đang cái thật vô vị)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai14_14-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_14_Tu_Vung.mp3"
   },
@@ -2834,7 +2834,7 @@ window.HSK2_CARDS = [
     "exampleCn": "这位是我的中文老师。",
     "examplePy": "Zhè wèi shì wǒ de Zhōngwén lǎoshī.",
     "exampleVi": "Vị này là giáo viên tiếng Trung của tôi.",
-    "note": "Ví dụ khác: 您二位想要吃点儿什么？",
+    "note": "Ví dụ khác: 您二位想要吃点儿什么？ (nín èr wèi xiǎng yào chī diǎn r shénme？ — ngài vị (lịch sự cho người) muốn cần ăn gọi gì)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai14_14-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_14_Tu_Vung.mp3"
   },
@@ -2848,7 +2848,7 @@ window.HSK2_CARDS = [
     "exampleCn": "小明坐在我前面。",
     "examplePy": "Xiǎo míng zuò zài wǒ qiánmiàn.",
     "exampleVi": "Tiểu Minh ngồi phía trước tôi.",
-    "note": "Cụm từ: 在前面 · 教室的前面",
+    "note": "Cụm từ: 在前面 (zài qiánmiàn — đang phía trước) · 教室的前面 (jiàoshì de qiánmiàn — phòng học của (dùng sau định ngữ) phía trước)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai14_14-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_14_Tu_Vung.mp3"
   },
@@ -2862,7 +2862,7 @@ window.HSK2_CARDS = [
     "exampleCn": "这是我画的房子。",
     "examplePy": "Zhè shì wǒ huà de fángzi.",
     "exampleVi": "Đây là ngôi nhà do tôi vẽ.",
-    "note": "Ví dụ khác: 我家的房子很漂亮。",
+    "note": "Ví dụ khác: 我家的房子很漂亮。 (wǒ jiā de fángzi hěn piàoliang。 — tôi cái của (dùng sau định ngữ) nhà rất đẹp)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai14_14-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_14_Tu_Vung.mp3"
   },
@@ -2876,7 +2876,7 @@ window.HSK2_CARDS = [
     "exampleCn": "公园里有很多小孩儿。",
     "examplePy": "Gōngyuán li yǒu hěn duō xiǎoháir.",
     "exampleVi": "Trong công viên có rất nhiều trẻ con.",
-    "note": "Ví dụ khác: 那个小孩儿笑得特别开心。",
+    "note": "Ví dụ khác: 那个小孩儿笑得特别开心。 (nàge xiǎoháir xiào de tè bié kāi xīn。 — đó đứa trẻ cười trợ từ nối bổ ngữ trình độ/kết quả đừng lái)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai14_14-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_14_Tu_Vung.mp3"
   },
@@ -2890,7 +2890,7 @@ window.HSK2_CARDS = [
     "exampleCn": "那个穿蓝衣服的女孩儿是我女儿。",
     "examplePy": "Nàge chuān lán yīfu de nǚháir shì wǒ nǚ'ér.",
     "exampleVi": "Cô bé mặc áo màu xanh dương kia là con gái tôi.",
-    "note": "Ví dụ khác: 我不认识那个女孩儿。",
+    "note": "Ví dụ khác: 我不认识那个女孩儿。 (wǒ bù rènshi nàge nǚháir。 — tôi không quen đó bé gái)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai14_14-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_14_Tu_Vung.mp3"
   },
@@ -2904,7 +2904,7 @@ window.HSK2_CARDS = [
     "exampleCn": "A：你姓什么？ / B：我姓李。",
     "examplePy": "A: nǐ xìng shénme? / B: wǒ xìng Lǐ.",
     "exampleVi": "A: Bạn họ gì? / B: Tôi họ Lý.",
-    "note": "Ví dụ khác: 我的老师姓王。",
+    "note": "Ví dụ khác: 我的老师姓王。 (wǒ de lǎoshī xìng Wáng。 — tôi của (dùng sau định ngữ) thầy giáo họ)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai14_14-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_14_Tu_Vung.mp3"
   },
@@ -2918,7 +2918,7 @@ window.HSK2_CARDS = [
     "exampleCn": "她的眼睛很漂亮。",
     "examplePy": "Tā de yǎnjing hěn piàoliang.",
     "exampleVi": "Đôi mắt của cô ấy rất đẹp.",
-    "note": "Ví dụ khác: 你的眼睛怎么了？",
+    "note": "Ví dụ khác: 你的眼睛怎么了？ (nǐ de yǎnjing zěnme le？ — bạn của (dùng sau định ngữ) mắt thế nào đã (sau động từ: hoàn thành))",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai14_14-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_14_Tu_Vung.mp3"
   },
@@ -2932,7 +2932,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我很喜欢跳舞，但是跳得不好。",
     "examplePy": "Wǒ hěn xǐhuan tiàowǔ, dànshì tiào de bù hǎo.",
     "exampleVi": "Tôi rất thích nhảy múa, nhưng nhảy không đẹp lắm.",
-    "note": "Cụm từ: 喜欢跳舞 · 学跳舞",
+    "note": "Cụm từ: 喜欢跳舞 (xǐhuan tiàowǔ — thích nhảy múa) · 学跳舞 (xué tiàowǔ — học nhảy múa)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai14_14-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_14_Tu_Vung.mp3"
   },
@@ -2946,7 +2946,7 @@ window.HSK2_CARDS = [
     "exampleCn": "请问你的姓名是什么？",
     "examplePy": "Qǐngwèn nǐ de xìngmíng shì shénme?",
     "exampleVi": "Xin hỏi họ tên của bạn là gì?",
-    "note": "Ví dụ khác: 请在纸上写下你的姓名。",
+    "note": "Ví dụ khác: 请在纸上写下你的姓名。 (qǐng zài zhǐ shàng xiě xià nǐ de xìngmíng。 — mời đang lên viết (mưa bạn của (dùng sau định ngữ) họ tên)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai15_15-2.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_15_Tu_Vung.mp3"
   },
@@ -2960,7 +2960,7 @@ window.HSK2_CARDS = [
     "exampleCn": "他明年要出国。",
     "examplePy": "Tā míngnián yào chūguó.",
     "exampleVi": "Sang năm anh ấy sẽ ra nước ngoài.",
-    "note": "Ví dụ khác: 我出国后，经常给家里打电话。",
+    "note": "Ví dụ khác: 我出国后，经常给家里打电话。 (wǒ chūguó hòu， jīngcháng gěi jiā li dǎ diànhuà。 — tôi ra nước ngoài sau thường xuyên cho cái trong gọi điện thoại)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai15_15-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_15_Tu_Vung.mp3"
   },
@@ -2974,7 +2974,7 @@ window.HSK2_CARDS = [
     "exampleCn": "这是我们的门票。",
     "examplePy": "Zhè shì wǒmen de ménpiào.",
     "exampleVi": "Đây là vé vào cửa của chúng ta.",
-    "note": "Ví dụ khác: 我买了两张门票。",
+    "note": "Ví dụ khác: 我买了两张门票。 (wǒ mǎi le liǎng zhāng ménpiào。 — tôi mua đã (sau động từ: hoàn thành) vé vào cửa)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai15_15-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_15_Tu_Vung.mp3"
   },
@@ -2988,7 +2988,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我的高中同学在医院工作。",
     "examplePy": "Wǒ de gāozhōng tóngxué zài yīyuàn gōngzuò.",
     "exampleVi": "Bạn học cấp ba của tôi đang làm việc ở bệnh viện.",
-    "note": "Ví dụ khác: 我明年上高中。",
+    "note": "Ví dụ khác: 我明年上高中。 (wǒ míngnián shàng gāozhōng。 — tôi sang năm lên cấp ba)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai15_15-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_15_Tu_Vung.mp3"
   },
@@ -3002,7 +3002,7 @@ window.HSK2_CARDS = [
     "exampleCn": "你什么时候出门？",
     "examplePy": "Nǐ shénme shíhou chūmén?",
     "exampleVi": "Mấy giờ bạn ra khỏi nhà?",
-    "note": "Ví dụ khác: 我每天早上七点出门上学。",
+    "note": "Ví dụ khác: 我每天早上七点出门上学。 (wǒ měitiān zǎoshang qī diǎn chūmén shàngxué。 — tôi mỗi ngày buổi sáng gọi ra ngoài đi học)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai15_15-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_15_Tu_Vung.mp3"
   },
@@ -3016,7 +3016,7 @@ window.HSK2_CARDS = [
     "exampleCn": "从这儿到学校，走路要十分钟。",
     "examplePy": "Cóng zhèr dào xuéxiào, zǒulù yào shí fēnzhōng.",
     "exampleVi": "Từ đây đến trường đi bộ mất mười phút.",
-    "note": "Cụm từ: 走路 · 路边 · 路上",
+    "note": "Cụm từ: 走路 (zǒulù — đi bộ) · 路边 (lù bian — con đường phía) · 路上 (lùshang — trên đường)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai15_15-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_15_Tu_Vung.mp3"
   },
@@ -3030,7 +3030,7 @@ window.HSK2_CARDS = [
     "exampleCn": "颐和园很漂亮。",
     "examplePy": "Yíhé Yuán hěn piàoliang.",
     "exampleVi": "Di Hòa Viên rất đẹp.",
-    "note": "Ví dụ khác: 颐和园在北京。",
+    "note": "Ví dụ khác: 颐和园在北京。 (Yíhé Yuán zài Běijīng。 — Di Hoà Viên (ở Bắc Kinh) đang Bắc Kinh)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai15_15-4.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_15_Tu_Vung.mp3"
   },
@@ -3044,7 +3044,7 @@ window.HSK2_CARDS = [
     "exampleCn": "他已经在机场等了一个小时了。",
     "examplePy": "Tā yǐjīng zài jīchǎng děng le yí ge xiǎoshí le.",
     "exampleVi": "Anh ấy đã đợi ở sân bay một tiếng đồng hồ rồi.",
-    "note": "Cụm từ: 去机场 · 在机场",
+    "note": "Cụm từ: 去机场 (qù jīchǎng — đi sân bay) · 在机场 (zài jīchǎng — đang sân bay)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai15_15-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_15_Tu_Vung.mp3"
   },
@@ -3058,7 +3058,7 @@ window.HSK2_CARDS = [
     "exampleCn": "我买了一张去上海的机票。",
     "examplePy": "Wǒ mǎi le yì zhāng qù Shànghǎi de jīpiào.",
     "exampleVi": "Tôi đã mua một tấm vé máy bay đi Thượng Hải.",
-    "note": "Cụm từ: 买机票 · 一张机票",
+    "note": "Cụm từ: 买机票 (mǎi jīpiào — mua vé máy bay) · 一张机票 (yì zhāng jīpiào — vé máy bay)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai15_15-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_15_Tu_Vung.mp3"
   },
@@ -3072,7 +3072,7 @@ window.HSK2_CARDS = [
     "exampleCn": "小鸟在天上飞。",
     "examplePy": "Xiǎo niǎo zài tiān shàng fēi.",
     "exampleVi": "Chú chim nhỏ đang bay trên bầu trời.",
-    "note": "Ví dụ khác: 我想坐飞机飞去北京。",
+    "note": "Ví dụ khác: 我想坐飞机飞去北京。 (wǒ xiǎng zuò fēijī fēi qù Běijīng。 — tôi muốn ngồi máy bay bay đi Bắc Kinh)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai15_15-6.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_15_Tu_Vung.mp3"
   },
@@ -3086,7 +3086,7 @@ window.HSK2_CARDS = [
     "exampleCn": "她好像生病了。",
     "examplePy": "Tā hǎoxiàng shēngbìng le.",
     "exampleVi": "Cô ấy hình như bị ốm rồi.",
-    "note": "Ví dụ khác: 今天好像要下雨。",
+    "note": "Ví dụ khác: 今天好像要下雨。 (jīntiān hǎoxiàng yào xià yǔ。 — hôm nay dường như cần mưa)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai15_15-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_15_Tu_Vung.mp3"
   },
@@ -3100,7 +3100,7 @@ window.HSK2_CARDS = [
     "exampleCn": "天上有一只鸟。",
     "examplePy": "Tiān shàng yǒu yì zhī niǎo.",
     "exampleVi": "Trên trời có một con chim.",
-    "note": "Ví dụ khác: 我喜欢小鸟。",
+    "note": "Ví dụ khác: 我喜欢小鸟。 (wǒ xǐhuan xiǎo niǎo。 — tôi thích nhỏ con chim)",
     "audio": "HSK2_Audio_Tu_Vung/tracks/Bai15_15-8.mp3",
     "lessonAudio": "HSK2_Audio_Tu_Vung/Bai_15_Tu_Vung.mp3"
   }

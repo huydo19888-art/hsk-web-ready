@@ -963,6 +963,14 @@
             <button class="btn btn-secondary btn-sm" id="test-api-btn" type="button">Kiểm tra</button>
           </div>
           <datalist id="api-model-suggestions"></datalist>
+          <div class="quick-prompts" id="or-model-chips" style="margin:8px 0 0;" hidden></div>
+          <div class="status-banner warn" id="paid-model-notice" style="margin-top:8px;" hidden>
+            <div style="margin-bottom:8px;"><strong>💳 Model trả phí (Paid):</strong> Model này yêu cầu đăng nhập tài khoản OpenRouter và nạp credits trước khi gọi API.</div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-outline btn-sm" href="https://openrouter.ai/sign-in" target="_blank" rel="noopener">🔑 Đăng nhập OpenRouter</a>
+              <a class="btn btn-primary btn-sm" href="https://openrouter.ai/credits" target="_blank" rel="noopener">💳 Trang Paid / Nạp Credits</a>
+            </div>
+          </div>
           <div class="field-hint" id="provider-help-text"></div>
         </div>
 
@@ -1073,6 +1081,31 @@
       </div>
     </footer>
   </div>
+
+  <!-- Docked Right-side AI Tutor Panel -->
+  <button type="button" class="right-ai-fab" id="right-ai-fab" title="Mở AI Gia sư bên phải">✦ AI Gia sư</button>
+  <aside class="right-ai-panel" id="right-ai-panel" aria-label="AI Gia sư bên phải">
+    <div class="right-ai-head">
+      <div>
+        <div class="right-ai-title">✦ AI Gia sư</div>
+        <div class="right-ai-sub" id="right-ai-provider-label">Sẵn sàng hỗ trợ học</div>
+      </div>
+      <div style="display:flex;gap:4px;align-items:center;">
+        <button type="button" class="btn btn-ghost btn-sm" id="right-ai-clear-btn" title="Xóa đoạn chat">🗑</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="right-ai-close-btn" title="Thu gọn">✕</button>
+      </div>
+    </div>
+    <div class="right-ai-quick">
+      <button type="button" class="chip" id="right-ai-ask-card-btn">Hỏi từ đang xem</button>
+      <button type="button" class="chip" data-rprompt="Cho tôi 3 câu ví dụ dễ nhớ kèm Pinyin La tinh và nghĩa tiếng Việt">3 câu ví dụ</button>
+      <button type="button" class="chip" data-rprompt="Giải thích nhanh cấu trúc ngữ pháp của từ hoặc câu tôi vừa gửi">Ngữ pháp</button>
+    </div>
+    <div class="right-ai-messages" id="right-ai-messages"></div>
+    <form class="right-ai-form" id="right-ai-form">
+      <input type="text" id="right-ai-input" class="input flex-1" placeholder="Hỏi nhanh AI về từ này..." autocomplete="off" />
+      <button type="submit" class="btn btn-primary btn-sm" id="right-ai-send-btn">Gửi</button>
+    </form>
+  </aside>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
   <script src="data.js"></script>
